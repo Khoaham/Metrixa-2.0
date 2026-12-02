@@ -1,0 +1,6 @@
+2025-11-22 08:48:45,260 WARNING Failed to download https://doi.org/10.1080/23311975.2023.2175438: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311975.2023.2175438
+2025-11-22 08:48:48,002 WARNING Failed to download https://doi.org/10.1002/mana.202300303: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/mana.202300303
+2025-11-22 08:48:59,828 WARNING Failed to download https://doi.org/10.1002/cpa.21791: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/cpa.21791
+2025-11-22 08:49:04,502 WARNING Failed to download https://doi.org/10.1093/imrn/rnr154: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article-lookup/doi/10.1093/imrn/rnr154
+2025-11-22 08:49:20,677 WARNING Failed to download https://doi.org/10.1145/3372278.3391929: 403 Client Error: Forbidden for url: https://dl.acm.org/doi/10.1145/3372278.3391929
+2025-11-22 08:49:23,727 WARNING Failed to download https://doi.org/10.1063/5.0026293: 403 Client Error: Forbidden for url: https://pubs.aip.org/cha/article/31/6/063112/342191/Existence-of-an-energy-function-for-three

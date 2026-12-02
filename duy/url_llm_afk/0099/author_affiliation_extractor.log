@@ -1,0 +1,7 @@
+2025-11-22 10:15:01,506 WARNING Failed to download https://doi.org/10.1112/blms.13091: 403 Client Error: Forbidden for url: https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.13091
+2025-11-22 10:15:02,076 WARNING Failed to download https://doi.org/10.1002/pamm.201900057: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/pamm.201900057
+2025-11-22 10:15:04,625 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2204-05059: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2204-05059
+2025-11-22 10:15:11,622 WARNING Failed to download https://doi.org/10.1093/ehjcr/ytaf401: 403 Client Error: Forbidden for url: https://academic.oup.com/ehjcr/article/doi/10.1093/ehjcr/ytaf401/8238249
+2025-11-22 10:15:46,128 WARNING Failed to download https://doi.org/10.1155/2011/803683: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ijsa/2011/803683/
+2025-11-22 10:15:49,855 WARNING Failed to download https://doi.org/10.1103/physrevmaterials.7.054805: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevMaterials.7.054805
+2025-11-22 10:16:01,663 ERROR Failed to process 269282847: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)

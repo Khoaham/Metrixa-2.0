@@ -1,0 +1,33 @@
+2025-11-22 08:50:12,348 WARNING Failed to download https://doi.org/10.1111/cch.70092: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/cch.70092
+2025-11-22 08:50:12,993 WARNING Failed to download https://doi.org/10.1142/s0219061323500083: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0219061323500083
+2025-11-22 08:50:13,940 WARNING Failed to download https://doi.org/10.1002/malq.201700047: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/malq.201700047
+2025-11-22 08:50:13,970 WARNING Failed to download https://doi.org/10.1103/PhysRevE.99.012321: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevE.99.012321
+2025-11-22 08:50:17,952 ERROR Failed to process 278531013: LLM request failed: Expecting value: line 9 column 1 (char 44)
+2025-11-22 08:50:32,656 WARNING Failed to download https://doi.org/10.1080/23311975.2021.1980248: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311975.2021.1980248
+2025-11-22 08:50:34,043 WARNING Failed to download https://doi.org/10.1111/jch.70154: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/jch.70154
+2025-11-22 08:50:36,495 WARNING Failed to download https://doi.org/10.1002/mana.202300253: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/mana.202300253
+2025-11-22 08:50:42,845 WARNING Failed to download https://doi.org/10.1177/20412479231226166: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/20412479231226166
+2025-11-22 08:50:46,757 WARNING Failed to download https://doi.org/10.1177/10732748251333036: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/10732748251333036
+2025-11-22 08:50:48,976 ERROR Failed to process 267105491: LLM request failed: Response ended prematurely
+2025-11-22 08:50:56,149 WARNING Failed to download https://doi.org/10.1002/ccr3.3191: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/ccr3.3191
+2025-11-22 08:50:56,599 WARNING Failed to download https://doi.org/10.1080/07853890.2023.2291554: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/07853890.2023.2291554
+2025-11-22 08:50:56,975 WARNING Failed to download https://doi.org/10.1177/11769343231210756: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/11769343231210756
+2025-11-22 08:51:11,950 WARNING Failed to download https://doi.org/10.3115/1219840.1219845: 403 Client Error: Forbidden for url: https://dl.acm.org/citation.cfm?doid=1219840.1219845
+2025-11-22 08:51:13,053 WARNING Failed to download https://aclanthology.org/P05-1005: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-11-22 08:51:19,432 WARNING Failed to download https://doi.org/10.1145/2488608.2488627: 403 Client Error: Forbidden for url: https://dl.acm.org/doi/10.1145/2488608.2488627
+2025-11-22 08:51:22,694 WARNING Failed to download https://doi.org/10.1080/16549716.2020.1785145: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/16549716.2020.1785145
+2025-11-22 08:51:24,685 WARNING Failed to download https://doi.org/10.1093/imrn/rnaa119: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article/2021/12/8807/5843658
+2025-11-22 08:51:29,129 WARNING Failed to download https://doi.org/10.1080/14786419.2021.2012671: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14786419.2021.2012671
+2025-11-22 08:51:37,667 WARNING Failed to download https://doi.org/10.1142/S0218216513500533: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0218216513500533
+2025-11-22 08:51:39,928 WARNING Failed to download https://doi.org/10.4064/SM181-2-1: 503 Server Error: Service Unavailable for url: https://www.impan.pl/pl/wydawnictwa/czasopisma-i-serie-wydawnicze/studia-mathematica/all/181/2/90625/estimates-of-the-potential-kernel-and-harnack-s-inequality-for-the-anisotropic-fractional-laplacian
+2025-11-22 08:51:41,461 WARNING Failed to download https://doi.org/10.3402/gha.v9.29189: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.3402/gha.v9.29189
+2025-11-22 08:51:41,878 WARNING Failed to download https://doi.org/10.62754/joe.v3i4.3651: 404 Client Error: Not Found for url: https://ecohumanism.co.uk/joe/ecohumanism/article/view/3651
+2025-11-22 08:51:54,364 WARNING Failed to download https://doi.org/10.1177/1934578X21993345: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1934578X21993345
+2025-11-22 08:51:56,605 WARNING Failed to download https://doi.org/10.32598/jqums.25.1.4: HTTPSConnectionPool(host='journal.qums.ac.ir', port=443): Max retries exceeded with url: /article-1-3036-en.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f7f92673750>, 'Connection to journal.qums.ac.ir timed out. (connect timeout=45)'))
+2025-11-22 08:51:58,167 WARNING Failed to download https://doi.org/10.1080/1331677X.2022.2086598: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/1331677X.2022.2086598
+2025-11-22 08:52:07,253 WARNING Failed to download https://doi.org/10.1103/PhysRevD.107.052003: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.107.052003
+2025-11-22 08:52:08,373 WARNING Failed to download https://doi.org/10.4103/0976-7800.115290: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/0976-7800.115290
+2025-11-22 08:52:26,923 WARNING Failed to download https://doi.org/10.1080/00927872.2020.1831007: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/00927872.2020.1831007
+2025-11-22 08:52:48,750 WARNING Failed to download https://doi.org/10.2139/ssrn.3978011: 403 Client Error: Forbidden for url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3978011
+2025-11-22 08:52:49,151 WARNING Failed to download https://doi.org/10.4103/ijnmr.ijnmr_174_24: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/ijnmr.ijnmr_174_24
+2025-11-22 08:53:04,297 WARNING Failed to download https://doi.org/10.4064/dm230728-21-3: 503 Server Error: Service Unavailable for url: https://www.impan.pl/get/doi/10.4064/dm230728-21-3

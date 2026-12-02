@@ -1,0 +1,2 @@
+2025-11-22 10:14:50,160 WARNING Failed to download https://dblp.org/rec/journals/coling/Evens22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/coling/Evens22
+2025-11-22 10:14:50,741 WARNING Failed to download https://doi.org/10.1162/coli_a_00453: 403 Client Error: Forbidden for url: https://direct.mit.edu/coli/article/48/4/765/112790/Martha-Palmer-and-Barbara-Di-Eugenio-Interview

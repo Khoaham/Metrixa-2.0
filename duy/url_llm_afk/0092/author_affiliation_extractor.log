@@ -1,0 +1,3 @@
+2025-11-22 10:14:50,353 WARNING Failed to download https://dblp.org/rec/journals/dm/PatkosTV23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dm/PatkosTV23
+2025-11-22 10:14:50,801 WARNING Failed to download https://dblp.org/rec/journals/symmetry/Wojcik20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/symmetry/Wojcik20
+2025-11-22 10:14:50,966 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1907-02828: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1907-02828

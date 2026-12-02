@@ -1,0 +1,6 @@
+2025-11-22 10:14:49,997 WARNING Failed to download https://dblp.org/rec/conf/icml/WolczykCOB0PKM24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/icml/WolczykCOB0PKM24
+2025-11-22 10:14:50,471 WARNING Failed to download https://doi.org/10.5897/ajmr2015.7442: 403 Client Error: Forbidden for url: https://academicjournals.org/journal/AJMR/article-abstract/A30733553264
+2025-11-22 10:14:50,678 WARNING Failed to download https://dblp.org/rec/journals/tie/DoLCCJ13: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/tie/DoLCCJ13
+2025-11-22 10:14:50,816 WARNING Failed to download https://dblp.org/rec/journals/ejc/HohlwegL16: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ejc/HohlwegL16
+2025-11-22 10:14:50,825 WARNING Failed to download https://dblp.org/rec/journals/corr/LemeshevskyNNVZ15: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/LemeshevskyNNVZ15
+2025-11-22 10:14:51,425 WARNING Failed to download https://doi.org/10.1063/1.4964958: 403 Client Error: Forbidden for url: https://pubs.aip.org/aip/acp/article/632859

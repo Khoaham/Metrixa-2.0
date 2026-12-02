@@ -1,0 +1,25 @@
+2025-11-22 08:50:13,117 WARNING Failed to download https://doi.org/10.1155/2017/5690625: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ijbm/2017/5690625/
+2025-11-22 08:50:37,541 WARNING Failed to download https://doi.org/10.1155/2015/656780: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/apm/2015/656780/
+2025-11-22 08:50:49,759 WARNING Failed to download https://doi.org/10.1080/23311932.2020.1811048: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311932.2020.1811048
+2025-11-22 08:50:51,368 WARNING Failed to download https://doi.org/10.1049/JOE.2017.0461: 403 Client Error: Forbidden for url: https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/joe.2017.0461
+2025-11-22 08:50:55,172 WARNING Failed to download https://doi.org/10.1080/14786419.2015.1023727: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14786419.2015.1023727
+2025-11-22 08:50:55,598 WARNING Failed to download https://doi.org/10.1112/jlms.12892: 403 Client Error: Forbidden for url: https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12892
+2025-11-22 08:51:00,887 WARNING Failed to download https://doi.org/10.37569/DALATUNIVERSITY.12.1.777(2022): HTTPSConnectionPool(host='tckh.dlu.edu.vn', port=443): Max retries exceeded with url: /index.php/tckhdhdl/article/view/777 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 08:51:09,896 ERROR Failed to process 270982780: LLM request failed: Expecting value: line 9 column 1 (char 44)
+2025-11-22 08:51:10,395 WARNING Failed to download https://doi.org/10.1155/2024/4159277: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2024/4159277
+2025-11-22 08:51:22,258 WARNING Failed to download https://doi.org/10.1137/070697331: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/070697331
+2025-11-22 08:51:34,223 WARNING Failed to download https://doi.org/10.59324/ejtas.2023.1(4).107: 403 Client Error: Forbidden for url: https://ejtas.com/index.php/journal/article/view/240
+2025-11-22 08:51:40,971 WARNING Failed to download https://doi.org/10.1080/23322039.2022.2127485: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23322039.2022.2127485
+2025-11-22 08:51:49,747 WARNING Failed to download https://doi.org/10.1090/S0025-5718-2010-02376-2: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-22 08:51:51,225 WARNING Failed to download https://doi.org/10.1063/1.3050319: 403 Client Error: Forbidden for url: https://pubs.aip.org/jmp/article/50/1/013518/721831/Principal-realization-of-the-Yangian-Y-gl-n
+2025-11-22 08:51:54,232 WARNING Failed to download https://doi.org/10.1155/2021/5547658: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jece/2021/5547658/
+2025-11-22 08:51:54,705 WARNING Failed to download https://doi.org/10.3402/gha.v6i0.19570: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.3402/gha.v6i0.19570
+2025-11-22 08:51:57,987 WARNING Failed to download https://doi.org/10.1142/S1793525321500345: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S1793525321500345
+2025-11-22 08:52:14,649 ERROR Failed to process 233395104: LLM request failed: Expecting value: line 87 column 1 (char 473)
+2025-11-22 08:52:23,461 WARNING Failed to download https://doi.org/10.1177/00368504221135449: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/00368504221135449
+2025-11-22 08:52:27,223 WARNING Failed to download https://doi.org/10.1080/23311975.2024.2401176: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311975.2024.2401176
+2025-11-22 08:52:31,491 WARNING Failed to download https://doi.org/10.7603/S40730-016-0034-4: 404 Client Error: Not Found for url: http://www.globalsciencejournals.com/article/10.7603/s40730-016-0034-4
+2025-11-22 08:52:40,741 WARNING Failed to download https://doi.org/10.1080/23311975.2024.2316044: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311975.2024.2316044
+2025-11-22 08:52:55,846 WARNING Failed to download https://doi.org/10.1098/rsif.2025.0167: 403 Client Error: Forbidden for url: https://royalsocietypublishing.org/doi/10.1098/rsif.2025.0167
+2025-11-22 08:52:56,264 WARNING Failed to download https://doi.org/10.1177/1354816620981519: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1354816620981519
+2025-11-22 08:53:00,881 WARNING Failed to download https://doi.org/10.1155/S0161171204301250: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/S0161171204301250

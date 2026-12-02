@@ -1,0 +1,4 @@
+2025-11-22 10:14:49,730 WARNING Failed to download https://doi.org/10.1080/02331934.2022.2132822: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/02331934.2022.2132822
+2025-11-22 10:14:50,377 WARNING Failed to download https://doi.org/10.9734/sajsse/2020/v7i330192: 403 Client Error: Forbidden for url: https://journalsajsse.com/index.php/SAJSSE/article/view/144
+2025-11-22 10:14:50,801 WARNING Failed to download https://dblp.org/rec/journals/access/XuZLYLL20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/XuZLYLL20
+2025-11-22 10:14:50,804 WARNING Failed to download https://dblp.org/rec/journals/combinatorics/ErgemlidzeGM18: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/combinatorics/ErgemlidzeGM18

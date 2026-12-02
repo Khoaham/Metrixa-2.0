@@ -1,0 +1,14 @@
+2025-11-22 08:48:45,574 WARNING Failed to download https://doi.org/10.1080/23322039.2024.2325833: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23322039.2024.2325833
+2025-11-22 08:48:46,480 WARNING Failed to download https://doi.org/10.1002/pamm.201900070: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/pamm.201900070
+2025-11-22 08:48:46,934 WARNING Failed to download https://doi.org/10.1198/jasa.2009.tm08577: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1198/jasa.2009.tm08577
+2025-11-22 08:48:50,085 WARNING Failed to download https://doi.org/10.1103/physrevlett.123.011102: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.123.011102
+2025-11-22 08:48:54,428 ERROR Failed to process 265243989: LLM output invalid JSON: Extra data: line 6 column 1 (char 104)
+Output:
+{
+  "author_affiliations": [
+    {"author": "Cao Tuong Dinh", "affiliations": ["FPT University"]}
+  ]
+}
+}
+2025-11-22 08:49:09,877 WARNING Failed to download https://doi.org/10.1093/imrn/rnaf277: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article/doi/10.1093/imrn/rnaf277/8262203
+2025-11-22 08:49:21,464 ERROR Failed to process 267406377: LLM request failed: Expecting value: line 35 column 1 (char 187)

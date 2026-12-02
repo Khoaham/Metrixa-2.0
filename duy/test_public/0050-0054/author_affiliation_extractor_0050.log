@@ -1,0 +1,90 @@
+2025-11-21 23:23:19,772 WARNING Failed to download https://doi.org/10.1155/2017/6127031: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/aa/2017/6127031/
+2025-11-21 23:23:29,041 WARNING Failed to download https://doi.org/10.1093/ptep/ptac002: 403 Client Error: Forbidden for url: https://academic.oup.com/ptep/article/doi/10.1093/ptep/ptac002/6502373
+2025-11-21 23:23:31,213 WARNING Failed to download https://doi.org/10.1155/2011/824167: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2011/824167
+2025-11-21 23:23:57,495 ERROR Failed to process 236150335: LLM request failed: Expecting value: line 7 column 1 (char 33)
+2025-11-21 23:24:04,903 WARNING Failed to download https://doi.org/10.1108/ijccsm-01-2019-0003: 403 Client Error: Forbidden for url: https://www.emerald.com/ijccsm/article/12/2/238-256/169946
+2025-11-21 23:24:09,462 WARNING Failed to download https://doi.org/10.1142/s0218196716500405: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0218196716500405
+2025-11-21 23:24:22,843 WARNING Failed to download https://doi.org/10.1145/3581783.3612817: 403 Client Error: Forbidden for url: https://dl.acm.org/doi/10.1145/3581783.3612817
+2025-11-21 23:24:27,031 WARNING Failed to download https://doi.org/10.1090/s1061-0022-06-00928-9: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:24:36,374 WARNING Failed to download https://doi.org/10.1155/2013/684760: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2013/684760
+2025-11-21 23:24:43,197 WARNING Failed to download https://doi.org/10.24198/jkp.v10i3.2056: 502 Server Error: Bad Gateway for url: https://jkp.fkep.unpad.ac.id/index.php/jkp/article/view/2056
+2025-11-21 23:24:51,996 WARNING Failed to download https://doi.org/10.5965/19847246242023e0115: HTTPSConnectionPool(host='periodicos.udesc.br', port=443): Max retries exceeded with url: /index.php/percursos/article/view/22545 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f24eba88e10>: Failed to resolve 'periodicos.udesc.br' ([Errno -2] Name or service not known)"))
+2025-11-21 23:24:55,289 WARNING Failed to download https://doi.org/10.1177/20551029211015117: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/20551029211015117
+2025-11-21 23:25:05,365 WARNING Failed to download https://doi.org/10.3904/kjm.2015.88.4.406: 403 Client Error: Forbidden for url: https://www.ekjm.org/journal/view.php?doi=10.3904/kjm.2015.88.4.406
+2025-11-21 23:25:12,902 WARNING Failed to download https://doi.org/10.1093/ijlct/ctaa067: 403 Client Error: Forbidden for url: https://academic.oup.com/ijlct/article/16/2/326/5903420
+2025-11-21 23:25:31,101 WARNING Failed to download https://doi.org/10.15625/2525-2518/56/1a/12501: 404 Client Error: Not Found for url: https://vjs.ac.vn/index.php/jst/article/view/12501
+2025-11-21 23:25:50,855 WARNING Failed to download https://doi.org/10.55593/ej.27105a4: 412 Client Error: Precondition Failed for url: https://www.tesl-ej.org/wordpress/issues/volume27/ej105/ej105a4/
+2025-11-21 23:25:51,088 WARNING Failed to download https://doi.org/10.1136/bmj.n91: 403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj.n91
+2025-11-21 23:26:09,993 WARNING Failed to download https://doi.org/10.1137/21m1464348: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/21M1464348
+2025-11-21 23:26:58,385 WARNING Failed to download https://doi.org/10.1002/hsr2.732: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/hsr2.732
+2025-11-21 23:27:09,678 WARNING Failed to download https://doi.org/10.1098/rsta.2014.0310: 403 Client Error: Forbidden for url: https://royalsocietypublishing.org/doi/10.1098/rsta.2014.0310
+2025-11-21 23:27:17,513 WARNING Failed to download https://doi.org/10.1155/2015/657965: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jps/2015/657965/
+2025-11-21 23:27:19,515 WARNING Failed to download https://doi.org/10.1002/jmv.27613: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jmv.27613
+2025-11-21 23:27:27,338 WARNING Failed to download https://doi.org/10.1080/23311886.2023.2282275: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311886.2023.2282275
+2025-11-21 23:27:31,485 WARNING Failed to download https://doi.org/10.1155/2022/5427851: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1155/2022/5427851
+2025-11-21 23:27:38,068 WARNING Failed to download https://doi.org/10.1080/09638288.2024.2346237: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/09638288.2024.2346237
+2025-11-21 23:28:09,152 ERROR Failed to process 252729866: LLM request failed: Expecting value: line 129 column 1 (char 704)
+2025-11-21 23:28:09,885 WARNING Failed to download https://doi.org/10.1080/15980316.2022.2035835: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/15980316.2022.2035835
+2025-11-21 23:28:24,453 WARNING Failed to download https://doi.org/10.23937/2469-5823/1510173: 403 Client Error: Forbidden for url: https://clinmedjournals.org/articles/ianhc/international-archives-of-nursing-and-health-care-ianhc-8-173.php?jid=ianhc
+2025-11-21 23:28:33,180 WARNING Failed to download https://doi.org/10.1111/tmi.13972: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/tmi.13972
+2025-11-21 23:28:34,010 WARNING Failed to download https://doi.org/10.1155/2021/5527519: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jnm/2021/5527519/
+2025-11-21 23:28:36,865 WARNING Failed to download https://doi.org/10.1142/s1793525323500048: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S1793525323500048
+2025-11-21 23:28:39,032 WARNING Failed to download https://doi.org/10.1155/2012/909387: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2012/909387
+2025-11-21 23:28:48,196 WARNING Failed to download https://doi.org/10.9734/sajsse/2021/v10i330263: 403 Client Error: Forbidden for url: https://journalsajsse.com/index.php/SAJSSE/article/view/189
+2025-11-21 23:28:51,655 WARNING Failed to download https://doi.org/10.1063/5.0151078: 403 Client Error: Forbidden for url: https://pubs.aip.org/pof/article/35/7/076603/2901602/On-the-motion-of-hairpin-filaments-in-the
+2025-11-21 23:28:53,228 ERROR Failed to process 119571123: LLM request failed: 500 Server Error: Internal Server Error for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-21 23:28:53,799 WARNING Failed to download https://doi.org/10.1049/rpg2.12020: 403 Client Error: Forbidden for url: https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/rpg2.12020
+2025-11-21 23:28:57,551 WARNING Failed to download https://doi.org/10.32634/0869-8155-2020-335-2-61-63: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2025-11-21 23:29:00,096 WARNING Failed to download https://doi.org/10.1142/s0217751x21500718: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0217751X21500718
+2025-11-21 23:29:08,337 WARNING Failed to download https://doi.org/10.24815/siele.v10i2.25542: HTTPSConnectionPool(host='jurnal.usk.ac.id', port=443): Max retries exceeded with url: /SiELE/article/view/25542 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-21 23:29:09,618 WARNING Failed to download https://doi.org/10.5897/jco2020.0222: 403 Client Error: Forbidden for url: https://academicjournals.org/journal/JCO/article-abstract/40BB8FA68269
+2025-11-21 23:29:12,426 WARNING Failed to download https://doi.org/10.1142/s0218196725500195: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0218196725500195
+2025-11-21 23:29:21,218 WARNING Failed to download https://doi.org/10.1103/physrevlett.119.163901: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.119.163901
+2025-11-21 23:29:33,280 WARNING Failed to download https://doi.org/10.2136/vzj2018.08.0151: 403 Client Error: Forbidden for url: https://acsess.onlinelibrary.wiley.com/doi/10.2136/vzj2018.08.0151
+2025-11-21 23:29:33,312 ERROR Failed to process 181615746: LLM request failed: Expecting value: line 43 column 1 (char 231)
+2025-11-21 23:29:38,953 WARNING Failed to download https://doi.org/10.1162/tacl_a_00445: 403 Client Error: Forbidden for url: https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00445/109272/Decomposing-and-Recomposing-Event-Structure
+2025-11-21 23:29:49,698 WARNING Failed to download https://doi.org/10.1142/s1793557112500519: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S1793557112500519
+2025-11-21 23:30:03,889 WARNING Failed to download https://doi.org/10.1080/12298093.2022.2126166: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/12298093.2022.2126166
+2025-11-21 23:30:17,283 WARNING Failed to download https://doi.org/10.1103/physrevd.103.122002: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.103.122002
+2025-11-21 23:30:43,483 WARNING Failed to download https://doi.org/10.1080/00927872.2018.1539168: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/00927872.2018.1539168
+2025-11-21 23:30:50,011 WARNING Failed to download https://doi.org/10.2166/wst.2022.051: 403 Client Error: Forbidden for url: https://iwaponline.com/wst/article/85/6/1904/86984/Evaluation-of-microbial-agents-as-corrosion-and
+2025-11-21 23:30:53,661 WARNING Failed to download https://doi.org/10.9734/ajrb/2020/v7i130129: 403 Client Error: Forbidden for url: https://journalajrb.com/index.php/AJRB/article/view/114
+2025-11-21 23:31:14,745 WARNING Failed to download https://doi.org/10.1103/physrevb.107.115154: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevB.107.115154
+2025-11-21 23:31:17,447 WARNING Failed to download https://doi.org/10.1002/ctd2.141: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/ctd2.141
+2025-11-21 23:31:21,278 WARNING Failed to download https://doi.org/10.7575/aiac.alls.v.10n.4p.95: HTTPSConnectionPool(host='www.journals.aiac.org.au', port=443): Max retries exceeded with url: /index.php/alls/article/view/5729 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f24bdc62d50>: Failed to resolve 'www.journals.aiac.org.au' ([Errno -2] Name or service not known)"))
+2025-11-21 23:31:26,537 WARNING Failed to download https://doi.org/10.1098/rsnr.2019.0034: 403 Client Error: Forbidden for url: https://royalsocietypublishing.org/doi/10.1098/rsnr.2019.0034
+2025-11-21 23:31:32,883 ERROR Failed to process 214134870: LLM request failed: Expecting value: line 53 column 1 (char 286)
+2025-11-21 23:31:46,705 WARNING Failed to download https://doi.org/10.1177/1533033820983081: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1533033820983081
+2025-11-21 23:31:47,402 WARNING Failed to download https://doi.org/10.1051/e3sconf/202126402041: 500 Server Error: Internal Server Error for url: https://www.e3s-conferences.org/10.1051/e3sconf/202126402041
+2025-11-21 23:32:03,735 WARNING Failed to download https://doi.org/10.1155/2023/3855430: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jchem/2023/3855430/
+2025-11-21 23:32:04,566 WARNING Failed to download https://doi.org/10.1103/physrevc.102.045809: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.102.045809
+2025-11-21 23:32:22,801 WARNING Failed to download https://doi.org/10.1080/17442508.2011.654344: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/17442508.2011.654344
+2025-11-21 23:32:25,006 WARNING Failed to download https://doi.org/10.1002/sstr.202300323: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/sstr.202300323
+2025-11-21 23:32:27,041 ERROR Failed to process 264082724: LLM request failed: Response ended prematurely
+2025-11-21 23:32:32,047 WARNING Failed to download https://doi.org/10.1093/imamat/hxw015: 403 Client Error: Forbidden for url: https://academic.oup.com/imamat/article-lookup/doi/10.1093/imamat/hxw015
+2025-11-21 23:32:33,548 WARNING Failed to download https://doi.org/10.1080/00927872.2024.2363948: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/00927872.2024.2363948
+2025-11-21 23:32:42,532 WARNING Failed to download https://doi.org/10.1111/geb.13889: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/geb.13889
+2025-11-21 23:32:42,728 WARNING Failed to download https://doi.org/10.1101/342949: 403 Client Error: Forbidden for url: https://www.biorxiv.org/lookup/doi/10.1101/342949
+2025-11-21 23:32:50,216 WARNING Failed to download https://doi.org/10.24940/theijhss/2019/v7/i7/hs1907-119: 403 Client Error: Forbidden for url: http://www.internationaljournalcorner.com/index.php/theijhss/article/view/146860
+2025-11-21 23:32:59,900 WARNING Failed to download https://doi.org/10.1137/23m1554801: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/23M1554801
+2025-11-21 23:33:01,558 WARNING Failed to download https://doi.org/10.1093/eurpub/ckac131.476: 403 Client Error: Forbidden for url: https://academic.oup.com/eurpub/article/doi/10.1093/eurpub/ckac131.476/6766527
+2025-11-21 23:33:09,287 WARNING Failed to download https://doi.org/10.1112/plms/pdl021: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/resolve/doi?DOI=10.1112/plms/pdl021
+2025-11-21 23:33:10,823 WARNING Failed to download https://doi.org/10.1103/physrevd.74.064011: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.74.064011
+2025-11-21 23:33:20,422 WARNING Failed to download https://doi.org/10.1155/2011/407151: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2011/407151
+2025-11-21 23:33:23,897 WARNING Failed to download https://doi.org/10.1080/1331677x.2019.1660198: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/1331677X.2019.1660198
+2025-11-21 23:33:39,161 ERROR Failed to process 2107433: LLM request failed: Expecting value: line 141 column 1 (char 770)
+2025-11-21 23:33:45,872 WARNING Failed to download https://doi.org/10.17795/compreped-40099: 403 Client Error: Forbidden for url: https://brieflands.com/journals/jcp/articles/13270
+2025-11-21 23:33:47,717 WARNING Failed to download https://doi.org/10.30574/wjarr.2024.21.1.2716: 403 Client Error: Forbidden for url: https://wjarr.com/content/analysis-svm-and-knn-detection-leaf-diseases
+2025-11-21 23:33:56,196 WARNING Failed to download https://doi.org/10.1142/s0219887815501212: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0219887815501212
+2025-11-21 23:33:56,289 WARNING Failed to download https://doi.org/10.3233/asy-221769: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.3233/ASY-221769
+2025-11-21 23:34:00,095 WARNING Failed to download https://doi.org/10.1002/rnc.6315: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/rnc.6315
+2025-11-21 23:34:16,434 ERROR Failed to process 277628258: LLM output invalid JSON: Expecting ',' delimiter: line 5 column 50 (char 185)
+Output:
+{
+  "author_affiliations": [
+    {"author": "A. Tolosa-Delgado", "affiliations": []},
+    {"author": "J. L. Tain", "affiliations": []},
+    {"author": "M. Reichert", "affiliations": []}
+2025-11-21 23:34:26,832 WARNING Failed to download https://doi.org/10.1049/iet-cps.2019.0029: 403 Client Error: Forbidden for url: https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-cps.2019.0029
+2025-11-21 23:34:55,264 WARNING Failed to download https://doi.org/10.1090/conm/678/13651: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:37:58,600 INFO Wrote 366 papers to /home/dtth/proj_paper/duy/test_public/0050-0054/author_affiliations0050.json

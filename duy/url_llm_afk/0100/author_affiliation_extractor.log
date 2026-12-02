@@ -1,0 +1,27 @@
+2025-11-22 10:15:02,210 WARNING Failed to download https://dblp.org/rec/conf/colt/CriscitielloB23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/colt/CriscitielloB23
+2025-11-22 10:15:02,898 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1708-00774: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1708-00774
+2025-11-22 10:15:14,254 WARNING Failed to download https://dblp.org/rec/journals/qic/WernerW01: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/qic/WernerW01
+2025-11-22 10:15:15,382 WARNING Failed to download https://doi.org/10.1097/scs.0000000000010911: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1097/SCS.0000000000010911
+2025-11-22 10:15:29,672 WARNING Failed to download https://doi.org/10.1142/s0219891615500149: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0219891615500149
+2025-11-22 10:15:43,093 WARNING Failed to download https://doi.org/10.1002/adma.202402979: 403 Client Error: Forbidden for url: https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202402979
+2025-11-22 10:15:48,437 WARNING Failed to download https://doi.org/10.1111/sapm.12737: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/sapm.12737
+2025-11-22 10:15:57,987 WARNING Failed to download https://doi.org/10.1177/00368504241312582: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/00368504241312582
+2025-11-22 10:16:01,852 WARNING Failed to download https://doi.org/10.1080/23322039.2020.1829802: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23322039.2020.1829802
+2025-11-22 10:16:02,947 ERROR Failed to process 119136371: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The reasoning process follows the provided rules and schema step-by-step:
+
+1. **Evaluate data sources per priority order**: The primary source is the DOI landing page (10.1142/s0219891615500149), followed by the arXiv HTML page (1402.2526), and others. However, only the document snippet ("OpenAlex") is provided, which contains no author names or affiliation details. Unreachable or absent sources (e.g., full DOI or arXiv pages) are skipped.
+
+2. **Check for authors in available data**: The document snippet lacks any author information, so no authors can be extracted.
+
+3. **Apply Vietnamese institution filtering**: The reference list explicitly states "No Vietnamese institutions provided," resulting in an empty list of valid institutions. Even if authors were present, no affiliations would match.
+
+4. **Determine output structure**: With no extractable authors and no matching Vietnamese institutions, the "author_affiliations" array remains empty, adhering to the schema and rules that only list authors with verified Vietnamese affiliations from the reference list.

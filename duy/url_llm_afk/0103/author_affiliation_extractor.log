@@ -1,0 +1,15 @@
+2025-11-22 10:15:01,857 WARNING Failed to download https://dblp.org/rec/journals/axioms/MainarPR24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/axioms/MainarPR24
+2025-11-22 10:15:02,862 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2002-11978: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2002-11978
+2025-11-22 10:15:03,261 WARNING Failed to download https://doi.org/10.1002/mma.6746: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/mma.6746
+2025-11-22 10:15:03,581 WARNING Failed to download https://doi.org/10.1097/ms9.0000000000001323: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1097/MS9.0000000000001323
+2025-11-22 10:15:10,141 WARNING Failed to download https://dblp.org/rec/journals/aml/Shelah03: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/aml/Shelah03
+2025-11-22 10:15:17,235 WARNING Failed to download https://dblp.org/rec/journals/access/LinLHNLL22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/LinLHNLL22
+2025-11-22 10:15:19,319 WARNING Failed to download https://doi.org/10.1177/17455065211017068: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/17455065211017068
+2025-11-22 10:15:32,052 WARNING Failed to download https://doi.org/10.1002/adma.202110239: 403 Client Error: Forbidden for url: https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202110239
+2025-11-22 10:15:37,461 WARNING Failed to download https://doi.org/10.1063/5.0127927: 403 Client Error: Forbidden for url: https://pubs.aip.org/jmp/article/64/1/011704/2870604/Conformal-Yang-Baxter-equation-on-Cur-sl2-C
+2025-11-22 10:15:38,321 WARNING Failed to download https://dblp.org/rec/journals/access/ThiTP23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/ThiTP23
+2025-11-22 10:15:38,843 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2210-15949: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2210-15949
+2025-11-22 10:15:40,676 WARNING Failed to download https://doi.org/10.1103/physreva.111.012626: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevA.111.012626
+2025-11-22 10:15:42,756 WARNING Failed to download https://doi.org/10.3748/wjg.v16.i3.395: 403 Client Error: Forbidden for url: https://www.wjgnet.com/1007-9327/full/v16/i3/395.htm
+2025-11-22 10:15:46,048 WARNING Failed to download https://dblp.org/rec/journals/corr/AvendiNH15: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/AvendiNH15
+2025-11-22 10:15:54,613 WARNING Failed to download https://doi.org/10.35382/18594816.1.39.2020.569: 404 Client Error: Not Found for url: https://journal.tvu.edu.vn/index.php/journal/article/view/569

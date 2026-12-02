@@ -1,0 +1,2 @@
+2025-11-22 10:14:50,811 WARNING Failed to download https://doi.org/10.1103/physrevd.77.015017: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.77.015017
+2025-11-22 10:14:51,171 WARNING Failed to download https://doi.org/10.12775/tmna.2014.006: HTTPConnectionPool(host='www.apcz.pl', port=80): Max retries exceeded with url: /czasopisma/index.php/TMNA/article/view/TMNA.2014.006 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f72c69ef9d0>: Failed to establish a new connection: [Errno 111] Connection refused'))

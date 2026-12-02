@@ -1,0 +1,5 @@
+2025-11-22 08:48:53,390 WARNING Failed to download https://doi.org/10.1137/24m1641695: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/24M1641695
+2025-11-22 08:49:01,803 WARNING Failed to download https://doi.org/10.1080/0731129x.2025.2476303: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/0731129X.2025.2476303
+2025-11-22 08:49:05,006 WARNING Failed to download https://doi.org/10.1103/physreve.107.055006: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevE.107.055006
+2025-11-22 08:49:25,368 WARNING Failed to download https://doi.org/10.1155/2021/8894768: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ijce/2021/8894768/
+2025-11-22 08:49:28,186 WARNING Failed to download https://doi.org/10.1080/03081087.2023.2262092: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2023.2262092

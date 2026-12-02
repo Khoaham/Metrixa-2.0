@@ -1,0 +1,5 @@
+2025-11-22 10:15:02,758 WARNING Failed to download https://dblp.org/rec/journals/eor/YeraLR19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/eor/YeraLR19
+2025-11-22 10:15:05,527 WARNING Failed to download https://doi.org/10.3904/kjim.2022.281: 403 Client Error: Forbidden for url: https://www.kjim.org/journal/view.php?doi=10.3904/kjim.2022.281
+2025-11-22 10:15:33,553 WARNING Failed to download https://doi.org/10.3989/ajbm.2394: HTTPSConnectionPool(host='rjb.revistas.csic.es', port=443): Max retries exceeded with url: /index.php/rjb/article/view/413 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)')))
+2025-11-22 10:15:41,011 ERROR Failed to process 12454648: LLM request failed: Expecting value: line 113 column 1 (char 616)
+2025-11-22 10:15:58,020 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2404-04511: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2404-04511

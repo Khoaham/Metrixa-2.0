@@ -1,0 +1,27 @@
+2025-11-22 08:50:12,378 WARNING Failed to download https://doi.org/10.1177/00202940241260178: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/00202940241260178
+2025-11-22 08:50:13,792 WARNING Failed to download https://doi.org/10.1137/110836766: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/110836766
+2025-11-22 08:50:25,751 WARNING Failed to download https://doi.org/10.1002/ajp.23590: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/ajp.23590
+2025-11-22 08:50:26,479 WARNING Failed to download https://doi.org/10.1103/PhysRevLett.111.181801: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.111.181801
+2025-11-22 08:50:33,274 WARNING Failed to download https://doi.org/10.1155/2011/278062: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2011/278062
+2025-11-22 08:50:42,281 WARNING Failed to download https://doi.org/10.1080/23311975.2024.2371067: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311975.2024.2371067
+2025-11-22 08:50:45,164 WARNING Failed to download https://doi.org/10.18517/IJASEIT.8.1.3759: 403 Client Error: Forbidden for url: https://ijaseit.insightsociety.org/index.php?option=com_content&view=article&id=9&Itemid=1&article_id=3759
+2025-11-22 08:50:59,323 WARNING Failed to download https://doi.org/10.1093/imrn/rnw099: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article/2017/10/3050/3061033/
+2025-11-22 08:51:10,816 WARNING Failed to download https://doi.org/10.1142/S0217751X18502214: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0217751X18502214
+2025-11-22 08:51:12,640 ERROR Failed to process 248572147: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 08:51:12,726 WARNING Failed to download https://doi.org/10.31039/jomeino.2024.8.2.2: HTTPSConnectionPool(host='jomeino.com', port=443): Max retries exceeded with url: /index.php/jomeino/article/view/2 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fe1ddbca210>, 'Connection to jomeino.com timed out. (connect timeout=45)'))
+2025-11-22 08:51:24,671 WARNING Failed to download https://doi.org/10.1177/1475472X221107356: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1475472X221107356
+2025-11-22 08:51:25,093 WARNING Failed to download https://doi.org/10.1093/IMRN/RNX231: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article/2019/15/4707/4607907
+2025-11-22 08:51:27,556 WARNING Failed to download https://doi.org/10.1002/ece3.71054: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/ece3.71054
+2025-11-22 08:51:31,085 WARNING Failed to download https://doi.org/10.1112/jlms.70066: 403 Client Error: Forbidden for url: https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.70066
+2025-11-22 08:51:33,958 WARNING Failed to download https://doi.org/10.1029/2021MS002812: 403 Client Error: Forbidden for url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021MS002812
+2025-11-22 08:51:48,525 WARNING Failed to download https://doi.org/10.1080/23322039.2022.2160044: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23322039.2022.2160044
+2025-11-22 08:51:57,742 WARNING Failed to download https://doi.org/10.1155/2017/5904125: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2017/5904125
+2025-11-22 08:51:59,161 WARNING Failed to download https://doi.org/10.32598/JCCNC.6.4.238.2: HTTPConnectionPool(host='jccnc.iums.ac.ir', port=80): Max retries exceeded with url: /article-1-279-en.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7fe1ddb8dae0>, 'Connection to jccnc.iums.ac.ir timed out. (connect timeout=45)'))
+2025-11-22 08:52:07,606 WARNING Failed to download https://doi.org/10.1080/15140326.2024.2339610: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/15140326.2024.2339610
+2025-11-22 08:52:21,471 WARNING Failed to download https://doi.org/10.1161/JAHA.125.041406: 403 Client Error: Forbidden for url: https://www.ahajournals.org/doi/10.1161/JAHA.125.041406
+2025-11-22 08:52:28,385 WARNING Failed to download https://doi.org/10.24857/rgsa.v18n12-025: 522 Server Error: <none> for url: https://rgsa.openaccesspublications.org/rgsa/article/view/10187
+2025-11-22 08:52:34,765 WARNING Failed to download https://doi.org/10.1090/S0002-9939-2014-12159-9: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-22 08:52:37,320 WARNING Failed to download https://doi.org/10.1080/12298093.2021.1968624: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/12298093.2021.1968624
+2025-11-22 08:52:38,160 WARNING Failed to download https://doi.org/10.1137/16M1083256: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/16M1083256
+2025-11-22 08:52:42,305 WARNING Failed to download https://doi.org/10.4103/jehp.jehp_1002_20: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/jehp.jehp_1002_20
+2025-11-22 08:52:56,895 WARNING Failed to download https://doi.org/10.1155/2012/606179: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ccrp/2012/606179/

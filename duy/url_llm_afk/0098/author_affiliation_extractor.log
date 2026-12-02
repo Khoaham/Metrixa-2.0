@@ -1,0 +1,16 @@
+2025-11-22 10:15:10,265 WARNING Failed to download https://doi.org/10.9734/ajb2t/2023/v9i2179: 403 Client Error: Forbidden for url: https://journalajb2t.com/index.php/AJB2T/article/view/179
+2025-11-22 10:15:12,426 WARNING Failed to download https://doi.org/10.5402/2011/151474: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/isrn/2011/151474/
+2025-11-22 10:15:17,263 WARNING Failed to download https://dblp.org/rec/journals/corr/Yordzhev13b: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/Yordzhev13b
+2025-11-22 10:15:19,604 WARNING Failed to download https://dblp.org/rec/journals/access/ChoiHMQAKJ21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/ChoiHMQAKJ21
+2025-11-22 10:15:20,978 WARNING Failed to download https://doi.org/10.1177/08944393211056229: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/08944393211056229
+2025-11-22 10:15:21,516 WARNING Failed to download https://doi.org/10.9770/jesi.2023.10.3(16): 403 Client Error: Forbidden for url: https://jssidoi.org/jesi/article/1064
+2025-11-22 10:15:26,409 WARNING Failed to download https://doi.org/10.1103/physrevd.53.r6725: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.53.R6725
+2025-11-22 10:15:37,347 WARNING Failed to download https://doi.org/10.1080/03081087.2022.2160422: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2022.2160422
+2025-11-22 10:15:41,428 WARNING Failed to download https://dblp.org/rec/journals/jml/Pischke24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jml/Pischke24
+2025-11-22 10:15:41,661 WARNING Failed to download https://doi.org/10.1142/s0219061323500083: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0219061323500083
+2025-11-22 10:15:43,075 WARNING Failed to download https://doi.org/10.2748/tmj.20230227a: 403 Client Error: Forbidden for url: https://projecteuclid.org/journals/tohoku-mathematical-journal/volume-76/issue-4/On-generalized-Fuchs-theorem-over-p-adic-polyannuli/10.2748/tmj.20230227a.full
+2025-11-22 10:15:43,697 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1906-06727: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1906-06727
+2025-11-22 10:15:52,617 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1910-07012: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1910-07012
+2025-11-22 10:15:54,107 WARNING Failed to download https://dblp.org/rec/journals/jap/Bibinger24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jap/Bibinger24
+2025-11-22 10:16:01,543 ERROR Failed to process 221755459: LLM request failed: 503 Server Error: Service Temporarily Unavailable for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-22 10:16:02,628 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2504-16028: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2504-16028

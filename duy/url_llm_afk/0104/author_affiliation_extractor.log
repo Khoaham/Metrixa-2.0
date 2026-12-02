@@ -1,0 +1,10 @@
+2025-11-22 10:15:02,234 WARNING Failed to download https://doi.org/10.1002/acs.3152: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/acs.3152
+2025-11-22 10:15:02,235 WARNING Failed to download https://dblp.org/rec/journals/jctb/GaramvolgyiJK24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jctb/GaramvolgyiJK24
+2025-11-22 10:15:02,713 WARNING Failed to download https://doi.org/10.1142/s0217979220502549: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0217979220502549
+2025-11-22 10:15:11,498 WARNING Failed to download https://doi.org/10.1155/s1026022600000509: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/S1026022600000509
+2025-11-22 10:15:18,142 WARNING Failed to download https://dblp.org/rec/journals/jc/Rastogi24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jc/Rastogi24
+2025-11-22 10:15:29,913 WARNING Failed to download https://doi.org/10.1098/rspa.2018.0358: 403 Client Error: Forbidden for url: https://royalsocietypublishing.org/doi/10.1098/rspa.2018.0358
+2025-11-22 10:15:31,142 WARNING Failed to download https://dblp.org/rec/journals/symmetry/PoklukarZ22a: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/symmetry/PoklukarZ22a
+2025-11-22 10:15:33,917 WARNING Failed to download https://doi.org/10.29227/im-2020-02-21: 406 Client Error: Not Acceptable for url: https://inz-min.online/index.php/im/article/view/947
+2025-11-22 10:15:59,641 WARNING Failed to download https://dblp.org/rec/journals/dm/BresarDKK14: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dm/BresarDKK14
+2025-11-22 10:16:01,293 WARNING Failed to download https://dblp.org/rec/journals/acs/Liberti22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/acs/Liberti22

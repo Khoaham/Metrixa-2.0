@@ -1,0 +1,14 @@
+2025-11-22 10:15:01,628 WARNING Failed to download https://dblp.org/rec/journals/jcloudc/LongYSZHC24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jcloudc/LongYSZHC24
+2025-11-22 10:15:01,780 WARNING Failed to download https://dblp.org/rec/conf/cvpr/CorviCPNV23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/cvpr/CorviCPNV23
+2025-11-22 10:15:02,588 WARNING Failed to download https://dblp.org/rec/journals/axioms/Sebastian15: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/axioms/Sebastian15
+2025-11-22 10:15:03,214 WARNING Failed to download https://doi.org/10.3904/kjm.2018.93.1.55: 403 Client Error: Forbidden for url: https://www.ekjm.org/journal/view.php?doi=10.3904/kjm.2018.93.1.55
+2025-11-22 10:15:04,521 WARNING Failed to download https://dblp.org/rec/journals/sensors/LiCLWWHW24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/sensors/LiCLWWHW24
+2025-11-22 10:15:11,711 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1107-4851: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1107-4851
+2025-11-22 10:15:25,658 WARNING Failed to download https://dblp.org/rec/journals/appml/TuanXTL18: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/appml/TuanXTL18
+2025-11-22 10:15:25,670 WARNING Failed to download https://dblp.org/rec/journals/access/NguyenS19a: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/NguyenS19a
+2025-11-22 10:15:30,647 WARNING Failed to download https://doi.org/10.1080/19942060.2019.1624197: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/19942060.2019.1624197
+2025-11-22 10:15:31,986 WARNING Failed to download https://dblp.org/rec/journals/dm/AlamedaKMY22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dm/AlamedaKMY22
+2025-11-22 10:15:42,701 WARNING Failed to download https://doi.org/10.4314/jasem.v24i9.18: 403 Client Error: Forbidden for url: https://www.ajol.info/index.php/jasem/article/view/200630
+2025-11-22 10:15:44,930 WARNING Failed to download https://doi.org/10.34069/ai/2020.29.05.26: 403 Client Error: Forbidden for url: https://www.amazoniainvestiga.info/index.php/amazonia/article/view/1312/1240
+2025-11-22 10:15:59,391 WARNING Failed to download https://doi.org/10.4132/jptm.2023.12.07: 403 Client Error: Forbidden for url: https://www.jpatholtm.org/journal/view.php?doi=10.4132/jptm.2023.12.07
+2025-11-22 10:16:00,018 WARNING Failed to download https://doi.org/10.13189/fst.2017.050102: HTTPSConnectionPool(host='www.hrpub.org', port=443): Max retries exceeded with url: /journals/article_info.php?aid=5317 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))

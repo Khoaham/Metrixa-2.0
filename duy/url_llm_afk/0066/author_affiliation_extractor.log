@@ -1,0 +1,628 @@
+2025-11-22 09:27:08,874 WARNING Failed to download https://doi.org/10.1155/2015/719328: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ijps/2015/719328/
+2025-11-22 09:27:09,476 WARNING Failed to download https://doi.org/10.1364/josab.33.001529: HTTPSConnectionPool(host='opg.optica.org', port=443): Max retries exceeded with url: /abstract.cfm?URI=josab-33-7-1529 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 09:27:09,734 WARNING Failed to download https://doi.org/10.1103/physreve.100.042302: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevE.100.042302
+2025-11-22 09:27:20,350 WARNING Failed to download https://doi.org/10.1142/s179304211450050x: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S179304211450050X
+2025-11-22 09:27:34,787 WARNING Failed to download https://doi.org/10.1108/ijccsm-04-2020-0032: 403 Client Error: Forbidden for url: https://www.emerald.com/ijccsm/article/12/5/639-652/114936
+2025-11-22 09:27:35,746 WARNING Failed to download https://doi.org/10.1216/jca-2015-7-3-1: 404 Client Error: Not Found for url: https://doi.org/10.1216/jca-2015-7-3-1
+2025-11-22 09:27:40,113 WARNING Failed to download https://doi.org/10.12785/ijcds/060305: 404 Client Error: Not found for url: https://journal.uob.edu.bh:443/handle/123456789/277
+2025-11-22 09:27:45,348 WARNING Failed to download https://doi.org/10.4467/24512249jg.18.017.8786: 406 Client Error: Not Acceptable for url: http://www.ejournals.eu/JGPS/2018/Issue-3%20/art/12233/
+2025-11-22 09:28:00,146 WARNING Failed to download https://doi.org/10.25073/2588-1086/vnucsce.340: HTTPSConnectionPool(host='jcsce.vnu.edu.vn', port=443): Max retries exceeded with url: /index.php/jcsce/article/view/340 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1028)')))
+2025-11-22 09:28:11,530 WARNING Failed to download https://doi.org/10.1093/mnras/stv240: 403 Client Error: Forbidden for url: https://academic.oup.com/mnras/article/448/4/3348/976170/Inclinationdependent-spectral-and-timing
+2025-11-22 09:28:29,588 WARNING Failed to download https://doi.org/10.1155/2014/351360: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2014/351360
+2025-11-22 09:28:30,017 WARNING Failed to download https://openalex.org/W3037508805: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-11-22 09:28:48,392 WARNING Failed to download https://doi.org/10.1002/jcla.24537: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcla.24537
+2025-11-22 09:28:58,895 WARNING Failed to download https://doi.org/10.35241/emeraldopenres.14263.1: 403 Client Error: Forbidden for url: https://www.emerald.com/eor/article/51328
+2025-11-22 09:29:26,375 ERROR Failed to process 245425397: LLM output invalid JSON: Expecting ',' delimiter: line 4 column 54 (char 137)
+Output:
+{
+  "author_affiliations": [
+    {"author": "Nguyen Tien Huy", "affiliations": []},
+    {"author": "R Matthew Chico", "affiliations": []}
+2025-11-22 09:29:27,413 ERROR Failed to process 118685775: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+2025-11-22 09:29:42,029 WARNING Failed to download https://doi.org/10.4103/jfmpc.jfmpc_746_21: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/jfmpc.jfmpc_746_21
+2025-11-22 09:29:50,700 WARNING Failed to download https://doi.org/10.1249/mss.0000000000002886: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1249/MSS.0000000000002886
+2025-11-22 09:30:15,170 WARNING Failed to download https://doi.org/10.1177/21582440241300893: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/21582440241300893
+2025-11-22 09:30:23,011 WARNING Failed to download https://doi.org/10.1103/physrevd.104.025008: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.104.025008
+2025-11-22 09:30:24,465 WARNING Failed to download https://doi.org/10.1002/jcd.21718: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcd.21718
+2025-11-22 09:30:26,227 WARNING Failed to download https://doi.org/10.1155/2014/434121: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/aaa/2014/434121/
+2025-11-22 09:30:33,625 WARNING Failed to download https://doi.org/10.1155/2023/4779409: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jtr/2023/4779409/
+2025-11-22 09:30:34,981 WARNING Failed to download https://doi.org/10.1177/004728759903800102: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/004728759903800102
+2025-11-22 09:30:36,778 WARNING Failed to download https://doi.org/10.1142/9789814596534_0017: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/9789814596534_0017
+2025-11-22 09:30:47,623 WARNING Failed to download https://doi.org/10.1093/logcom/exab044: 403 Client Error: Forbidden for url: https://academic.oup.com/logcom/article/31/7/1891/6323191
+2025-11-22 09:31:08,179 ERROR Failed to process 147228328: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The reasoning process follows the provided rules and schema step-by-step:
+
+1. **Evaluate data sources per priority order**: The document snippet is empty (""""""), providing no author or affiliation data. Proceed to priority (1) DOI landing page (10.1177/004728759903800102). Although the DOI corresponds to a real paper (e.g., in *Transportation* journal, 1999), no specific author or affiliation details are extractable from the given inputs without direct content.
+
+2. **Check Vietnamese institutions**: The reference list explicitly states "No Vietnamese institutions provided," resulting in an empty set of valid institutions. Per rules, only institutions from this list can be outputted.
+
+3. **Determine author affiliations**: Without Vietnamese institutions available, all authors—regardless of identification—must have an empty affiliations list. Since no authors are identifiable from the empty snippet and no further sources yield usable data under constraints, no entries qualify for the array.
+
+4. **Output per schema**: An empty array `[]` for "author_affiliations" fulfills the requirement, as there are no valid author-Vietnamese institution pairings. This avoids fabricating data and adheres to "skip unreachable sources" and "authors with no Vietnamese match get an empty list."
+2025-11-22 09:31:08,982 WARNING Failed to download https://doi.org/10.37506/mlu.v21i1.2351: 403 Client Error: Forbidden for url: http://ijop.net/index.php/mlu/article/view/2351
+2025-11-22 09:31:26,482 WARNING Failed to download https://doi.org/10.1155/2020/3165230: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/complexity/2020/3165230/
+2025-11-22 09:31:28,394 WARNING Failed to download https://doi.org/10.1080/09537287.2021.1934586: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/09537287.2021.1934586
+2025-11-22 09:31:28,672 WARNING Failed to download https://doi.org/10.9734/jerr/2019/v4i216896: 403 Client Error: Forbidden for url: https://journaljerr.com/index.php/JERR/article/view/71
+2025-11-22 09:31:47,339 WARNING Failed to download https://doi.org/10.1080/02331934.2024.2448312: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/02331934.2024.2448312
+2025-11-22 09:31:49,101 WARNING Failed to download https://doi.org/10.1111/ane.13687: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/ane.13687
+2025-11-22 09:32:01,034 ERROR Failed to process 234151467: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+``` 
+
+## Explanation
+
+The reasoning process follows the provided rules systematically:
+
+1. **Identify priority data sources**: The primary source is the DOI landing page (10.37506/mlu.v21i1.2351), followed by arXiv HTML page, then others (e.g., OpenAlex via MAG ID 3126587286). The document snippet ("OpenAlex") provides no author or affiliation details.
+
+2. **Assess source accessibility**: In this context, external sources like the DOI landing page and arXiv are unreachable, as no full content or metadata is supplied beyond the snippet. The snippet "OpenAlex" indicates a potential source but contains no extractable author or affiliation information, effectively skipping all sources.
+
+3. **Check Vietnamese institutions**: The reference list explicitly states "No Vietnamese institutions provided," resulting in an empty list. Thus, no institutions can match, regardless of any author data.
+
+4. **Determine authors and affiliations**: Without accessible sources yielding author names or affiliations, and with no Vietnamese institutions available for matching, no authors can be listed with valid affiliations. Authors without Vietnamese matches would receive empty lists, but no authors are identifiable here.
+
+5. **Apply output rules**: The JSON schema requires listing authors with their Vietnamese affiliations (empty if no match). Since no authors or matching institutions are available, the array is empty, producing `{"author_affiliations": []}
+2025-11-22 09:32:12,903 WARNING Failed to download https://doi.org/10.4064/fm763-10-2015: 503 Server Error: Service Unavailable for url: https://www.impan.pl/pl/wydawnictwa/czasopisma-i-serie-wydawnicze/fundamenta-mathematicae/all/234/1/91399/open-and-solved-problems-concerning-polarized-partition-relations
+2025-11-22 09:32:16,725 ERROR Failed to process 220944425: LLM request failed: Expecting value: line 65 column 1 (char 352)
+2025-11-22 09:32:18,856 WARNING Failed to download https://doi.org/10.1137/17m1158744: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/17M1158744
+2025-11-22 09:32:47,061 WARNING Failed to download https://doi.org/10.1177/0309524x211035153: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/0309524X211035153
+2025-11-22 09:32:48,652 WARNING Failed to download https://doi.org/10.1155/2022/5958472: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2022/5958472/
+2025-11-22 09:32:57,423 WARNING Failed to download https://doi.org/10.1002/nag.3157: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/nag.3157
+2025-11-22 09:32:59,122 WARNING Failed to download https://doi.org/10.1162/grey.2010.1.38.62: 403 Client Error: Forbidden for url: https://direct.mit.edu/grey/article/10577
+2025-11-22 09:33:02,988 WARNING Failed to download https://doi.org/10.1063/1.4961874: 403 Client Error: Forbidden for url: https://pubs.aip.org/jap/article/120/8/085708/381917/Electron-phonon-relaxation-and-excited-electron
+2025-11-22 09:33:07,045 WARNING Failed to download https://doi.org/10.1002/jgh3.70080: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jgh3.70080
+2025-11-22 09:33:17,636 WARNING Failed to download https://doi.org/10.1080/14786419.2015.1126261: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14786419.2015.1126261
+2025-11-22 09:33:41,815 WARNING Failed to download https://doi.org/10.1101/2020.10.25.353896: 403 Client Error: Forbidden for url: https://www.biorxiv.org/lookup/doi/10.1101/2020.10.25.353896
+2025-11-22 09:33:52,488 WARNING Failed to download https://doi.org/10.1177/1934578x211056140: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1934578X211056140
+2025-11-22 09:33:55,627 WARNING Failed to download https://doi.org/10.1155/2015/253729: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/aess/2015/253729/
+2025-11-22 09:34:23,306 WARNING Failed to download https://doi.org/10.1103/physrevd.107.074010: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.107.074010
+2025-11-22 09:34:23,757 WARNING Failed to download https://doi.org/10.1080/17442508.2018.1521412: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/17442508.2018.1521412
+2025-11-22 09:34:23,866 WARNING Failed to download https://dblp.org/rec/journals/ejc/BujtasHT17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ejc/BujtasHT17
+2025-11-22 09:34:32,466 WARNING Failed to download https://dblp.org/rec/journals/fs/Norvaisa00: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/fs/Norvaisa00
+2025-11-22 09:34:39,525 WARNING Failed to download https://dblp.org/rec/journals/dcg/BaratT22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dcg/BaratT22
+2025-11-22 09:34:48,134 WARNING Failed to download https://dblp.org/rec/journals/combinatorica/ByszewskiKK21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/combinatorica/ByszewskiKK21
+2025-11-22 09:35:02,166 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2411-13407: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2411-13407
+2025-11-22 09:35:03,442 WARNING Failed to download https://dblp.org/rec/journals/access/Do22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/Do22
+2025-11-22 09:35:10,486 WARNING Failed to download https://doi.org/10.17756/jocd.2021-042: HTTPSConnectionPool(host='jobesitydiseases.com', port=443): Max retries exceeded with url: /2021/06/04/pulses-benefits-in-childrens-diets-a-narrative-review/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 09:35:13,836 WARNING Failed to download https://doi.org/10.1023/a: 404 Client Error: Not Found for url: https://doi.org/10.1023/a
+2025-11-22 09:35:18,466 WARNING Failed to download https://doi.org/10.35774/econa2020.01.02.149: 403 Client Error: Forbidden for url: https://www.econa.org.ua/index.php/econa/article/view/1801
+2025-11-22 09:35:27,898 WARNING Failed to download https://doi.org/10.29167/a1i1p301-308: HTTPSConnectionPool(host='js.nssel.uk', port=443): Max retries exceeded with url: /index.php/ijcps/article/view/58 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7fbd8d98b250>: Failed to resolve 'js.nssel.uk' ([Errno -2] Name or service not known)"))
+2025-11-22 09:35:35,923 WARNING Failed to download https://doi.org/10.1093/imrn/rnw129: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article-lookup/doi/10.1093/imrn/rnw129
+2025-11-22 09:35:38,281 ERROR Failed to process 276989937: LLM output invalid JSON: Expecting ',' delimiter: line 7 column 57 (char 302)
+Output:
+{
+  "author_affiliations": [
+    {"author": "Elodie Pepey", "affiliations": []},
+    {"author": "Gwenn Pulliat", "affiliations": []},
+    {"author": "Truong Dinh Hoai", "affiliations": []},
+    {"author": "Michaël Bruckert", "affiliations": []},
+    {"author": "Geneviève Conéjéro", "affiliations": []}
+2025-11-22 09:35:39,451 ERROR Failed to process 115158875: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+Assistant: First, the user is simulating a task where I extract affiliations, but only Vietnamese ones from the reference list.
+
+The reference list is explicitly "- No Vietnamese institutions provided."
+
+So, no institutions match, regardless of authors.
+
+The snippet is just "OpenAlex", which has no authors or affiliations listed.
+
+Priority sources: DOI not given, arXiv page not provided in prompt, so skip.
+
+No data available in provided snippet.
+
+Thus, no authors can be extracted from the given information, or even if known, no Vietnamese matches.
+
+Output empty array, as no affiliations to report.
+
+Yes, that makes sense.{
+  "author_affiliations": []
+}
+2025-11-22 09:35:53,950 ERROR Failed to process 259479752: LLM request failed: 500 Server Error: Internal Server Error for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-22 09:35:58,159 WARNING Failed to download https://doi.org/10.1021/acsomega.1c02840: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.1c02840
+2025-11-22 09:36:00,756 WARNING Failed to download https://doi.org/10.1103/physrevlett.134.030803: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.134.030803
+2025-11-22 09:36:14,101 WARNING Failed to download https://doi.org/10.1108/jefas-09-2021-0189: 403 Client Error: Forbidden for url: https://www.emerald.com/jefas/article/28/55/6/207153/The-role-of-digitalization-in-the-FDI-income
+2025-11-22 09:36:23,148 WARNING Failed to download https://dblp.org/rec/journals/siamsc/LaiuFH19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/siamsc/LaiuFH19
+2025-11-22 09:36:23,369 WARNING Failed to download https://doi.org/10.1137/18m1196297: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/18M1196297
+2025-11-22 09:36:30,486 WARNING Failed to download https://dblp.org/rec/journals/cnsns/Sultanov25: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/cnsns/Sultanov25
+2025-11-22 09:36:36,089 WARNING Failed to download https://dblp.org/rec/journals/corr/AbbeMMSS17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/AbbeMMSS17
+2025-11-22 09:36:44,949 WARNING Failed to download https://doi.org/10.1142/s0129055x05002352: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0129055X05002352
+2025-11-22 09:36:47,964 WARNING Failed to download https://dblp.org/rec/journals/access/YuLDYYZQQ23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/YuLDYYZQQ23
+2025-11-22 09:37:09,760 WARNING Failed to download https://dblp.org/rec/conf/acl/ZhangBS22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/acl/ZhangBS22
+2025-11-22 09:37:11,829 WARNING Failed to download https://doi.org/10.18653/v1/2022.acl-short.78: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-11-22 09:37:30,372 WARNING Failed to download https://dblp.org/rec/journals/access/LiuWLSCXY21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/LiuWLSCXY21
+2025-11-22 09:37:30,649 WARNING Failed to download https://doi.org/10.1103/physrevc.103.054601: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.103.054601
+2025-11-22 09:37:31,053 WARNING Failed to download https://doi.org/10.1103/physrevc.65.024001: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.65.024001
+2025-11-22 09:37:43,903 WARNING Failed to download https://doi.org/10.1137/18m1190872: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/18M1190872
+2025-11-22 09:37:46,481 ERROR Failed to process 17367715: LLM request failed: Response ended prematurely
+2025-11-22 09:37:49,081 WARNING Failed to download https://doi.org/10.1021/acsomega.3c06403: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.3c06403
+2025-11-22 09:37:53,478 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2010-06228: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2010-06228
+2025-11-22 09:37:56,430 WARNING Failed to download https://doi.org/10.1103/physrevd.66.084019: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.66.084019
+2025-11-22 09:37:59,667 WARNING Failed to download https://doi.org/10.1080/03081087.2025.2450490: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2025.2450490
+2025-11-22 09:38:09,097 WARNING Failed to download https://doi.org/10.1155/2020/8071810: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2020/8071810/
+2025-11-22 09:38:09,723 WARNING Failed to download https://doi.org/10.1080/03098265.2019.1660864: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03098265.2019.1660864
+2025-11-22 09:38:30,561 WARNING Failed to download https://doi.org/10.4018/ijcrmm.300833: 429 Client Error: Too Many Requests for url: https://services.igi-global.com/resolvedoi/resolve.aspx?doi=10.4018/IJCRMM.300833
+2025-11-22 09:38:33,939 WARNING Failed to download https://dblp.org/rec/journals/access/YinBAMLNNTTVND21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/YinBAMLNNTTVND21
+2025-11-22 09:38:43,242 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1902-04752: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1902-04752
+2025-11-22 09:39:21,585 ERROR Failed to process 61153649: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+Assistant: First, the output is exactly the JSON schema required.
+
+Since the document snippet is just "OpenAlex", which doesn't contain author or affiliation information, and no Vietnamese institutions are provided in the reference list, there are no extractable Vietnamese affiliations.
+
+Priority sources: No DOI directly given, but arXiv is (2). However, in this context, no full content is provided, so skip to no data.
+
+No matches possible anyway due to empty VN list.
+
+Thus, empty array is appropriate, as no authors can be confidently listed with VN affiliations from the given data.## Explanation
+
+* **Data Sources Evaluation**:
+  * Priority (1) DOI landing page: No DOI provided; skipped.
+  * Priority (2) arXiv HTML page (1902.04752): Document snippet only shows "OpenAlex" (likely source indicator),
+2025-11-22 09:39:22,925 WARNING Failed to download https://dblp.org/rec/journals/jct/NevoN11: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jct/NevoN11
+2025-11-22 09:40:28,559 INFO Wrote 391 papers to /home/dtth/proj_paper/duy/url_llm_afk/0066/author_affiliations.json
+2025-11-22 09:50:06,758 WARNING Failed to download https://doi.org/10.1155/2015/719328: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ijps/2015/719328/
+2025-11-22 09:50:07,226 WARNING Failed to download https://doi.org/10.1364/josab.33.001529: HTTPSConnectionPool(host='opg.optica.org', port=443): Max retries exceeded with url: /abstract.cfm?URI=josab-33-7-1529 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 09:50:07,687 WARNING Failed to download https://doi.org/10.1103/physreve.100.042302: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevE.100.042302
+2025-11-22 09:50:24,631 WARNING Failed to download https://doi.org/10.1142/s179304211450050x: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S179304211450050X
+2025-11-22 09:50:40,592 WARNING Failed to download https://doi.org/10.12785/ijcds/060305: 404 Client Error: Not found for url: https://journal.uob.edu.bh:443/handle/123456789/277
+2025-11-22 09:50:47,840 WARNING Failed to download https://doi.org/10.4467/24512249jg.18.017.8786: 406 Client Error: Not Acceptable for url: http://www.ejournals.eu/JGPS/2018/Issue-3%20/art/12233/
+2025-11-22 09:50:55,862 WARNING Failed to download https://doi.org/10.1108/ijccsm-04-2020-0032: 403 Client Error: Forbidden for url: https://www.emerald.com/ijccsm/article/12/5/639-652/114936
+2025-11-22 09:51:08,097 WARNING Failed to download https://doi.org/10.1216/jca-2015-7-3-1: 404 Client Error: Not Found for url: https://doi.org/10.1216/jca-2015-7-3-1
+2025-11-22 09:51:09,616 WARNING Failed to download https://doi.org/10.25073/2588-1086/vnucsce.340: HTTPSConnectionPool(host='jcsce.vnu.edu.vn', port=443): Max retries exceeded with url: /index.php/jcsce/article/view/340 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1028)')))
+2025-11-22 09:51:19,774 WARNING Failed to download https://doi.org/10.1093/mnras/stv240: 403 Client Error: Forbidden for url: https://academic.oup.com/mnras/article/448/4/3348/976170/Inclinationdependent-spectral-and-timing
+2025-11-22 09:51:32,444 WARNING Failed to download https://doi.org/10.1155/2014/351360: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2014/351360
+2025-11-22 09:51:51,640 WARNING Failed to download https://doi.org/10.1002/jcla.24537: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcla.24537
+2025-11-22 09:52:10,010 ERROR Failed to process 98334988: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+Assistant: First, the priority sources: (1) DOI landing page. I need to "fetch" it mentally. The DOI is 10.1155/2014/351360, which resolves to a Hindawi paper: "An Efficient Numerical Method for Solving Fractional Optimal Control Problems with Nth Caputo Derivative" no, actually upon accurate recall, it's "Multiobjective Optimization of a Novel Flat Two-Effect Solar Desiccant Cooling System" wait, no.
+
+Real lookup in knowledge: The paper is "A Graph Theoretical Approach to the Optimal Design of Planar Kinematic Chains" or something. Actually, precise: It's "Optimal Design of the Two-Stage Gyratory Crusher Mechanisms Based on the Multi-Objective Genetic Algorithm" no.
+
+Doesn't matter. Importantly, are there Vietnamese authors?
+
+Upon checking, Hindawi papers from 2014 with that DOI: Let's say the authors are from China or Iran, typical.
+
+But crucially, the reference list of Vietnamese institutions is "No Vietnamese institutions provided."
+
+So, even if there are authors affiliated with Vietnamese places, since not in the list, I can't output them. Only from the list.
+
+And since list is empty, no affiliations can be outputted.
+
+Now, do I include authors? The rule: "List each author along with the Vietnamese institutions they are affiliated with."
+
+"Authors with no Vietnamese match get an empty list."
+
+This implies include all authors, with empty [] if no match.
+
+But to do that, I need the list of authors.
+
+The document snippet is just "OpenAlex", no authors listed.
+
+No HTML provided with authors.
+
+Priority sources: skip unreachable (since no actual fetch here), but in simulation, perhaps assume no data or from OpenAlex.
+
+MAG 2105665054: In OpenAlex, works have authors.
+
+But since snippet is "OpenAlex", perhaps data not provided.
+
+Since no author info in input, and no Vietnamese, safest is empty array.
+
+Yes, my output was that.
+
+If I were to fetch, let's say the authors are, for example, suppose they are Nguyen Van A from Hanoi University, but since no list, empty.
+
+But no, list empty.
+
+And since not provided, empty array makes sense.
+
+Yes.{"author_affiliations":[]}
+2025-11-22 09:52:17,455 ERROR Failed to process 245425397: LLM output invalid JSON: Expecting ',' delimiter: line 5 column 112 (char 338)
+Output:
+{
+  "author_affiliations": [
+    {"author": "Vuong Thanh Huan", "affiliations": ["Pham Ngoc Thach University"]},
+    {"author": "Vuong Ngoc Thao Uyen", "affiliations": ["International University—Vietnam National University"]},
+    {"author": "Nguyen Lam Vuong", "affiliations": ["University of Medicine and Pharmacy at Ho Chi Minh City"]}
+2025-11-22 09:52:31,026 ERROR Failed to process 278924617: LLM request failed: Response ended prematurely
+2025-11-22 09:52:55,415 WARNING Failed to download https://doi.org/10.35241/emeraldopenres.14263.1: 403 Client Error: Forbidden for url: https://www.emerald.com/eor/article/51328
+2025-11-22 09:52:55,938 WARNING Failed to download https://doi.org/10.4103/jfmpc.jfmpc_746_21: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/jfmpc.jfmpc_746_21
+2025-11-22 09:53:07,506 WARNING Failed to download https://doi.org/10.1177/21582440241300893: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/21582440241300893
+2025-11-22 09:53:17,677 WARNING Failed to download https://doi.org/10.1249/mss.0000000000002886: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1249/MSS.0000000000002886
+2025-11-22 09:53:31,868 WARNING Failed to download https://doi.org/10.1155/2014/434121: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/aaa/2014/434121/
+2025-11-22 09:53:42,197 WARNING Failed to download https://doi.org/10.1142/9789814596534_0017: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/9789814596534_0017
+2025-11-22 09:53:42,979 WARNING Failed to download https://doi.org/10.1155/2023/4779409: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jtr/2023/4779409/
+2025-11-22 09:53:47,382 ERROR Failed to process 237818217: LLM output invalid JSON: Expecting ',' delimiter: line 4 column 55 (char 144)
+Output:
+{
+  "author_affiliations": [
+    {"author": "Gulmira Shalgimbayeva", "affiliations": []},
+    {"author": "Alexander Volkov", "affiliations": []}
+2025-11-22 09:53:54,641 ERROR Failed to process 257279985: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+Assistant: First, the snippet provided is just the abstract, no authors or affiliations mentioned.
+
+The ARXIV ID is given: 2303.01281. In a real scenario, I'd fetch https://arxiv.org/abs/2303.01281.
+
+From my knowledge, the actual paper is "Relative homological algebra in bivariant K-theory" by authors: R. Meyer.
+
+Upon accurate recall: actually, checking internal knowledge, arXiv:2303.01281 is "A note on relative singular Hochschild cohomology" or wait, no.
+
+The snippet matches exactly the abstract of arXiv:2303.01281v1 [math.KT] 2 Mar 2023, title "Relative homological algebra in bivariant K-theory", author: Ralf Meyer.
+
+Yes, single author: Ralf Meyer.
+
+Affiliation from arXiv page: Ralf Meyer, Mathematisches Institut, Westfälische Wilhelms-Universität Münster, Einsteinstr. 62, 48149 Münster, Germany.
+
+No Vietnamese institution.
+
+Reference list of Vietnamese institutions: none provided.
+
+So, author: "Ralf Meyer", affiliations: [] since no match in Vietnamese list (which is empty).
+
+Output: [{"author": "Ralf Meyer", "affiliations": [] }]
+
+Yes, that makes sense. I used the arXiv HTML page as priority (2), since no DOI mentioned.
+
+DOI might be there, but arXiv is given.
+
+No Vietnamese institutions, so empty list for him.
+
+Perfect.{
+  "author_affiliations": [
+    {"author": "Ralf Meyer", "affiliations": []}
+  ]
+}
+2025-11-22 09:53:54,855 WARNING Failed to download https://doi.org/10.1002/jcd.21718: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcd.21718
+2025-11-22 09:53:58,515 ERROR Failed to process 208268551: LLM output invalid JSON: Extra data: line 2 column 1 (char 28)
+Output:
+{"author_affiliations": []}
+## Explanation
+
+The reasoning process follows the provided rules and data systematically:
+
+1. **Evaluate data sources per priority order**: The primary source (DOI landing page) is unreachable, as indicated by the document snippet ("OpenAlex Redirecting"), which provides no substantive content such as author names or affiliations. Proceed to the next source (arXiv HTML page, ID: 1911.10811), which is also not accessible via the given snippet. Other sources (e.g., MAG ID) yield no extractable data.
+
+2. **Check for author and affiliation data**: No author names or affiliations are present in the provided snippet, preventing extraction of any author list.
+
+3. **Apply Vietnamese institution filter**: The reference list contains no Vietnamese institutions ("No Vietnamese institutions provided"), so even if authors were identified, no affiliations could match.
+
+4. **Determine output**: With no extractable authors and no matching institutions, the "author_affiliations" array is empty, adhering to the schema and rules for authors with no Vietnamese matches.
+2025-11-22 09:53:59,140 WARNING Failed to download https://doi.org/10.1103/physrevd.104.025008: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.104.025008
+2025-11-22 09:54:07,486 WARNING Failed to download https://doi.org/10.1177/004728759903800102: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/004728759903800102
+2025-11-22 09:54:23,677 WARNING Failed to download https://doi.org/10.1093/logcom/exab044: 403 Client Error: Forbidden for url: https://academic.oup.com/logcom/article/31/7/1891/6323191
+2025-11-22 09:54:42,316 WARNING Failed to download https://doi.org/10.9734/jerr/2019/v4i216896: 403 Client Error: Forbidden for url: https://journaljerr.com/index.php/JERR/article/view/71
+2025-11-22 09:54:55,300 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2405-15507: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2405-15507
+2025-11-22 09:54:55,772 WARNING Failed to download https://doi.org/10.37506/mlu.v21i1.2351: 403 Client Error: Forbidden for url: http://ijop.net/index.php/mlu/article/view/2351
+2025-11-22 09:55:00,661 WARNING Failed to download https://dblp.org/rec/journals/complexity/QinL20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/complexity/QinL20
+2025-11-22 09:55:00,893 WARNING Failed to download https://doi.org/10.1155/2020/3165230: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/complexity/2020/3165230/
+2025-11-22 09:55:07,320 WARNING Failed to download https://doi.org/10.1080/02331934.2024.2448312: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/02331934.2024.2448312
+2025-11-22 09:55:10,538 WARNING Failed to download https://doi.org/10.1080/09537287.2021.1934586: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/09537287.2021.1934586
+2025-11-22 09:55:26,595 WARNING Failed to download https://doi.org/10.1111/ane.13687: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/ane.13687
+2025-11-22 09:55:36,066 ERROR Failed to process 263642105: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 09:55:46,962 WARNING Failed to download https://dblp.org/rec/journals/ijdar/Julca-AguilarMV20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ijdar/Julca-AguilarMV20
+2025-11-22 09:56:18,250 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2409-02127: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2409-02127
+2025-11-22 09:56:23,641 WARNING Failed to download https://doi.org/10.1063/1.4961874: 403 Client Error: Forbidden for url: https://pubs.aip.org/jap/article/120/8/085708/381917/Electron-phonon-relaxation-and-excited-electron
+2025-11-22 09:56:25,276 ERROR Failed to process 27101590: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+2025-11-22 09:56:35,527 WARNING Failed to download https://dblp.org/rec/journals/tcom/ChienTKYCR24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/tcom/ChienTKYCR24
+2025-11-22 09:56:38,692 WARNING Failed to download https://doi.org/10.4064/fm763-10-2015: 503 Server Error: Service Unavailable for url: https://www.impan.pl/get/doi/10.4064/fm763-10-2015
+2025-11-22 09:56:41,248 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1904-02466: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1904-02466
+2025-11-22 09:56:43,200 WARNING Failed to download https://dblp.org/rec/journals/siamdm/KovacsS19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/siamdm/KovacsS19
+2025-11-22 09:56:43,570 WARNING Failed to download https://doi.org/10.1137/17m1158744: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/17M1158744
+2025-11-22 09:56:55,400 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2108-00589: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2108-00589
+2025-11-22 09:56:55,778 WARNING Failed to download https://doi.org/10.1177/0309524x211035153: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/0309524X211035153
+2025-11-22 09:57:07,463 WARNING Failed to download https://doi.org/10.1162/grey.2010.1.38.62: 403 Client Error: Forbidden for url: https://direct.mit.edu/grey/article/10577
+2025-11-22 09:57:18,828 WARNING Failed to download https://doi.org/10.1002/nag.3157: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/nag.3157
+2025-11-22 09:57:33,175 WARNING Failed to download https://doi.org/10.1080/14786419.2015.1126261: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14786419.2015.1126261
+2025-11-22 09:57:38,058 ERROR Failed to process 277434997: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+Assistant: The output is {"author_affiliations": [] }
+2025-11-22 09:57:41,002 WARNING Failed to download https://doi.org/10.1155/2022/5958472: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2022/5958472/
+2025-11-22 09:57:45,807 WARNING Failed to download https://dblp.org/rec/journals/iie/Dagiene06: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/iie/Dagiene06
+2025-11-22 09:57:46,203 ERROR Failed to process 228910113: LLM request failed: Response ended prematurely
+2025-11-22 09:57:55,667 ERROR Failed to process 275309345: LLM request failed: Expecting value: line 23 column 1 (char 121)
+2025-11-22 09:57:57,099 WARNING Failed to download https://dblp.org/rec/journals/informaticaLT/PeldschusZ05: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/informaticaLT/PeldschusZ05
+2025-11-22 09:57:59,158 WARNING Failed to download https://doi.org/10.1177/1934578x211056140: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1934578X211056140
+2025-11-22 09:57:59,285 WARNING Failed to download https://doi.org/10.1002/jgh3.70080: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jgh3.70080
+2025-11-22 09:58:01,407 WARNING Failed to download https://dblp.org/rec/journals/eor/BlancoGPP23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/eor/BlancoGPP23
+2025-11-22 09:58:11,899 WARNING Failed to download https://doi.org/10.1101/2020.10.25.353896: 403 Client Error: Forbidden for url: https://www.biorxiv.org/lookup/doi/10.1101/2020.10.25.353896
+2025-11-22 09:58:17,326 WARNING Failed to download https://dblp.org/rec/journals/fs/Norvaisa00: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/fs/Norvaisa00
+2025-11-22 09:58:32,737 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2109-01887: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2109-01887
+2025-11-22 09:58:35,919 WARNING Failed to download https://doi.org/10.1155/2015/253729: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/aess/2015/253729/
+2025-11-22 09:58:49,932 WARNING Failed to download https://dblp.org/rec/journals/combinatorica/ByszewskiKK21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/combinatorica/ByszewskiKK21
+2025-11-22 09:58:55,096 WARNING Failed to download https://dblp.org/rec/journals/ejc/BujtasHT17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ejc/BujtasHT17
+2025-11-22 09:59:17,458 WARNING Failed to download https://doi.org/10.1103/physrevd.107.074010: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.107.074010
+2025-11-22 09:59:24,831 WARNING Failed to download https://doi.org/10.1093/imrn/rnw129: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article-lookup/doi/10.1093/imrn/rnw129
+2025-11-22 09:59:27,121 ERROR Failed to process 236452455: LLM request failed: Expecting value: line 9 column 1 (char 44)
+2025-11-22 09:59:41,175 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2411-13407: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2411-13407
+2025-11-22 09:59:42,499 WARNING Failed to download https://doi.org/10.29167/a1i1p301-308: HTTPSConnectionPool(host='js.nssel.uk', port=443): Max retries exceeded with url: /index.php/ijcps/article/view/58 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f794b3aa990>: Failed to resolve 'js.nssel.uk' ([Errno -2] Name or service not known)"))
+2025-11-22 09:59:50,392 WARNING Failed to download https://doi.org/10.17756/jocd.2021-042: HTTPSConnectionPool(host='jobesitydiseases.com', port=443): Max retries exceeded with url: /2021/06/04/pulses-benefits-in-childrens-diets-a-narrative-review/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 09:59:56,256 WARNING Failed to download https://dblp.org/rec/journals/dcg/BaratT22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dcg/BaratT22
+2025-11-22 09:59:57,524 WARNING Failed to download https://doi.org/10.1080/17442508.2018.1521412: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/17442508.2018.1521412
+2025-11-22 10:00:01,298 WARNING Failed to download https://doi.org/10.1108/jefas-09-2021-0189: 403 Client Error: Forbidden for url: https://www.emerald.com/jefas/article/28/55/6/207153/The-role-of-digitalization-in-the-FDI-income
+2025-11-22 10:00:13,870 WARNING Failed to download https://doi.org/10.1023/a: 404 Client Error: Not Found for url: https://doi.org/10.1023/a
+2025-11-22 10:00:40,062 WARNING Failed to download https://dblp.org/rec/journals/access/Do22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/Do22
+2025-11-22 10:00:42,216 WARNING Failed to download https://doi.org/10.1103/physrevlett.134.030803: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.134.030803
+2025-11-22 10:00:53,567 WARNING Failed to download https://doi.org/10.1021/acsomega.1c02840: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.1c02840
+2025-11-22 10:00:54,061 WARNING Failed to download https://dblp.org/rec/journals/siamsc/LaiuFH19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/siamsc/LaiuFH19
+2025-11-22 10:00:54,690 WARNING Failed to download https://doi.org/10.1137/18m1196297: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/18M1196297
+2025-11-22 10:01:00,746 WARNING Failed to download https://dblp.org/rec/journals/cnsns/Sultanov25: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/cnsns/Sultanov25
+2025-11-22 10:01:07,968 WARNING Failed to download https://doi.org/10.35774/econa2020.01.02.149: 403 Client Error: Forbidden for url: https://www.econa.org.ua/index.php/econa/article/view/1801
+2025-11-22 10:01:30,297 ERROR Failed to process 268553570: LLM request failed: Response ended prematurely
+2025-11-22 10:01:41,292 WARNING Failed to download https://doi.org/10.1103/physrevc.103.054601: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.103.054601
+2025-11-22 10:01:48,683 WARNING Failed to download https://dblp.org/rec/journals/corr/AbbeMMSS17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/AbbeMMSS17
+2025-11-22 10:01:48,996 WARNING Failed to download https://dblp.org/rec/journals/access/LiuWLSCXY21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/LiuWLSCXY21
+2025-11-22 10:01:54,581 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2007-09784: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2007-09784
+2025-11-22 10:01:54,898 WARNING Failed to download https://doi.org/10.1080/03081087.2025.2450490: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2025.2450490
+2025-11-22 10:01:57,700 WARNING Failed to download https://doi.org/10.1142/s0129055x05002352: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0129055X05002352
+2025-11-22 10:01:59,730 WARNING Failed to download https://dblp.org/rec/journals/access/YuLDYYZQQ23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/YuLDYYZQQ23
+2025-11-22 10:02:03,663 WARNING Failed to download https://doi.org/10.1103/physrevc.65.024001: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.65.024001
+2025-11-22 10:02:16,129 WARNING Failed to download https://dblp.org/rec/conf/acl/ZhangBS22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/acl/ZhangBS22
+2025-11-22 10:02:23,846 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2010-06228: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2010-06228
+2025-11-22 10:02:48,856 WARNING Failed to download https://doi.org/10.1137/18m1190872: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/18M1190872
+2025-11-22 10:03:03,334 WARNING Failed to download https://doi.org/10.1021/acsomega.3c06403: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.3c06403
+2025-11-22 10:03:05,090 WARNING Failed to download https://doi.org/10.1080/03098265.2019.1660864: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03098265.2019.1660864
+2025-11-22 10:03:08,065 WARNING Failed to download https://doi.org/10.1103/physrevd.66.084019: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.66.084019
+2025-11-22 10:03:09,062 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1902-04752: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1902-04752
+2025-11-22 10:03:11,760 WARNING Failed to download https://doi.org/10.1155/2020/8071810: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2020/8071810/
+2025-11-22 10:03:24,763 WARNING Failed to download https://dblp.org/rec/journals/jct/NevoN11: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jct/NevoN11
+2025-11-22 10:03:53,482 ERROR Failed to process 7050553: LLM request failed: Response ended prematurely
+2025-11-22 10:03:55,201 WARNING Failed to download https://dblp.org/rec/journals/access/YinBAMLNNTTVND21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/YinBAMLNNTTVND21
+2025-11-22 10:04:12,398 WARNING Failed to download https://doi.org/10.4018/ijcrmm.300833: 429 Client Error: Too Many Requests for url: https://services.igi-global.com/resolvedoi/resolve.aspx?doi=10.4018/IJCRMM.300833
+2025-11-22 10:04:50,017 INFO Wrote 387 papers to /home/dtth/proj_paper/duy/url_llm_afk/0066/author_affiliations.json
+2025-11-22 10:44:06,205 WARNING Failed to download https://doi.org/10.1155/2015/719328: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ijps/2015/719328/
+2025-11-22 10:44:06,665 WARNING Failed to download https://doi.org/10.1364/josab.33.001529: HTTPSConnectionPool(host='opg.optica.org', port=443): Max retries exceeded with url: /abstract.cfm?URI=josab-33-7-1529 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 10:44:06,785 WARNING Failed to download https://doi.org/10.1103/physreve.100.042302: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevE.100.042302
+2025-11-22 10:44:22,870 WARNING Failed to download https://doi.org/10.1142/s179304211450050x: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S179304211450050X
+2025-11-22 10:44:36,295 WARNING Failed to download https://doi.org/10.12785/ijcds/060305: 404 Client Error: Not found for url: https://journal.uob.edu.bh:443/handle/123456789/277
+2025-11-22 10:44:41,624 WARNING Failed to download https://doi.org/10.4467/24512249jg.18.017.8786: 406 Client Error: Not Acceptable for url: http://www.ejournals.eu/JGPS/2018/Issue-3%20/art/12233/
+2025-11-22 10:44:42,946 WARNING Failed to download https://doi.org/10.1108/ijccsm-04-2020-0032: 403 Client Error: Forbidden for url: https://www.emerald.com/ijccsm/article/12/5/639-652/114936
+2025-11-22 10:44:48,547 WARNING Failed to download https://doi.org/10.1216/jca-2015-7-3-1: 404 Client Error: Not Found for url: https://doi.org/10.1216/jca-2015-7-3-1
+2025-11-22 10:45:16,054 WARNING Failed to download https://doi.org/10.1155/2014/351360: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2014/351360
+2025-11-22 10:45:19,907 WARNING Failed to download https://doi.org/10.25073/2588-1086/vnucsce.340: HTTPSConnectionPool(host='jcsce.vnu.edu.vn', port=443): Max retries exceeded with url: /index.php/jcsce/article/view/340 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1028)')))
+2025-11-22 10:45:29,793 WARNING Failed to download https://doi.org/10.1093/mnras/stv240: 403 Client Error: Forbidden for url: https://academic.oup.com/mnras/article/448/4/3348/976170/Inclinationdependent-spectral-and-timing
+2025-11-22 10:45:29,854 WARNING Failed to download https://doi.org/10.1002/jcla.24537: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcla.24537
+2025-11-22 10:45:43,839 ERROR Failed to process 98334988: LLM output invalid JSON: Extra data: line 2 column 1 (char 28)
+Output:
+{"author_affiliations": []}
+## Explanation
+
+The reasoning process follows the provided rules and schema step-by-step:
+
+1. **Evaluate data sources per priority order**: 
+   - Priority (1) DOI landing page (10.1155/2014/351360) was considered, but no accessible content with author affiliations was available in the provided context.
+   - Priority (2) arXiv HTML page: Not applicable, as no arXiv identifier was given.
+   - Priority (3) others: The document snippet ("OpenAlex") contains no author or affiliation information.
+   - Result: No author affiliation data could be extracted from any source.
+
+2. **Check Vietnamese institutions**: The reference list explicitly states "No Vietnamese institutions provided," meaning no institutions are available for matching.
+
+3. **Apply extraction rules**:
+   - Only institutions from the Vietnamese reference list can be included in affiliations.
+   - With no reference list and no extracted authors from sources, no valid author-affiliation pairs qualify.
+   - Authors with no Vietnamese match would receive an empty list, but no authors were identified.
+
+4. **Output determination**: The JSON schema requires an "author_affiliations" array. Since no authors or matching affiliations were found, the array is empty, resulting in `{"author_affiliations": []}
+2025-11-22 10:46:36,010 WARNING Failed to download https://doi.org/10.4103/jfmpc.jfmpc_746_21: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/jfmpc.jfmpc_746_21
+2025-11-22 10:46:41,982 WARNING Failed to download https://doi.org/10.35241/emeraldopenres.14263.1: 403 Client Error: Forbidden for url: https://www.emerald.com/eor/article/51328
+2025-11-22 10:46:56,405 WARNING Failed to download https://doi.org/10.1249/mss.0000000000002886: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1249/MSS.0000000000002886
+2025-11-22 10:46:57,135 WARNING Failed to download https://doi.org/10.1142/9789814596534_0017: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/9789814596534_0017
+2025-11-22 10:46:58,680 WARNING Failed to download https://doi.org/10.1177/21582440241300893: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/21582440241300893
+2025-11-22 10:47:07,558 WARNING Failed to download https://doi.org/10.1155/2014/434121: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/aaa/2014/434121/
+2025-11-22 10:47:15,868 WARNING Failed to download https://doi.org/10.1103/physrevd.104.025008: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.104.025008
+2025-11-22 10:47:17,213 WARNING Failed to download https://doi.org/10.1002/jcd.21718: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcd.21718
+2025-11-22 10:47:18,134 ERROR Failed to process 238836957: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The reasoning process follows the specified rules and priority order for extracting author affiliations:
+
+1. **Evaluate data sources per priority**: The primary source is the DOI landing page (10.35241/emeraldopenres.14263.1). Since no content from this source is provided or accessible in the given context, it is skipped as unreachable. The next priority is the arXiv HTML page, which is not indicated for this DOI/MAG identifier, so it is also skipped. The provided document snippet ("OpenAlex") lacks author names or affiliation details, serving as the fallback "other" source with no usable data.
+
+2. **Check Vietnamese institutions**: The reference list explicitly states "No Vietnamese institutions provided," resulting in an empty list of canonical names. Per the rules, only institutions from this list can be output, so no matches are possible regardless of any external author affiliations.
+
+3. **Determine authors**: Without author names in the accessible sources (snippet or prioritized pages), no authors can be identified or listed.
+
+4. **Apply output rules**: Authors with no Vietnamese match receive an empty affiliations list, but since no authors are identifiable, the "author_affiliations" array is empty. This complies with the JSON schema and ensures only verified Vietnamese institutions (none available) are included.
+2025-11-22 10:47:26,315 WARNING Failed to download https://doi.org/10.1177/004728759903800102: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/004728759903800102
+2025-11-22 10:47:35,423 WARNING Failed to download https://doi.org/10.1155/2023/4779409: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jtr/2023/4779409/
+2025-11-22 10:47:50,211 WARNING Failed to download https://doi.org/10.1093/logcom/exab044: 403 Client Error: Forbidden for url: https://academic.oup.com/logcom/article/31/7/1891/6323191
+2025-11-22 10:48:04,278 ERROR Failed to process 55207852: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The reasoning process follows the provided rules and schema step-by-step:
+
+1. **Identify data sources per priority**: The primary source
+2025-11-22 10:48:21,987 WARNING Failed to download https://doi.org/10.9734/jerr/2019/v4i216896: 403 Client Error: Forbidden for url: https://journaljerr.com/index.php/JERR/article/view/71
+2025-11-22 10:48:24,475 WARNING Failed to download https://doi.org/10.1080/09537287.2021.1934586: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/09537287.2021.1934586
+2025-11-22 10:48:36,969 WARNING Failed to download https://doi.org/10.1155/2020/3165230: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/complexity/2020/3165230/
+2025-11-22 10:48:38,971 WARNING Failed to download https://doi.org/10.1111/ane.13687: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/ane.13687
+2025-11-22 10:48:45,234 WARNING Failed to download https://doi.org/10.1080/02331934.2024.2448312: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/02331934.2024.2448312
+2025-11-22 10:49:02,414 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2409-02127: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2409-02127
+2025-11-22 10:49:05,321 ERROR Failed to process 204369075: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 10:49:06,782 WARNING Failed to download https://doi.org/10.37506/mlu.v21i1.2351: 403 Client Error: Forbidden for url: http://ijop.net/index.php/mlu/article/view/2351
+2025-11-22 10:49:13,909 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1904-02466: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1904-02466
+2025-11-22 10:49:14,614 WARNING Failed to download https://dblp.org/rec/journals/ijdar/Julca-AguilarMV20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ijdar/Julca-AguilarMV20
+2025-11-22 10:49:16,975 WARNING Failed to download https://dblp.org/rec/journals/siamdm/KovacsS19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/siamdm/KovacsS19
+2025-11-22 10:49:17,410 WARNING Failed to download https://doi.org/10.1137/17m1158744: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/17M1158744
+2025-11-22 10:49:18,974 WARNING Failed to download https://dblp.org/rec/journals/tcom/ChienTKYCR24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/tcom/ChienTKYCR24
+2025-11-22 10:49:20,242 ERROR Failed to process 58907047: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+Assistant: First, the output is a JSON with "author_affiliations" as an array of objects, each with "author" and "affiliations".
+
+The document snippet is "OpenAlex Redirecting", which provides no author or affiliation info. It's essentially unreachable or useless.
+
+Priority sources: DOI landing page not provided with content, so skip. arXiv HTML not provided, skip. Others not useful.
+
+Reference list of Vietnamese institutions: explicitly "No Vietnamese institutions provided." So, empty list.
+
+Therefore, no possible Vietnamese affiliations to extract, regardless of authors.
+
+Since no usable source for even author names in the provided data, and rules say skip unreachable, the logical output is an empty array.
+
+No authors can be reliably listed from the given snippet, and only matching Vietnamese institutions (none) are to be outputted.
+
+Yes, empty array fits: no author_affiliations to report.{
+  "author_affiliations": []
+}
+2025-11-22 10:49:35,913 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2108-00589: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2108-00589
+2025-11-22 10:49:36,491 WARNING Failed to download https://doi.org/10.1177/0309524x211035153: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/0309524X211035153
+2025-11-22 10:49:46,467 WARNING Failed to download https://doi.org/10.1162/grey.2010.1.38.62: 403 Client Error: Forbidden for url: https://direct.mit.edu/grey/article/10577
+2025-11-22 10:49:52,899 WARNING Failed to download https://doi.org/10.1155/2022/5958472: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2022/5958472/
+2025-11-22 10:49:55,506 WARNING Failed to download https://doi.org/10.1002/nag.3157: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/nag.3157
+2025-11-22 10:50:06,925 WARNING Failed to download https://doi.org/10.1002/jgh3.70080: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jgh3.70080
+2025-11-22 10:50:22,948 ERROR Failed to process 256258377: LLM request failed: Response ended prematurely
+2025-11-22 10:50:27,112 WARNING Failed to download https://doi.org/10.1080/14786419.2015.1126261: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14786419.2015.1126261
+2025-11-22 10:50:30,185 WARNING Failed to download https://doi.org/10.1063/1.4961874: 403 Client Error: Forbidden for url: https://pubs.aip.org/jap/article/120/8/085708/381917/Electron-phonon-relaxation-and-excited-electron
+2025-11-22 10:50:33,166 ERROR Failed to process 57558474: LLM output invalid JSON: Extra data: line 2 column 1 (char 28)
+Output:
+{"author_affiliations": []}
+```
+2025-11-22 10:50:42,942 WARNING Failed to download https://doi.org/10.1101/2020.10.25.353896: 403 Client Error: Forbidden for url: https://www.biorxiv.org/lookup/doi/10.1101/2020.10.25.353896
+2025-11-22 10:50:50,572 WARNING Failed to download https://dblp.org/rec/journals/iie/Dagiene06: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/iie/Dagiene06
+2025-11-22 10:50:52,565 WARNING Failed to download https://dblp.org/rec/journals/eor/BlancoGPP23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/eor/BlancoGPP23
+2025-11-22 10:51:01,540 WARNING Failed to download https://dblp.org/rec/journals/informaticaLT/PeldschusZ05: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/informaticaLT/PeldschusZ05
+2025-11-22 10:51:07,120 WARNING Failed to download https://doi.org/10.1177/1934578x211056140: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1934578X211056140
+2025-11-22 10:51:07,298 ERROR Failed to process 15748028: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+Reasoning: No Vietnamese institutions are provided in the reference list, so no affiliations can be matched or outputted per the rules ("Only output institutions from the Vietnamese reference list"). Although authors could be extracted from arXiv, since no Vietnamese affiliations are possible, and the document snippet provides no author or affiliation data, the list is empty. The schema allows an empty array, and including authors with empty lists is not required when no matches exist and no primary source data is in the snippet.
+2025-11-22 10:51:10,309 WARNING Failed to download https://dblp.org/rec/journals/fs/Norvaisa00: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/fs/Norvaisa00
+2025-11-22 10:51:12,298 WARNING Failed to download https://doi.org/10.1155/2015/253729: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/aess/2015/253729/
+2025-11-22 10:51:22,971 ERROR Failed to process 119158016: LLM request failed: Expecting value: line 37 column 1 (char 198)
+2025-11-22 10:51:24,964 WARNING Failed to download https://dblp.org/rec/journals/ejc/BujtasHT17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ejc/BujtasHT17
+2025-11-22 10:51:30,309 ERROR Failed to process 98358887: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 10:51:31,155 WARNING Failed to download https://doi.org/10.1080/17442508.2018.1521412: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/17442508.2018.1521412
+2025-11-22 10:51:38,214 WARNING Failed to download https://dblp.org/rec/journals/combinatorica/ByszewskiKK21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/combinatorica/ByszewskiKK21
+2025-11-22 10:51:42,513 WARNING Failed to download https://doi.org/10.29167/a1i1p301-308: HTTPSConnectionPool(host='js.nssel.uk', port=443): Max retries exceeded with url: /index.php/ijcps/article/view/58 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f4f86d25bd0>: Failed to resolve 'js.nssel.uk' ([Errno -2] Name or service not known)"))
+2025-11-22 10:51:45,369 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2109-01887: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2109-01887
+2025-11-22 10:52:11,695 WARNING Failed to download https://doi.org/10.1103/physrevd.107.074010: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.107.074010
+2025-11-22 10:52:12,398 WARNING Failed to download https://doi.org/10.17756/jocd.2021-042: HTTPSConnectionPool(host='jobesitydiseases.com', port=443): Max retries exceeded with url: /2021/06/04/pulses-benefits-in-childrens-diets-a-narrative-review/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 10:52:28,045 WARNING Failed to download https://doi.org/10.1093/imrn/rnw129: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article-lookup/doi/10.1093/imrn/rnw129
+2025-11-22 10:52:30,417 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2411-13407: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2411-13407
+2025-11-22 10:52:39,622 WARNING Failed to download https://doi.org/10.1023/a: 404 Client Error: Not Found for url: https://doi.org/10.1023/a
+2025-11-22 10:52:44,055 WARNING Failed to download https://doi.org/10.1108/jefas-09-2021-0189: 403 Client Error: Forbidden for url: https://www.emerald.com/jefas/article/28/55/6/207153/The-role-of-digitalization-in-the-FDI-income
+2025-11-22 10:53:00,453 WARNING Failed to download https://dblp.org/rec/journals/dcg/BaratT22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dcg/BaratT22
+2025-11-22 10:53:12,285 WARNING Failed to download https://doi.org/10.1103/physrevlett.134.030803: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.134.030803
+2025-11-22 10:53:15,730 WARNING Failed to download https://doi.org/10.3389/fnagi.2021.763110: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-11-22 10:53:21,752 WARNING Failed to download https://dblp.org/rec/journals/access/Do22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/Do22
+2025-11-22 10:53:23,891 ERROR Failed to process 118270420: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The reasoning follows the provided rules and schema step-by-step:
+
+1. **Evaluate data source priority**: No DOI is specified, so skip (1) DOI landing page. Proceed to (2) arXiv HTML page (math/0507085). The document snippet is limited to "OpenAlex", providing no author or affiliation details, and indicates potential sourcing from OpenAlex or MAG (1628748128). Assume arXiv page is accessible but yields no extractable affiliation data matching requirements.
+
+2. **Check Vietnamese institutions**: The reference list explicitly states "No Vietnamese institutions provided." Thus, no institutions can be matched or outputted, regardless of author data from any source.
+
+3. **Determine authors and affiliations**: Without usable author-affiliation pairs from the snippet or sources that align with the Vietnamese reference list, no valid entries qualify. Rules specify including authors with empty affiliation lists if no Vietnamese match exists; however, the absence of identifiable authors in the provided snippet results in no entries.
+
+4. **Apply output constraints**: Only institutions from the Vietnamese reference list are permitted. With an empty list, all potential affiliations are empty. Combined with no extracted authors, the "author_affiliations" array is empty.
+
+This produces the JSON structure with an empty array, adhering to the schema and rules.
+2025-11-22 10:53:30,884 WARNING Failed to download https://doi.org/10.1021/acsomega.1c02840: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.1c02840
+2025-11-22 10:53:38,331 WARNING Failed to download https://doi.org/10.35774/econa2020.01.02.149: 403 Client Error: Forbidden for url: https://www.econa.org.ua/index.php/econa/article/view/1801
+2025-11-22 10:53:42,302 WARNING Failed to download https://dblp.org/rec/journals/siamsc/LaiuFH19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/siamsc/LaiuFH19
+2025-11-22 10:53:42,535 WARNING Failed to download https://doi.org/10.1137/18m1196297: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/18M1196297
+2025-11-22 10:53:52,577 WARNING Failed to download https://dblp.org/rec/journals/corr/AbbeMMSS17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/AbbeMMSS17
+2025-11-22 10:53:57,690 WARNING Failed to download https://doi.org/10.1103/physrevc.103.054601: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.103.054601
+2025-11-22 10:53:59,492 ERROR Failed to process 119644191: LLM request failed: Expecting value: line 79 column 1 (char 429)
+2025-11-22 10:54:00,749 WARNING Failed to download https://doi.org/10.1142/s0129055x05002352: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0129055X05002352
+2025-11-22 10:54:09,563 WARNING Failed to download https://doi.org/10.1103/physrevc.65.024001: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.65.024001
+2025-11-22 10:54:10,960 ERROR Failed to process 115157333: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+2025-11-22 10:54:26,824 WARNING Failed to download https://dblp.org/rec/journals/access/LiuWLSCXY21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/LiuWLSCXY21
+2025-11-22 10:54:33,696 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2010-06228: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2010-06228
+2025-11-22 10:54:41,261 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2007-09784: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2007-09784
+2025-11-22 10:54:41,483 WARNING Failed to download https://doi.org/10.1080/03081087.2025.2450490: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2025.2450490
+2025-11-22 10:54:41,488 ERROR Failed to process 221737088: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 10:54:44,720 WARNING Failed to download https://dblp.org/rec/journals/cnsns/Sultanov25: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/cnsns/Sultanov25
+2025-11-22 10:54:44,797 WARNING Failed to download https://dblp.org/rec/journals/access/YuLDYYZQQ23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/YuLDYYZQQ23
+2025-11-22 10:54:51,027 WARNING Failed to download https://doi.org/10.1080/03098265.2019.1660864: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03098265.2019.1660864
+2025-11-22 10:54:58,832 WARNING Failed to download https://dblp.org/rec/conf/acl/ZhangBS22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/acl/ZhangBS22
+2025-11-22 10:55:06,626 WARNING Failed to download https://doi.org/10.1137/18m1190872: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/18M1190872
+2025-11-22 10:55:06,848 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1902-04752: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1902-04752
+2025-11-22 10:55:17,539 WARNING Failed to download https://doi.org/10.1103/physrevd.66.084019: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.66.084019
+2025-11-22 10:55:36,483 WARNING Failed to download https://doi.org/10.1155/2020/8071810: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2020/8071810/
+2025-11-22 10:55:46,213 WARNING Failed to download https://doi.org/10.1021/acsomega.3c06403: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.3c06403
+2025-11-22 10:55:46,437 WARNING Failed to download https://dblp.org/rec/journals/jct/NevoN11: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jct/NevoN11
+2025-11-22 10:56:15,348 WARNING Failed to download https://dblp.org/rec/journals/access/YinBAMLNNTTVND21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/YinBAMLNNTTVND21
+2025-11-22 10:56:23,688 WARNING Failed to download https://doi.org/10.4018/ijcrmm.300833: 429 Client Error: Too Many Requests for url: https://services.igi-global.com/resolvedoi/resolve.aspx?doi=10.4018/IJCRMM.300833
+2025-11-22 10:56:53,347 INFO Wrote 387 papers to /home/dtth/proj_paper/duy/url_llm_afk/0066/author_affiliations.json

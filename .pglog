@@ -1,0 +1,18 @@
+2026-02-16 14:36:06.810 +07 [1727939] LOG:  starting PostgreSQL 18.1 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.1 20251112, 64-bit
+2026-02-16 14:36:06.811 +07 [1727939] LOG:  could not bind IPv6 address "::1": Address already in use
+2026-02-16 14:36:06.811 +07 [1727939] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2026-02-16 14:36:06.811 +07 [1727939] LOG:  could not bind IPv4 address "127.0.0.1": Address already in use
+2026-02-16 14:36:06.811 +07 [1727939] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2026-02-16 14:36:06.811 +07 [1727939] WARNING:  could not create listen socket for "localhost"
+2026-02-16 14:36:06.811 +07 [1727939] FATAL:  could not create any TCP/IP sockets
+2026-02-16 14:36:06.813 +07 [1727939] LOG:  database system is shut down
+2026-02-16 14:36:21.271 +07 [1728002] LOG:  starting PostgreSQL 18.1 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.1 20251112, 64-bit
+2026-02-16 14:36:21.272 +07 [1728002] LOG:  could not bind IPv6 address "::1": Address already in use
+2026-02-16 14:36:21.272 +07 [1728002] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2026-02-16 14:36:21.272 +07 [1728002] LOG:  could not bind IPv4 address "127.0.0.1": Address already in use
+2026-02-16 14:36:21.272 +07 [1728002] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2026-02-16 14:36:21.272 +07 [1728002] WARNING:  could not create listen socket for "localhost"
+2026-02-16 14:36:21.272 +07 [1728002] FATAL:  could not create any TCP/IP sockets
+2026-02-16 14:36:21.274 +07 [1728002] LOG:  database system is shut down
+2026-02-16 14:37:03.485 +07 [1728258] FATAL:  could not open shared memory segment "/PostgreSQL.2174805238": Permission denied
+2026-02-16 14:37:03.487 +07 [1728258] LOG:  database system is shut down

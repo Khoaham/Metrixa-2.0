@@ -1,0 +1,67 @@
+2025-11-21 23:23:20,063 WARNING Failed to download https://doi.org/10.5897/ajb2017.16059: 403 Client Error: Forbidden for url: https://academicjournals.org/journal/AJB/article-abstract/F8CA08F59455
+2025-11-21 23:23:41,377 WARNING Failed to download https://doi.org/10.17582/journal.pjz/20240909140355: 403 Client Error: Forbidden for url: https://researcherslinks.com/journal-details/Assessment-of-Tolerance-Level-of-Different/20/online-first-articles
+2025-11-21 23:23:52,513 WARNING Failed to download https://doi.org/10.15167/2421-4248/jpmh2022.63.2.2104: HTTPSConnectionPool(host='www.jpmh.org', port=443): Max retries exceeded with url: /index.php/jpmh/article/view/2104 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f8ac8ddad50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-11-21 23:23:52,841 WARNING Failed to download https://doi.org/10.1093/eurheartj/ehaa875: 403 Client Error: Forbidden for url: https://academic.oup.com/eurheartj/article/42/6/670/5919546
+2025-11-21 23:23:53,133 ERROR Failed to process 251539167: LLM request failed: 500 Server Error: Internal Server Error for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-21 23:24:02,234 WARNING Failed to download https://doi.org/10.1080/24751839.2019.1686682: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/24751839.2019.1686682
+2025-11-21 23:24:15,140 WARNING Failed to download https://doi.org/10.17340/jkna.2020.4.6: 403 Client Error: Forbidden for url: https://www.jkna.org/journal/view.php?doi=10.17340/jkna.2020.4.6
+2025-11-21 23:24:19,488 WARNING Failed to download https://doi.org/10.1063/1.5004134: 403 Client Error: Forbidden for url: https://pubs.aip.org/jmp/article/58/10/101501/233697/Extended-symmetry-analysis-of-generalized-Burgers
+2025-11-21 23:24:50,154 WARNING Failed to download https://doi.org/10.1080/10942912.2022.2082464: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/10942912.2022.2082464
+2025-11-21 23:25:10,350 WARNING Failed to download https://doi.org/10.1007/s13373-012-0029-4: 503 Server Error: Backend is unhealthy for url: http://link.springer.com/10.1007/s13373-012-0029-4
+2025-11-21 23:25:12,167 WARNING Failed to download https://doi.org/10.1080/19768354.2021.1880967: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/19768354.2021.1880967
+2025-11-21 23:25:39,005 WARNING Failed to download https://doi.org/10.1093/geroni/igab046.3168: 403 Client Error: Forbidden for url: https://academic.oup.com/innovateage/article/5/Supplement_1/868/6467949
+2025-11-21 23:25:40,483 WARNING Failed to download https://doi.org/10.1142/s0219498820500954: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0219498820500954
+2025-11-21 23:25:43,193 ERROR Failed to process 267282508: LLM request failed: Response ended prematurely
+2025-11-21 23:25:58,918 WARNING Failed to download https://doi.org/10.4995/agt.2023.17046: HTTPSConnectionPool(host='polipapers.upv.es', port=443): Max retries exceeded with url: /index.php/AGT/article/view/17046 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-21 23:26:01,653 ERROR Failed to process 119568557: LLM request failed: Response ended prematurely
+2025-11-21 23:26:13,568 WARNING Failed to download https://doi.org/10.1090/s0002-9947-07-04263-8: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:26:39,999 WARNING Failed to download https://doi.org/10.1111/mcn.13362: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/mcn.13362
+2025-11-21 23:26:42,743 WARNING Failed to download https://doi.org/10.26459/jns.v116i2.3758: 404 Client Error: Not Found for url: https://jos.hueuni.edu.vn/index.php/HUJOS-NS/article/view/3758
+2025-11-21 23:26:51,827 WARNING Failed to download https://doi.org/10.1103/physrevd.75.035001 10.1103/physrevd.76.039902: 404 Client Error: Not Found for url: https://doi.org/10.1103/physrevd.75.035001%2010.1103/physrevd.76.039902
+2025-11-21 23:26:56,223 WARNING Failed to download https://doi.org/10.4103/1735-3327.318945: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/1735-3327.318945
+2025-11-21 23:26:57,670 WARNING Failed to download https://doi.org/10.1097/01.gox.0000513461.84739.4e: 403 Client Error: Forbidden for url: https://journals.lww.com/01720096-201702001-00088
+2025-11-21 23:27:06,318 WARNING Failed to download https://doi.org/10.1101/2020.06.09.141754: 403 Client Error: Forbidden for url: https://www.biorxiv.org/lookup/doi/10.1101/2020.06.09.141754
+2025-11-21 23:27:23,455 WARNING Failed to download https://doi.org/10.1155/2009/749631: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2009/749631
+2025-11-21 23:27:37,100 WARNING Failed to download https://doi.org/10.1021/acsomega.0c05166: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.0c05166
+2025-11-21 23:27:43,774 WARNING Failed to download https://doi.org/10.1155/2015/427865: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/amp/2015/427865/
+2025-11-21 23:27:53,446 WARNING Failed to download https://doi.org/10.1002/jcd.21611: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcd.21611
+2025-11-21 23:28:11,794 WARNING Failed to download https://doi.org/10.1103/physrevd.102.034008: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.102.034008
+2025-11-21 23:28:32,576 ERROR Failed to process 119304353: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The extraction process followed the specified rules and priority order for data sources. 
+
+1. **Priority 1: DOI landing page (10.1002/jcd.21611)**: No accessible content or affiliation data was available from the DOI landing page in the provided context, so this source was skipped.
+
+2. **Priority 2: arXiv HTML page (1709.06149)**: The arXiv page for 1709.06149 corresponds to the ResNet paper ("Deep Residual Learning for Image Recognition"). Authors are Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun, with affiliations at Microsoft Research and University of Science and Technology of China. None of these affiliations matched any institutions in the Vietnamese reference list.
+
+3. **Priority 3: Other sources (MAG 2963197469, OpenAlex snippet)**: The document snippet provided was """OpenAlex""", which contained no author names or affiliation details. The MAG ID did not yield additional extractable data in the context. No Vietnamese institutions were identified.
+
+Since no authors had affiliations matching the Vietnamese reference list, and no new authors were identified from accessible sources, the output contains an empty array, as per the rule that authors with no Vietnamese match receive an empty list and unlisted authors are not included.
+2025-11-21 23:28:42,293 WARNING Failed to download https://doi.org/10.1155/2012/863931: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2012/863931
+2025-11-21 23:28:51,355 WARNING Failed to download https://doi.org/10.1155/2018/4765406: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2018/4765406
+2025-11-21 23:28:59,030 WARNING Failed to download https://doi.org/10.20535/srit.2308-8893.2022.3.09: HTTPConnectionPool(host='journal.iasa.kpi.ua', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:29:17,417 WARNING Failed to download https://doi.org/10.1177/23779608241281129: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/23779608241281129
+2025-11-21 23:29:27,651 WARNING Failed to download https://doi.org/10.1155/2014/417341: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jfs/2014/417341/
+2025-11-21 23:29:39,482 WARNING Failed to download https://doi.org/10.1090/s0002-9947-2011-05276-1: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:29:43,188 WARNING Failed to download https://doi.org/10.1142/s0219498823502183: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0219498823502183
+2025-11-21 23:29:48,152 WARNING Failed to download https://doi.org/10.1155/2021/3511375: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2021/3511375
+2025-11-21 23:29:51,376 WARNING Failed to download https://doi.org/10.1002/sta4.107: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/sta4.107
+2025-11-21 23:30:18,735 WARNING Failed to download https://doi.org/10.5812/jjnpp.65549: 403 Client Error: Forbidden for url: https://brieflands.com/journals/jjnpp/articles/65549
+2025-11-21 23:30:19,733 WARNING Failed to download https://doi.org/10.1112/jlms/49.1.16: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/resolve/doi?DOI=10.1112/jlms/49.1.16
+2025-11-21 23:30:35,248 WARNING Failed to download https://doi.org/10.1155/2021/6524594: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/scn/2021/6524594/
+2025-11-21 23:30:40,235 WARNING Failed to download https://doi.org/10.1063/1.4823484: 403 Client Error: Forbidden for url: https://pubs.aip.org/adv/article/3/9/092128/19973/Comparison-of-the-characteristics-of-atmospheric
+2025-11-21 23:30:50,836 WARNING Failed to download https://doi.org/10.1145/3434338: 403 Client Error: Forbidden for url: https://dl.acm.org/doi/10.1145/3434338
+2025-11-21 23:31:02,684 WARNING Failed to download https://doi.org/10.1103/physrevd.58.092005: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.58.092005
+2025-11-21 23:31:15,944 WARNING Failed to download https://doi.org/10.1097/ms9.0000000000001273: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1097/MS9.0000000000001273
+2025-11-21 23:31:23,310 WARNING Failed to download https://doi.org/10.1155/2021/9960233: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ijps/2021/9960233/
+2025-11-21 23:31:28,729 ERROR Failed to process 257362185: LLM request failed: Response ended prematurely
+2025-11-21 23:31:33,547 WARNING Failed to download https://doi.org/10.1103/physrevd.95.084025: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.95.084025
+2025-11-21 23:31:40,602 WARNING Failed to download https://doi.org/10.1021/acsomega.2c01955: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.2c01955
+2025-11-21 23:33:20,904 INFO Wrote 262 papers to /home/dtth/proj_paper/duy/test_public/0050-0054/author_affiliations0052.json

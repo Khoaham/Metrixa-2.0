@@ -1,0 +1,5 @@
+2025-11-22 08:48:45,175 WARNING Failed to download https://doi.org/10.1080/2331186x.2022.2082091: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/2331186X.2022.2082091
+2025-11-22 08:48:46,071 WARNING Failed to download https://doi.org/10.1080/03081087.2024.2304694: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2024.2304694
+2025-11-22 08:49:14,863 WARNING Failed to download https://doi.org/10.21122/2227-1031-2022-21-1-57-62: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-11-22 08:49:25,227 WARNING Failed to download https://doi.org/10.1080/14786419.2023.2180506: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14786419.2023.2180506
+2025-11-22 08:49:27,412 ERROR Failed to process 119175634: LLM request failed: Response ended prematurely

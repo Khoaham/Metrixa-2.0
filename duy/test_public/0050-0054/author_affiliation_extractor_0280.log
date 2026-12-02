@@ -1,0 +1,7 @@
+2025-11-22 08:48:45,263 WARNING Failed to download https://doi.org/10.1080/23311975.2024.2312591: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311975.2024.2312591
+2025-11-22 08:48:45,517 WARNING Failed to download https://doi.org/10.1155/2021/5551555: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2021/5551555
+2025-11-22 08:48:46,267 WARNING Failed to download https://doi.org/10.1080/17441692.2024.2403097: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/17441692.2024.2403097
+2025-11-22 08:48:46,461 WARNING Failed to download https://doi.org/10.1103/physrevc.80.045201: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.80.045201
+2025-11-22 08:49:20,995 WARNING Failed to download https://doi.org/10.1002/rsa.20931: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/rsa.20931
+2025-11-22 08:49:23,805 WARNING Failed to download https://doi.org/10.1155/2021/4702995: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jnm/2021/4702995/
+2025-11-22 08:49:24,620 WARNING Failed to download https://doi.org/10.1155/2021/1891749: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jfs/2021/1891749/

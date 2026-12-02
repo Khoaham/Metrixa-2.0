@@ -1,0 +1,136 @@
+2025-11-22 00:21:40,523 WARNING Failed to download https://doi.org/10.1002/jcsm.12365: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/jcsm.12365
+2025-11-22 00:21:45,866 WARNING Failed to download https://doi.org/10.15666/aeer/2002_19111933: 406 Client Error: Not Acceptable for url: https://aloki.hu/pdf/2002_19111933.pdf
+2025-11-22 00:21:52,146 WARNING Failed to download https://doi.org/10.1155/2018/3208934: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2018/3208934/
+2025-11-22 00:21:59,134 WARNING Failed to download https://doi.org/10.1155/2020/6692130: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2020/6692130
+2025-11-22 00:22:06,076 WARNING Failed to download https://doi.org/10.29303/ius.v11i1.1169: HTTPSConnectionPool(host='jurnalius.ac.id', port=443): Max retries exceeded with url: /ojs/index.php/jurnalIUS/article/view/1169 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fae8a755d10>, 'Connection to jurnalius.ac.id timed out. (connect timeout=45)'))
+2025-11-22 00:22:09,341 WARNING Failed to download https://doi.org/10.9734/jpri/2020/v32i230397: 403 Client Error: Forbidden for url: https://journaljpri.com/index.php/JPRI/article/view/1275
+2025-11-22 00:22:33,558 WARNING Failed to download https://doi.org/10.1002/adfm.202500714: 403 Client Error: Forbidden for url: https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202500714
+2025-11-22 00:22:42,322 WARNING Failed to download https://doi.org/10.1093/imrn/rnp167: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article-lookup/doi/10.1093/imrn/rnp167
+2025-11-22 00:22:42,820 WARNING Failed to download https://doi.org/10.1002/ajp.23547: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/ajp.23547
+2025-11-22 00:22:45,956 WARNING Failed to download https://doi.org/10.14232/ejqtde.2014.1.10: HTTPConnectionPool(host='www.math.u-szeged.hu', port=80): Max retries exceeded with url: /ejqtde/periodica.html?periodica=1&paramtipus_ertek=publication&param_ertek=2648 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7fae783406b0>, 'Connection to www.math.u-szeged.hu timed out. (connect timeout=45)'))
+2025-11-22 00:22:46,810 WARNING Failed to download https://doi.org/10.1112/s0024609302001534: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/resolve/doi?DOI=10.1112/S0024609302001534
+2025-11-22 00:22:54,133 WARNING Failed to download https://doi.org/10.1155/2018/4202748: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2018/4202748
+2025-11-22 00:22:56,832 WARNING Failed to download https://doi.org/10.17586/2220-8054-2021-12-3-271-278: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2025-11-22 00:23:02,939 WARNING Failed to download https://doi.org/10.19086/da.87772: 404 Client Error: Not Found for url: https://doi.org/10.19086/da.87772
+2025-11-22 00:23:07,306 WARNING Failed to download https://dblp.org/rec/journals/jat/HeneganD20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jat/HeneganD20
+2025-11-22 00:23:09,438 ERROR Failed to process 209515595: LLM output invalid JSON: Unterminated string starting at: line 2 column 3 (char 4)
+Output:
+{
+  "author_affiliations
+2025-11-22 00:23:10,215 WARNING Failed to download https://doi.org/10.1155/2015/761964: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2015/761964/
+2025-11-22 00:23:11,054 WARNING Failed to download https://dblp.org/rec/journals/aam/BouckaertFW21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/aam/BouckaertFW21
+2025-11-22 00:23:44,825 WARNING Failed to download https://doi.org/10.1142/s0116110599000081: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0116110599000081
+2025-11-22 00:23:48,072 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2312-07824: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2312-07824
+2025-11-22 00:23:51,344 WARNING Failed to download https://doi.org/10.1021/acsomega.1c04882: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.1c04882
+2025-11-22 00:23:53,635 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1906-00613: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1906-00613
+2025-11-22 00:24:01,129 WARNING Failed to download https://doi.org/10.14258/turczaninowia.20.4.16: HTTPConnectionPool(host='turczaninowia.asu.ru', port=80): Max retries exceeded with url: /index.php/tur/article/view/3513 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7fae5b725e50>, 'Connection to turczaninowia.asu.ru timed out. (connect timeout=45)'))
+2025-11-22 00:24:06,542 WARNING Failed to download https://doi.org/10.15625/2525-2518/54/4a/11981: 404 Client Error: Not Found for url: https://vjs.ac.vn/index.php/jst/article/view/11981
+2025-11-22 00:24:14,205 WARNING Failed to download https://doi.org/10.1080/07362994.2018.1440243: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/07362994.2018.1440243
+2025-11-22 00:24:14,722 ERROR Failed to process 3793293: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 00:24:26,601 WARNING Failed to download https://doi.org/10.1080/10717544.2023.2168793: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/10717544.2023.2168793
+2025-11-22 00:24:28,882 WARNING Failed to download https://doi.org/10.9734/jpri/2021/v33i60a34446: 403 Client Error: Forbidden for url: https://journaljpri.com/index.php/JPRI/article/view/5108
+2025-11-22 00:24:33,392 WARNING Failed to download https://dblp.org/rec/journals/casa/HanV20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/casa/HanV20
+2025-11-22 00:24:39,686 ERROR Failed to process 3074362: LLM request failed: Expecting value: line 17 column 1 (char 88)
+2025-11-22 00:24:40,538 WARNING Failed to download https://doi.org/10.1155/2019/1753782: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/ddns/2019/1753782/
+2025-11-22 00:24:43,736 WARNING Failed to download https://doi.org/10.1093/imrn/rnaf051: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article/doi/10.1093/imrn/rnaf051/8069027
+2025-11-22 00:24:48,222 WARNING Failed to download https://doi.org/10.1080/22797254.2022.2156931: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/22797254.2022.2156931
+2025-11-22 00:24:57,708 WARNING Failed to download https://doi.org/10.2166/ws.2021.325: 403 Client Error: Forbidden for url: https://iwaponline.com/ws/article/22/2/1652/84284/Evaluation-of-polyvinylpyrrolidone-as-draw-solute
+2025-11-22 00:24:57,857 WARNING Failed to download https://dblp.org/rec/journals/symmetry/UllahMJ18: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/symmetry/UllahMJ18
+2025-11-22 00:25:12,334 WARNING Failed to download https://doi.org/10.1063/1.532310: 403 Client Error: Forbidden for url: https://pubs.aip.org/jmp/article/39/1/102/396471/Moving-frames-hierarchy-and-BF-theory
+2025-11-22 00:25:14,051 WARNING Failed to download https://doi.org/10.1137/22m148985x: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/22M148985X
+2025-11-22 00:25:18,722 WARNING Failed to download https://dblp.org/rec/journals/tac/Masopust20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/tac/Masopust20
+2025-11-22 00:25:21,997 WARNING Failed to download https://doi.org/10.1021/acs.langmuir.7b01920: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acs.langmuir.7b01920
+2025-11-22 00:25:35,813 WARNING Failed to download https://doi.org/10.1155/2021/5535178: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jfs/2021/5535178/
+2025-11-22 00:25:36,528 WARNING Failed to download https://doi.org/10.1002/ijgo.15867: 403 Client Error: Forbidden for url: https://obgyn.onlinelibrary.wiley.com/doi/10.1002/ijgo.15867
+2025-11-22 00:25:37,067 WARNING Failed to download https://doi.org/10.1142/s0219199715500157: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0219199715500157
+2025-11-22 00:25:41,171 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2209-05371: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2209-05371
+2025-11-22 00:25:57,659 WARNING Failed to download https://doi.org/10.24057/2071-9388-2019-62: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2025-11-22 00:25:58,502 WARNING Failed to download https://doi.org/10.47743/achi-2023-1-0003: HTTPSConnectionPool(host='www.chem.uaic.ro', port=443): Max retries exceeded with url: /files/File/acta-chemica/aci_vol31_no1_2023/3.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 00:26:05,997 WARNING Failed to download https://doi.org/10.1073/pnas.1501529112: 403 Client Error: Forbidden for url: https://pnas.org/doi/full/10.1073/pnas.1501529112
+2025-11-22 00:26:10,844 WARNING Failed to download https://doi.org/10.1103/physreva.92.012304: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevA.92.012304
+2025-11-22 00:26:10,922 WARNING Failed to download https://dblp.org/rec/journals/tcs/BalkovaBLHP16: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/tcs/BalkovaBLHP16
+2025-11-22 00:26:23,460 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2108-10728: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2108-10728
+2025-11-22 00:26:26,108 WARNING Failed to download https://dblp.org/rec/journals/axioms/PrykarpatskyPVG24: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/axioms/PrykarpatskyPVG24
+2025-11-22 00:26:30,048 WARNING Failed to download https://doi.org/10.1177/1934578x251315026: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1934578X251315026
+2025-11-22 00:26:30,338 WARNING Failed to download https://doi.org/10.15625/2525-2518/58/5a/15223: 404 Client Error: Not Found for url: https://vjs.ac.vn/index.php/jst/article/view/15223
+2025-11-22 00:26:32,630 WARNING Failed to download https://dblp.org/rec/journals/access/RenLZCZZZ20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/RenLZCZZZ20
+2025-11-22 00:26:33,693 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-1905-02518: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-1905-02518
+2025-11-22 00:26:34,916 WARNING Failed to download https://doi.org/10.1177/13596535221092182: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/13596535221092182
+2025-11-22 00:26:44,705 WARNING Failed to download https://doi.org/10.1142/s0219498824500658: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0219498824500658
+2025-11-22 00:26:48,676 WARNING Failed to download https://doi.org/10.1103/physreva.101.062115: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevA.101.062115
+2025-11-22 00:26:58,288 WARNING Failed to download https://doi.org/10.1093/imrn/rnv141: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article-lookup/doi/10.1093/imrn/rnv141
+2025-11-22 00:27:03,753 WARNING Failed to download https://dblp.org/rec/journals/dcg/BoroczkySS14: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dcg/BoroczkySS14
+2025-11-22 00:27:05,565 WARNING Failed to download https://doi.org/10.1177/00368504231204759: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/00368504231204759
+2025-11-22 00:27:16,305 WARNING Failed to download https://doi.org/10.1112/jlms.12743: 403 Client Error: Forbidden for url: https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12743
+2025-11-22 00:27:21,684 WARNING Failed to download https://dblp.org/rec/journals/access/BangPKPHJS23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/BangPKPHJS23
+2025-11-22 00:27:32,202 WARNING Failed to download https://dblp.org/rec/journals/ijoe/BoHHL14: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ijoe/BoHHL14
+2025-11-22 00:27:35,011 ERROR Failed to process 245404386: LLM request failed: Response ended prematurely
+2025-11-22 00:27:51,211 WARNING Failed to download https://dblp.org/rec/journals/access/VoNHL21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/VoNHL21
+2025-11-22 00:27:54,313 WARNING Failed to download https://dblp.org/rec/journals/complexity/TangYW20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/complexity/TangYW20
+2025-11-22 00:27:54,708 WARNING Failed to download https://doi.org/10.1155/2020/7242943: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/complexity/2020/7242943/
+2025-11-22 00:27:56,510 WARNING Failed to download https://dblp.org/rec/journals/osid/GrabowskaGKM20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/osid/GrabowskaGKM20
+2025-11-22 00:27:56,740 WARNING Failed to download https://doi.org/10.1142/s1230161220500158: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S1230161220500158
+2025-11-22 00:27:57,756 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2306-15239: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2306-15239
+2025-11-22 00:27:58,031 WARNING Failed to download https://doi.org/10.1108/jtf-09-2021-0234: 403 Client Error: Forbidden for url: https://www.emerald.com/jtf/article/11/3/480/1256384/Environmentally-responsible-behaviour-in-outdoor
+2025-11-22 00:28:01,988 WARNING Failed to download https://dblp.org/rec/journals/symmetry/ZavadskasPSM20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/symmetry/ZavadskasPSM20
+2025-11-22 00:28:09,450 WARNING Failed to download https://doi.org/10.5897/jco2013.0109: 403 Client Error: Forbidden for url: https://academicjournals.org/journal/JCO/article-abstract/D839199579
+2025-11-22 00:28:32,317 ERROR Failed to process 219687472: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The extraction process prioritized data sources as specified: (1) DOI landing page, (2) arXiv HTML page, (3) other sources. The provided document snippet contained only "OpenAlex", with no author names or affiliation details. No content from the DOI landing
+2025-11-22 00:28:32,676 WARNING Failed to download https://dblp.org/rec/journals/tii/FangLLP23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/tii/FangLLP23
+2025-11-22 00:28:42,505 WARNING Failed to download https://doi.org/10.3342/kjorl-hns.2016.17580: 403 Client Error: Forbidden for url: https://www.kjorl.org/journal/view.php?doi=10.3342/kjorl-hns.2016.17580
+2025-11-22 00:28:48,368 WARNING Failed to download https://dblp.org/rec/journals/ijac/Kudryavtseva19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ijac/Kudryavtseva19
+2025-11-22 00:28:48,840 WARNING Failed to download https://doi.org/10.1142/s0218196719500590: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0218196719500590
+2025-11-22 00:28:58,647 WARNING Failed to download https://doi.org/10.31276/vjste.59(3).39: HTTPSConnectionPool(host='vietnamscience.vjst.vn', port=443): Max retries exceeded with url: /index.php/VJSTE/article/view/67/58 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 00:29:03,295 WARNING Failed to download https://dblp.org/rec/journals/aml/Ivanov17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/aml/Ivanov17
+2025-11-22 00:29:06,128 WARNING Failed to download https://doi.org/10.1080/03605302.2011.595865: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/abs/10.1080/03605302.2011.595865
+2025-11-22 00:29:22,071 WARNING Failed to download https://doi.org/10.1177/16878132251338446: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/16878132251338446
+2025-11-22 00:29:27,585 WARNING Failed to download https://doi.org/10.21608/ijcws.2024.370459: HTTPSConnectionPool(host='ijcws.journals.ekb.eg', port=443): Max retries exceeded with url: /article_370459.html (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7fae5b457c50>: Failed to resolve 'ijcws.journals.ekb.eg' ([Errno -2] Name or service not known)"))
+2025-11-22 00:29:31,131 WARNING Failed to download https://doi.org/10.3311/ppci.20626: HTTPSConnectionPool(host='pp.bme.hu', port=443): Max retries exceeded with url: /ci/article/view/20626 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7fae8a755a90>, 'Connection to pp.bme.hu timed out. (connect timeout=45)'))
+2025-11-22 00:29:32,318 WARNING Failed to download https://doi.org/10.2478/s11534-012-0167-z: 404 Client Error: Not Found for url: https://www.degruyterbrill.com:443/document/doi/10.2478/s11534-012-0167-z/html
+2025-11-22 00:29:32,674 WARNING Failed to download https://dblp.org/rec/journals/tifs/KuehlkampPRBC19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/tifs/KuehlkampPRBC19
+2025-11-22 00:29:35,883 WARNING Failed to download https://dblp.org/rec/journals/dm/FurediGS22: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dm/FurediGS22
+2025-11-22 00:29:37,037 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2406-01921: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2406-01921
+2025-11-22 00:29:37,915 ERROR Failed to process 259757380: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 00:29:39,220 WARNING Failed to download https://dblp.org/rec/journals/em/PokoraR21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/em/PokoraR21
+2025-11-22 00:29:39,427 WARNING Failed to download https://doi.org/10.1080/10586458.2018.1488155: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/10586458.2018.1488155
+2025-11-22 00:29:52,365 WARNING Failed to download https://dblp.org/rec/journals/comgeo/BrandtsDHK13: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/comgeo/BrandtsDHK13
+2025-11-22 00:29:58,980 WARNING Failed to download https://doi.org/10.1080/23322039.2024.2399958: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23322039.2024.2399958
+2025-11-22 00:30:06,343 WARNING Failed to download https://doi.org/10.1142/9789812777461_0009: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/9789812777461_0009
+2025-11-22 00:30:06,935 ERROR Failed to process 17425243: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 00:30:11,828 WARNING Failed to download https://doi.org/10.1155/s0161171203204269: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/S0161171203204269
+2025-11-22 00:30:13,272 WARNING Failed to download https://dblp.org/rec/conf/kes/NguyenS21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/kes/NguyenS21
+2025-11-22 00:30:13,880 WARNING Failed to download https://doi.org/10.1177/1934578x251328859: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1934578X251328859
+2025-11-22 00:30:21,895 WARNING Failed to download https://doi.org/10.13189/ujam.2013.010406: HTTPSConnectionPool(host='www.hrpub.org', port=443): Max retries exceeded with url: /journals/article_info.php?aid=875 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 00:30:22,138 WARNING Failed to download https://doi.org/10.1177/11786329211017418: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/11786329211017418
+2025-11-22 00:30:33,929 WARNING Failed to download https://doi.org/10.37569/dalatuniversity.7.2.235(2017): HTTPSConnectionPool(host='tckh.dlu.edu.vn', port=443): Max retries exceeded with url: /index.php/tckhdhdl/article/view/235 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 00:30:34,984 WARNING Failed to download https://doi.org/10.17323/1609-4514-2012-12-1-1-20: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-22 00:30:35,473 WARNING Failed to download https://doi.org/10.34172/icnj.2021.21: HTTPSConnectionPool(host='journals.sbmu.ac.ir', port=443): Max retries exceeded with url: /neuroscience/article/view/33235 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 00:30:38,204 WARNING Failed to download https://doi.org/10.15226/sojmid/5/5/00184: 403 Client Error: Forbidden for url: https://symbiosisonlinepublishing.com/microbiology-infectiousdiseases/microbiology-infectiousdiseases84.php
+2025-11-22 00:30:40,955 WARNING Failed to download https://dblp.org/rec/journals/jscic/ZhaoZGZJ20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/jscic/ZhaoZGZJ20
+2025-11-22 00:30:42,442 WARNING Failed to download https://dblp.org/rec/journals/entropy/LiuLLLXY14: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/entropy/LiuLLLXY14
+2025-11-22 00:30:44,896 WARNING Failed to download https://dblp.org/rec/journals/access/ZhuYJZZDWLFRAQ21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/ZhuYJZZDWLFRAQ21
+2025-11-22 00:30:49,172 WARNING Failed to download https://dblp.org/rec/journals/access/CaoZCWX20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/CaoZCWX20
+2025-11-22 00:30:52,381 WARNING Failed to download https://dblp.org/rec/journals/juq/PulchA19: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/juq/PulchA19
+2025-11-22 00:30:52,588 WARNING Failed to download https://doi.org/10.1137/17m1142223: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/17M1142223
+2025-11-22 00:31:01,561 WARNING Failed to download https://doi.org/10.1177/11795476241277663: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/11795476241277663
+2025-11-22 00:31:12,812 WARNING Failed to download https://doi.org/10.1161/strokeaha.119.027275: 403 Client Error: Forbidden for url: https://www.ahajournals.org/doi/10.1161/STROKEAHA.119.027275
+2025-11-22 00:31:31,925 ERROR Failed to process 251911836: LLM request failed: Expecting value: line 33 column 1 (char 176)
+2025-11-22 00:31:32,146 WARNING Failed to download https://doi.org/10.1080/13102818.2023.2227731: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/13102818.2023.2227731
+2025-11-22 00:31:33,320 WARNING Failed to download https://doi.org/10.1016/j.ajme.2017.11.002: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1016/j.ajme.2017.11.002
+2025-11-22 00:31:35,636 WARNING Failed to download https://doi.org/10.18063/peee.v1i1.549: 502 Server Error: Bad Gateway for url: http://ojs.whioce.com/index.php/peee/article/view/549
+2025-11-22 00:31:40,806 WARNING Failed to download https://doi.org/10.21003/ea.v173-01: 403 Client Error: Forbidden for url: https://ea21journal.world/index.php/ea.V173-01/
+2025-11-22 00:31:44,956 WARNING Failed to download https://doi.org/10.1080/00927872.2012.749262: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/abs/10.1080/00927872.2012.749262
+2025-11-22 00:31:50,870 WARNING Failed to download https://doi.org/10.1097/md.0000000000035967: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1097/MD.0000000000035967
+2025-11-22 00:31:59,501 WARNING Failed to download https://doi.org/10.1080/19942060.2018.1512010: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/19942060.2018.1512010
+2025-11-22 00:32:03,059 WARNING Failed to download https://doi.org/10.1002/hsr2.1113: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/hsr2.1113
+2025-11-22 00:32:26,845 WARNING Failed to download https://doi.org/10.1093/ofid/ofae355: 403 Client Error: Forbidden for url: https://academic.oup.com/ofid/article/doi/10.1093/ofid/ofae355/7700791
+2025-11-22 00:33:23,698 WARNING Failed to download https://doi.org/10.1142/s0129167x1100688x: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0129167X1100688X
+2025-11-22 00:34:12,210 INFO Wrote 363 papers to /home/dtth/proj_paper/duy/test_public/0050-0054/author_affiliations0080.json

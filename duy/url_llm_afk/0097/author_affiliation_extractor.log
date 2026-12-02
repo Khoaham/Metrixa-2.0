@@ -1,0 +1,8 @@
+2025-11-22 10:15:01,836 WARNING Failed to download https://dblp.org/rec/journals/dmgt/Hornak23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dmgt/Hornak23
+2025-11-22 10:15:13,615 WARNING Failed to download https://dblp.org/rec/journals/dm/AkbariHHKKS21: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/dm/AkbariHHKKS21
+2025-11-22 10:15:18,064 WARNING Failed to download https://doi.org/10.18501/arrhythmia.2016.020: 404 Client Error: Not Found for url: https://e-arrhythmia.org/journal/view.php?doi=10.18501/arrhythmia.2016.020
+2025-11-22 10:15:20,293 WARNING Failed to download https://doi.org/10.5138/09750185.2259: 403 Client Error: Forbidden for url: https://arjournals.org/index.php/ijpm/article/view/2259
+2025-11-22 10:15:41,796 WARNING Failed to download https://doi.org/10.31276/vjste.59(1).73: HTTPSConnectionPool(host='vietnamscience.vjst.vn', port=443): Max retries exceeded with url: /index.php/VJSTE/article/view/29/30 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 10:15:42,082 WARNING Failed to download https://doi.org/10.1155/2015/283629: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2015/283629/
+2025-11-22 10:15:55,061 WARNING Failed to download https://doi.org/10.1080/19942060.2023.2210196: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/19942060.2023.2210196
+2025-11-22 10:16:02,062 WARNING Failed to download https://dblp.org/rec/conf/isit/BollaufVC17: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/conf/isit/BollaufVC17

@@ -1,0 +1,4074 @@
+[
+  {
+    "shard": "0000",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0000.gz",
+    "gz_count": 54339,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0000_corpus_ids.json",
+    "json_count": 54339,
+    "difference": 0
+  },
+  {
+    "shard": "0001",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0001.gz",
+    "gz_count": 54446,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0001_corpus_ids.json",
+    "json_count": 54446,
+    "difference": 0
+  },
+  {
+    "shard": "0002",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0002.gz",
+    "gz_count": 54467,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0002_corpus_ids.json",
+    "json_count": 54467,
+    "difference": 0
+  },
+  {
+    "shard": "0003",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0003.gz",
+    "gz_count": 54129,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0003_corpus_ids.json",
+    "json_count": 54129,
+    "difference": 0
+  },
+  {
+    "shard": "0004",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0004.gz",
+    "gz_count": 54512,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0004_corpus_ids.json",
+    "json_count": 54512,
+    "difference": 0
+  },
+  {
+    "shard": "0005",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0005.gz",
+    "gz_count": 54586,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0005_corpus_ids.json",
+    "json_count": 54586,
+    "difference": 0
+  },
+  {
+    "shard": "0006",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0006.gz",
+    "gz_count": 54449,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0006_corpus_ids.json",
+    "json_count": 54449,
+    "difference": 0
+  },
+  {
+    "shard": "0007",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0007.gz",
+    "gz_count": 54319,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0007_corpus_ids.json",
+    "json_count": 54319,
+    "difference": 0
+  },
+  {
+    "shard": "0008",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0008.gz",
+    "gz_count": 54193,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0008_corpus_ids.json",
+    "json_count": 54193,
+    "difference": 0
+  },
+  {
+    "shard": "0009",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0009.gz",
+    "gz_count": 4713,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0009_corpus_ids.json",
+    "json_count": 4713,
+    "difference": 0
+  },
+  {
+    "shard": "0010",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0010.gz",
+    "gz_count": 54464,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0010_corpus_ids.json",
+    "json_count": 54464,
+    "difference": 0
+  },
+  {
+    "shard": "0011",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0011.gz",
+    "gz_count": 54681,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0011_corpus_ids.json",
+    "json_count": 54681,
+    "difference": 0
+  },
+  {
+    "shard": "0012",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0012.gz",
+    "gz_count": 54426,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0012_corpus_ids.json",
+    "json_count": 54426,
+    "difference": 0
+  },
+  {
+    "shard": "0013",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0013.gz",
+    "gz_count": 54536,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0013_corpus_ids.json",
+    "json_count": 54536,
+    "difference": 0
+  },
+  {
+    "shard": "0014",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0014.gz",
+    "gz_count": 54787,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0014_corpus_ids.json",
+    "json_count": 54787,
+    "difference": 0
+  },
+  {
+    "shard": "0015",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0015.gz",
+    "gz_count": 54480,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0015_corpus_ids.json",
+    "json_count": 54480,
+    "difference": 0
+  },
+  {
+    "shard": "0016",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0016.gz",
+    "gz_count": 54541,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0016_corpus_ids.json",
+    "json_count": 54541,
+    "difference": 0
+  },
+  {
+    "shard": "0017",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0017.gz",
+    "gz_count": 54678,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0017_corpus_ids.json",
+    "json_count": 54678,
+    "difference": 0
+  },
+  {
+    "shard": "0018",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0018.gz",
+    "gz_count": 54247,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0018_corpus_ids.json",
+    "json_count": 54247,
+    "difference": 0
+  },
+  {
+    "shard": "0019",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0019.gz",
+    "gz_count": 54397,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0019_corpus_ids.json",
+    "json_count": 54397,
+    "difference": 0
+  },
+  {
+    "shard": "0020",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0020.gz",
+    "gz_count": 54329,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0020_corpus_ids.json",
+    "json_count": 54329,
+    "difference": 0
+  },
+  {
+    "shard": "0021",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0021.gz",
+    "gz_count": 54695,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0021_corpus_ids.json",
+    "json_count": 54695,
+    "difference": 0
+  },
+  {
+    "shard": "0022",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0022.gz",
+    "gz_count": 54438,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0022_corpus_ids.json",
+    "json_count": 54438,
+    "difference": 0
+  },
+  {
+    "shard": "0023",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0023.gz",
+    "gz_count": 54190,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0023_corpus_ids.json",
+    "json_count": 54190,
+    "difference": 0
+  },
+  {
+    "shard": "0024",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0024.gz",
+    "gz_count": 54212,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0024_corpus_ids.json",
+    "json_count": 54212,
+    "difference": 0
+  },
+  {
+    "shard": "0025",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0025.gz",
+    "gz_count": 54491,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0025_corpus_ids.json",
+    "json_count": 54491,
+    "difference": 0
+  },
+  {
+    "shard": "0026",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0026.gz",
+    "gz_count": 54439,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0026_corpus_ids.json",
+    "json_count": 54439,
+    "difference": 0
+  },
+  {
+    "shard": "0027",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0027.gz",
+    "gz_count": 28982,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0027_corpus_ids.json",
+    "json_count": 28982,
+    "difference": 0
+  },
+  {
+    "shard": "0028",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0028.gz",
+    "gz_count": 54465,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0028_corpus_ids.json",
+    "json_count": 54465,
+    "difference": 0
+  },
+  {
+    "shard": "0029",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0029.gz",
+    "gz_count": 54318,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0029_corpus_ids.json",
+    "json_count": 54318,
+    "difference": 0
+  },
+  {
+    "shard": "0030",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0030.gz",
+    "gz_count": 54387,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0030_corpus_ids.json",
+    "json_count": 54387,
+    "difference": 0
+  },
+  {
+    "shard": "0031",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0031.gz",
+    "gz_count": 54671,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0031_corpus_ids.json",
+    "json_count": 54671,
+    "difference": 0
+  },
+  {
+    "shard": "0032",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0032.gz",
+    "gz_count": 54346,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0032_corpus_ids.json",
+    "json_count": 54346,
+    "difference": 0
+  },
+  {
+    "shard": "0033",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0033.gz",
+    "gz_count": 54371,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0033_corpus_ids.json",
+    "json_count": 54371,
+    "difference": 0
+  },
+  {
+    "shard": "0034",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0034.gz",
+    "gz_count": 54556,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0034_corpus_ids.json",
+    "json_count": 54556,
+    "difference": 0
+  },
+  {
+    "shard": "0035",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0035.gz",
+    "gz_count": 31040,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0035_corpus_ids.json",
+    "json_count": 31040,
+    "difference": 0
+  },
+  {
+    "shard": "0036",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0036.gz",
+    "gz_count": 54407,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0036_corpus_ids.json",
+    "json_count": 54407,
+    "difference": 0
+  },
+  {
+    "shard": "0037",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0037.gz",
+    "gz_count": 54308,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0037_corpus_ids.json",
+    "json_count": 54308,
+    "difference": 0
+  },
+  {
+    "shard": "0038",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0038.gz",
+    "gz_count": 28130,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0038_corpus_ids.json",
+    "json_count": 28130,
+    "difference": 0
+  },
+  {
+    "shard": "0039",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0039.gz",
+    "gz_count": 54578,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0039_corpus_ids.json",
+    "json_count": 54578,
+    "difference": 0
+  },
+  {
+    "shard": "0040",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0040.gz",
+    "gz_count": 54584,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0040_corpus_ids.json",
+    "json_count": 54584,
+    "difference": 0
+  },
+  {
+    "shard": "0041",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0041.gz",
+    "gz_count": 30888,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0041_corpus_ids.json",
+    "json_count": 30888,
+    "difference": 0
+  },
+  {
+    "shard": "0042",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0042.gz",
+    "gz_count": 54305,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0042_corpus_ids.json",
+    "json_count": 54305,
+    "difference": 0
+  },
+  {
+    "shard": "0043",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0043.gz",
+    "gz_count": 27080,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0043_corpus_ids.json",
+    "json_count": 27080,
+    "difference": 0
+  },
+  {
+    "shard": "0044",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0044.gz",
+    "gz_count": 54460,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0044_corpus_ids.json",
+    "json_count": 54460,
+    "difference": 0
+  },
+  {
+    "shard": "0045",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0045.gz",
+    "gz_count": 54414,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0045_corpus_ids.json",
+    "json_count": 54414,
+    "difference": 0
+  },
+  {
+    "shard": "0046",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0046.gz",
+    "gz_count": 54459,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0046_corpus_ids.json",
+    "json_count": 54459,
+    "difference": 0
+  },
+  {
+    "shard": "0047",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0047.gz",
+    "gz_count": 54228,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0047_corpus_ids.json",
+    "json_count": 54228,
+    "difference": 0
+  },
+  {
+    "shard": "0048",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0048.gz",
+    "gz_count": 54389,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0048_corpus_ids.json",
+    "json_count": 54389,
+    "difference": 0
+  },
+  {
+    "shard": "0049",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0049.gz",
+    "gz_count": 54228,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0049_corpus_ids.json",
+    "json_count": 54228,
+    "difference": 0
+  },
+  {
+    "shard": "0050",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0050.gz",
+    "gz_count": 54447,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0050_corpus_ids.json",
+    "json_count": 54447,
+    "difference": 0
+  },
+  {
+    "shard": "0051",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0051.gz",
+    "gz_count": 54481,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0051_corpus_ids.json",
+    "json_count": 54481,
+    "difference": 0
+  },
+  {
+    "shard": "0052",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0052.gz",
+    "gz_count": 39110,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0052_corpus_ids.json",
+    "json_count": 39110,
+    "difference": 0
+  },
+  {
+    "shard": "0053",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0053.gz",
+    "gz_count": 54874,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0053_corpus_ids.json",
+    "json_count": 54874,
+    "difference": 0
+  },
+  {
+    "shard": "0054",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0054.gz",
+    "gz_count": 54663,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0054_corpus_ids.json",
+    "json_count": 54663,
+    "difference": 0
+  },
+  {
+    "shard": "0055",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0055.gz",
+    "gz_count": 13274,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0055_corpus_ids.json",
+    "json_count": 13274,
+    "difference": 0
+  },
+  {
+    "shard": "0056",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0056.gz",
+    "gz_count": 54632,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0056_corpus_ids.json",
+    "json_count": 54632,
+    "difference": 0
+  },
+  {
+    "shard": "0057",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0057.gz",
+    "gz_count": 54310,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0057_corpus_ids.json",
+    "json_count": 54310,
+    "difference": 0
+  },
+  {
+    "shard": "0058",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0058.gz",
+    "gz_count": 54763,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0058_corpus_ids.json",
+    "json_count": 54763,
+    "difference": 0
+  },
+  {
+    "shard": "0059",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0059.gz",
+    "gz_count": 54313,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0059_corpus_ids.json",
+    "json_count": 54313,
+    "difference": 0
+  },
+  {
+    "shard": "0060",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0060.gz",
+    "gz_count": 54527,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0060_corpus_ids.json",
+    "json_count": 54527,
+    "difference": 0
+  },
+  {
+    "shard": "0061",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0061.gz",
+    "gz_count": 54439,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0061_corpus_ids.json",
+    "json_count": 54439,
+    "difference": 0
+  },
+  {
+    "shard": "0062",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0062.gz",
+    "gz_count": 54248,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0062_corpus_ids.json",
+    "json_count": 54248,
+    "difference": 0
+  },
+  {
+    "shard": "0063",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0063.gz",
+    "gz_count": 54253,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0063_corpus_ids.json",
+    "json_count": 54253,
+    "difference": 0
+  },
+  {
+    "shard": "0064",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0064.gz",
+    "gz_count": 54702,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0064_corpus_ids.json",
+    "json_count": 54702,
+    "difference": 0
+  },
+  {
+    "shard": "0065",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0065.gz",
+    "gz_count": 54291,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0065_corpus_ids.json",
+    "json_count": 54291,
+    "difference": 0
+  },
+  {
+    "shard": "0066",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0066.gz",
+    "gz_count": 54591,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0066_corpus_ids.json",
+    "json_count": 54591,
+    "difference": 0
+  },
+  {
+    "shard": "0067",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0067.gz",
+    "gz_count": 54467,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0067_corpus_ids.json",
+    "json_count": 54467,
+    "difference": 0
+  },
+  {
+    "shard": "0068",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0068.gz",
+    "gz_count": 54632,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0068_corpus_ids.json",
+    "json_count": 54632,
+    "difference": 0
+  },
+  {
+    "shard": "0069",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0069.gz",
+    "gz_count": 54538,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0069_corpus_ids.json",
+    "json_count": 54538,
+    "difference": 0
+  },
+  {
+    "shard": "0070",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0070.gz",
+    "gz_count": 54433,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0070_corpus_ids.json",
+    "json_count": 54433,
+    "difference": 0
+  },
+  {
+    "shard": "0071",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0071.gz",
+    "gz_count": 54728,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0071_corpus_ids.json",
+    "json_count": 54728,
+    "difference": 0
+  },
+  {
+    "shard": "0072",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0072.gz",
+    "gz_count": 54564,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0072_corpus_ids.json",
+    "json_count": 54564,
+    "difference": 0
+  },
+  {
+    "shard": "0073",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0073.gz",
+    "gz_count": 54510,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0073_corpus_ids.json",
+    "json_count": 54510,
+    "difference": 0
+  },
+  {
+    "shard": "0074",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0074.gz",
+    "gz_count": 54225,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0074_corpus_ids.json",
+    "json_count": 54225,
+    "difference": 0
+  },
+  {
+    "shard": "0075",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0075.gz",
+    "gz_count": 54381,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0075_corpus_ids.json",
+    "json_count": 54381,
+    "difference": 0
+  },
+  {
+    "shard": "0076",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0076.gz",
+    "gz_count": 54351,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0076_corpus_ids.json",
+    "json_count": 54351,
+    "difference": 0
+  },
+  {
+    "shard": "0077",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0077.gz",
+    "gz_count": 54544,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0077_corpus_ids.json",
+    "json_count": 54544,
+    "difference": 0
+  },
+  {
+    "shard": "0078",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0078.gz",
+    "gz_count": 54349,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0078_corpus_ids.json",
+    "json_count": 54349,
+    "difference": 0
+  },
+  {
+    "shard": "0079",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0079.gz",
+    "gz_count": 54443,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0079_corpus_ids.json",
+    "json_count": 54443,
+    "difference": 0
+  },
+  {
+    "shard": "0080",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0080.gz",
+    "gz_count": 54168,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0080_corpus_ids.json",
+    "json_count": 54168,
+    "difference": 0
+  },
+  {
+    "shard": "0081",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0081.gz",
+    "gz_count": 54457,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0081_corpus_ids.json",
+    "json_count": 54457,
+    "difference": 0
+  },
+  {
+    "shard": "0082",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0082.gz",
+    "gz_count": 54315,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0082_corpus_ids.json",
+    "json_count": 54315,
+    "difference": 0
+  },
+  {
+    "shard": "0083",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0083.gz",
+    "gz_count": 54290,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0083_corpus_ids.json",
+    "json_count": 54290,
+    "difference": 0
+  },
+  {
+    "shard": "0084",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0084.gz",
+    "gz_count": 54457,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0084_corpus_ids.json",
+    "json_count": 54457,
+    "difference": 0
+  },
+  {
+    "shard": "0085",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0085.gz",
+    "gz_count": 54686,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0085_corpus_ids.json",
+    "json_count": 54686,
+    "difference": 0
+  },
+  {
+    "shard": "0086",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0086.gz",
+    "gz_count": 54547,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0086_corpus_ids.json",
+    "json_count": 54547,
+    "difference": 0
+  },
+  {
+    "shard": "0087",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0087.gz",
+    "gz_count": 54444,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0087_corpus_ids.json",
+    "json_count": 54444,
+    "difference": 0
+  },
+  {
+    "shard": "0088",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0088.gz",
+    "gz_count": 54766,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0088_corpus_ids.json",
+    "json_count": 54766,
+    "difference": 0
+  },
+  {
+    "shard": "0089",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0089.gz",
+    "gz_count": 54380,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0089_corpus_ids.json",
+    "json_count": 54380,
+    "difference": 0
+  },
+  {
+    "shard": "0090",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0090.gz",
+    "gz_count": 30161,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0090_corpus_ids.json",
+    "json_count": 30161,
+    "difference": 0
+  },
+  {
+    "shard": "0091",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0091.gz",
+    "gz_count": 54487,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0091_corpus_ids.json",
+    "json_count": 54487,
+    "difference": 0
+  },
+  {
+    "shard": "0092",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0092.gz",
+    "gz_count": 54288,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0092_corpus_ids.json",
+    "json_count": 54288,
+    "difference": 0
+  },
+  {
+    "shard": "0093",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0093.gz",
+    "gz_count": 54583,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0093_corpus_ids.json",
+    "json_count": 54583,
+    "difference": 0
+  },
+  {
+    "shard": "0094",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0094.gz",
+    "gz_count": 54397,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0094_corpus_ids.json",
+    "json_count": 54397,
+    "difference": 0
+  },
+  {
+    "shard": "0095",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0095.gz",
+    "gz_count": 54060,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0095_corpus_ids.json",
+    "json_count": 54060,
+    "difference": 0
+  },
+  {
+    "shard": "0096",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0096.gz",
+    "gz_count": 54151,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0096_corpus_ids.json",
+    "json_count": 54151,
+    "difference": 0
+  },
+  {
+    "shard": "0097",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0097.gz",
+    "gz_count": 54328,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0097_corpus_ids.json",
+    "json_count": 54328,
+    "difference": 0
+  },
+  {
+    "shard": "0098",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0098.gz",
+    "gz_count": 54710,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0098_corpus_ids.json",
+    "json_count": 54710,
+    "difference": 0
+  },
+  {
+    "shard": "0099",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0099.gz",
+    "gz_count": 54356,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0099_corpus_ids.json",
+    "json_count": 54356,
+    "difference": 0
+  },
+  {
+    "shard": "0100",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0100.gz",
+    "gz_count": 54517,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0100_corpus_ids.json",
+    "json_count": 54517,
+    "difference": 0
+  },
+  {
+    "shard": "0101",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0101.gz",
+    "gz_count": 54320,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0101_corpus_ids.json",
+    "json_count": 54320,
+    "difference": 0
+  },
+  {
+    "shard": "0102",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0102.gz",
+    "gz_count": 50473,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0102_corpus_ids.json",
+    "json_count": 50473,
+    "difference": 0
+  },
+  {
+    "shard": "0103",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0103.gz",
+    "gz_count": 54606,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0103_corpus_ids.json",
+    "json_count": 54606,
+    "difference": 0
+  },
+  {
+    "shard": "0104",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0104.gz",
+    "gz_count": 54539,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0104_corpus_ids.json",
+    "json_count": 54539,
+    "difference": 0
+  },
+  {
+    "shard": "0105",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0105.gz",
+    "gz_count": 54322,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0105_corpus_ids.json",
+    "json_count": 54322,
+    "difference": 0
+  },
+  {
+    "shard": "0106",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0106.gz",
+    "gz_count": 54590,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0106_corpus_ids.json",
+    "json_count": 54590,
+    "difference": 0
+  },
+  {
+    "shard": "0107",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0107.gz",
+    "gz_count": 54636,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0107_corpus_ids.json",
+    "json_count": 54636,
+    "difference": 0
+  },
+  {
+    "shard": "0108",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0108.gz",
+    "gz_count": 54498,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0108_corpus_ids.json",
+    "json_count": 54498,
+    "difference": 0
+  },
+  {
+    "shard": "0109",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0109.gz",
+    "gz_count": 54415,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0109_corpus_ids.json",
+    "json_count": 54415,
+    "difference": 0
+  },
+  {
+    "shard": "0110",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0110.gz",
+    "gz_count": 54186,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0110_corpus_ids.json",
+    "json_count": 54186,
+    "difference": 0
+  },
+  {
+    "shard": "0111",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0111.gz",
+    "gz_count": 54319,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0111_corpus_ids.json",
+    "json_count": 54319,
+    "difference": 0
+  },
+  {
+    "shard": "0112",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0112.gz",
+    "gz_count": 54258,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0112_corpus_ids.json",
+    "json_count": 54258,
+    "difference": 0
+  },
+  {
+    "shard": "0113",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0113.gz",
+    "gz_count": 54693,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0113_corpus_ids.json",
+    "json_count": 54693,
+    "difference": 0
+  },
+  {
+    "shard": "0114",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0114.gz",
+    "gz_count": 54431,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0114_corpus_ids.json",
+    "json_count": 54431,
+    "difference": 0
+  },
+  {
+    "shard": "0115",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0115.gz",
+    "gz_count": 54478,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0115_corpus_ids.json",
+    "json_count": 54478,
+    "difference": 0
+  },
+  {
+    "shard": "0116",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0116.gz",
+    "gz_count": 54889,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0116_corpus_ids.json",
+    "json_count": 54889,
+    "difference": 0
+  },
+  {
+    "shard": "0117",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0117.gz",
+    "gz_count": 54257,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0117_corpus_ids.json",
+    "json_count": 54257,
+    "difference": 0
+  },
+  {
+    "shard": "0118",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0118.gz",
+    "gz_count": 54422,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0118_corpus_ids.json",
+    "json_count": 54422,
+    "difference": 0
+  },
+  {
+    "shard": "0119",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0119.gz",
+    "gz_count": 54408,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0119_corpus_ids.json",
+    "json_count": 54408,
+    "difference": 0
+  },
+  {
+    "shard": "0120",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0120.gz",
+    "gz_count": 54239,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0120_corpus_ids.json",
+    "json_count": 54239,
+    "difference": 0
+  },
+  {
+    "shard": "0121",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0121.gz",
+    "gz_count": 37588,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0121_corpus_ids.json",
+    "json_count": 37588,
+    "difference": 0
+  },
+  {
+    "shard": "0122",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0122.gz",
+    "gz_count": 36674,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0122_corpus_ids.json",
+    "json_count": 36674,
+    "difference": 0
+  },
+  {
+    "shard": "0123",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0123.gz",
+    "gz_count": 54364,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0123_corpus_ids.json",
+    "json_count": 54364,
+    "difference": 0
+  },
+  {
+    "shard": "0124",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0124.gz",
+    "gz_count": 54431,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0124_corpus_ids.json",
+    "json_count": 54431,
+    "difference": 0
+  },
+  {
+    "shard": "0125",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0125.gz",
+    "gz_count": 54160,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0125_corpus_ids.json",
+    "json_count": 54160,
+    "difference": 0
+  },
+  {
+    "shard": "0126",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0126.gz",
+    "gz_count": 54569,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0126_corpus_ids.json",
+    "json_count": 54569,
+    "difference": 0
+  },
+  {
+    "shard": "0127",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0127.gz",
+    "gz_count": 54377,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0127_corpus_ids.json",
+    "json_count": 54377,
+    "difference": 0
+  },
+  {
+    "shard": "0128",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0128.gz",
+    "gz_count": 42219,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0128_corpus_ids.json",
+    "json_count": 42219,
+    "difference": 0
+  },
+  {
+    "shard": "0129",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0129.gz",
+    "gz_count": 54471,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0129_corpus_ids.json",
+    "json_count": 54471,
+    "difference": 0
+  },
+  {
+    "shard": "0130",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0130.gz",
+    "gz_count": 54295,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0130_corpus_ids.json",
+    "json_count": 54295,
+    "difference": 0
+  },
+  {
+    "shard": "0131",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0131.gz",
+    "gz_count": 54372,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0131_corpus_ids.json",
+    "json_count": 54372,
+    "difference": 0
+  },
+  {
+    "shard": "0132",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0132.gz",
+    "gz_count": 54334,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0132_corpus_ids.json",
+    "json_count": 54334,
+    "difference": 0
+  },
+  {
+    "shard": "0133",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0133.gz",
+    "gz_count": 49483,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0133_corpus_ids.json",
+    "json_count": 49483,
+    "difference": 0
+  },
+  {
+    "shard": "0134",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0134.gz",
+    "gz_count": 54125,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0134_corpus_ids.json",
+    "json_count": 54125,
+    "difference": 0
+  },
+  {
+    "shard": "0135",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0135.gz",
+    "gz_count": 54500,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0135_corpus_ids.json",
+    "json_count": 54500,
+    "difference": 0
+  },
+  {
+    "shard": "0136",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0136.gz",
+    "gz_count": 54194,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0136_corpus_ids.json",
+    "json_count": 54194,
+    "difference": 0
+  },
+  {
+    "shard": "0137",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0137.gz",
+    "gz_count": 54203,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0137_corpus_ids.json",
+    "json_count": 54203,
+    "difference": 0
+  },
+  {
+    "shard": "0138",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0138.gz",
+    "gz_count": 54457,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0138_corpus_ids.json",
+    "json_count": 54457,
+    "difference": 0
+  },
+  {
+    "shard": "0139",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0139.gz",
+    "gz_count": 54510,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0139_corpus_ids.json",
+    "json_count": 54510,
+    "difference": 0
+  },
+  {
+    "shard": "0140",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0140.gz",
+    "gz_count": 54193,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0140_corpus_ids.json",
+    "json_count": 54193,
+    "difference": 0
+  },
+  {
+    "shard": "0141",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0141.gz",
+    "gz_count": 54430,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0141_corpus_ids.json",
+    "json_count": 54430,
+    "difference": 0
+  },
+  {
+    "shard": "0142",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0142.gz",
+    "gz_count": 54576,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0142_corpus_ids.json",
+    "json_count": 54576,
+    "difference": 0
+  },
+  {
+    "shard": "0143",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0143.gz",
+    "gz_count": 54216,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0143_corpus_ids.json",
+    "json_count": 54216,
+    "difference": 0
+  },
+  {
+    "shard": "0144",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0144.gz",
+    "gz_count": 54554,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0144_corpus_ids.json",
+    "json_count": 54554,
+    "difference": 0
+  },
+  {
+    "shard": "0145",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0145.gz",
+    "gz_count": 54263,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0145_corpus_ids.json",
+    "json_count": 54263,
+    "difference": 0
+  },
+  {
+    "shard": "0146",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0146.gz",
+    "gz_count": 50293,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0146_corpus_ids.json",
+    "json_count": 50293,
+    "difference": 0
+  },
+  {
+    "shard": "0147",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0147.gz",
+    "gz_count": 54701,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0147_corpus_ids.json",
+    "json_count": 54701,
+    "difference": 0
+  },
+  {
+    "shard": "0148",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0148.gz",
+    "gz_count": 54490,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0148_corpus_ids.json",
+    "json_count": 54490,
+    "difference": 0
+  },
+  {
+    "shard": "0149",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0149.gz",
+    "gz_count": 54549,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0149_corpus_ids.json",
+    "json_count": 54549,
+    "difference": 0
+  },
+  {
+    "shard": "0150",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0150.gz",
+    "gz_count": 42506,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0150_corpus_ids.json",
+    "json_count": 42506,
+    "difference": 0
+  },
+  {
+    "shard": "0151",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0151.gz",
+    "gz_count": 54417,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0151_corpus_ids.json",
+    "json_count": 54417,
+    "difference": 0
+  },
+  {
+    "shard": "0152",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0152.gz",
+    "gz_count": 54524,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0152_corpus_ids.json",
+    "json_count": 54524,
+    "difference": 0
+  },
+  {
+    "shard": "0153",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0153.gz",
+    "gz_count": 54459,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0153_corpus_ids.json",
+    "json_count": 54459,
+    "difference": 0
+  },
+  {
+    "shard": "0154",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0154.gz",
+    "gz_count": 54151,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0154_corpus_ids.json",
+    "json_count": 54151,
+    "difference": 0
+  },
+  {
+    "shard": "0155",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0155.gz",
+    "gz_count": 54432,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0155_corpus_ids.json",
+    "json_count": 54432,
+    "difference": 0
+  },
+  {
+    "shard": "0156",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0156.gz",
+    "gz_count": 54482,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0156_corpus_ids.json",
+    "json_count": 54482,
+    "difference": 0
+  },
+  {
+    "shard": "0157",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0157.gz",
+    "gz_count": 54414,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0157_corpus_ids.json",
+    "json_count": 54414,
+    "difference": 0
+  },
+  {
+    "shard": "0158",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0158.gz",
+    "gz_count": 54740,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0158_corpus_ids.json",
+    "json_count": 54740,
+    "difference": 0
+  },
+  {
+    "shard": "0159",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0159.gz",
+    "gz_count": 54320,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0159_corpus_ids.json",
+    "json_count": 54320,
+    "difference": 0
+  },
+  {
+    "shard": "0160",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0160.gz",
+    "gz_count": 29361,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0160_corpus_ids.json",
+    "json_count": 29361,
+    "difference": 0
+  },
+  {
+    "shard": "0161",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0161.gz",
+    "gz_count": 54481,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0161_corpus_ids.json",
+    "json_count": 54481,
+    "difference": 0
+  },
+  {
+    "shard": "0162",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0162.gz",
+    "gz_count": 54649,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0162_corpus_ids.json",
+    "json_count": 54649,
+    "difference": 0
+  },
+  {
+    "shard": "0163",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0163.gz",
+    "gz_count": 54401,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0163_corpus_ids.json",
+    "json_count": 54401,
+    "difference": 0
+  },
+  {
+    "shard": "0164",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0164.gz",
+    "gz_count": 54384,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0164_corpus_ids.json",
+    "json_count": 54384,
+    "difference": 0
+  },
+  {
+    "shard": "0165",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0165.gz",
+    "gz_count": 32591,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0165_corpus_ids.json",
+    "json_count": 32591,
+    "difference": 0
+  },
+  {
+    "shard": "0166",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0166.gz",
+    "gz_count": 38496,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0166_corpus_ids.json",
+    "json_count": 38496,
+    "difference": 0
+  },
+  {
+    "shard": "0167",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0167.gz",
+    "gz_count": 54663,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0167_corpus_ids.json",
+    "json_count": 54663,
+    "difference": 0
+  },
+  {
+    "shard": "0168",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0168.gz",
+    "gz_count": 54378,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0168_corpus_ids.json",
+    "json_count": 54378,
+    "difference": 0
+  },
+  {
+    "shard": "0169",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0169.gz",
+    "gz_count": 54292,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0169_corpus_ids.json",
+    "json_count": 54292,
+    "difference": 0
+  },
+  {
+    "shard": "0170",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0170.gz",
+    "gz_count": 31586,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0170_corpus_ids.json",
+    "json_count": 31586,
+    "difference": 0
+  },
+  {
+    "shard": "0171",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0171.gz",
+    "gz_count": 54518,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0171_corpus_ids.json",
+    "json_count": 54518,
+    "difference": 0
+  },
+  {
+    "shard": "0172",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0172.gz",
+    "gz_count": 54426,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0172_corpus_ids.json",
+    "json_count": 54426,
+    "difference": 0
+  },
+  {
+    "shard": "0173",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0173.gz",
+    "gz_count": 54274,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0173_corpus_ids.json",
+    "json_count": 54274,
+    "difference": 0
+  },
+  {
+    "shard": "0174",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0174.gz",
+    "gz_count": 54694,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0174_corpus_ids.json",
+    "json_count": 54694,
+    "difference": 0
+  },
+  {
+    "shard": "0175",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0175.gz",
+    "gz_count": 54526,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0175_corpus_ids.json",
+    "json_count": 54526,
+    "difference": 0
+  },
+  {
+    "shard": "0176",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0176.gz",
+    "gz_count": 54357,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0176_corpus_ids.json",
+    "json_count": 54357,
+    "difference": 0
+  },
+  {
+    "shard": "0177",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0177.gz",
+    "gz_count": 54483,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0177_corpus_ids.json",
+    "json_count": 54483,
+    "difference": 0
+  },
+  {
+    "shard": "0178",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0178.gz",
+    "gz_count": 54528,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0178_corpus_ids.json",
+    "json_count": 54528,
+    "difference": 0
+  },
+  {
+    "shard": "0179",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0179.gz",
+    "gz_count": 54320,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0179_corpus_ids.json",
+    "json_count": 54320,
+    "difference": 0
+  },
+  {
+    "shard": "0180",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0180.gz",
+    "gz_count": 54082,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0180_corpus_ids.json",
+    "json_count": 54082,
+    "difference": 0
+  },
+  {
+    "shard": "0181",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0181.gz",
+    "gz_count": 54466,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0181_corpus_ids.json",
+    "json_count": 54466,
+    "difference": 0
+  },
+  {
+    "shard": "0182",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0182.gz",
+    "gz_count": 54500,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0182_corpus_ids.json",
+    "json_count": 54500,
+    "difference": 0
+  },
+  {
+    "shard": "0183",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0183.gz",
+    "gz_count": 54519,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0183_corpus_ids.json",
+    "json_count": 54519,
+    "difference": 0
+  },
+  {
+    "shard": "0184",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0184.gz",
+    "gz_count": 25317,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0184_corpus_ids.json",
+    "json_count": 25317,
+    "difference": 0
+  },
+  {
+    "shard": "0185",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0185.gz",
+    "gz_count": 54691,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0185_corpus_ids.json",
+    "json_count": 54691,
+    "difference": 0
+  },
+  {
+    "shard": "0186",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0186.gz",
+    "gz_count": 54474,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0186_corpus_ids.json",
+    "json_count": 54474,
+    "difference": 0
+  },
+  {
+    "shard": "0187",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0187.gz",
+    "gz_count": 54594,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0187_corpus_ids.json",
+    "json_count": 54594,
+    "difference": 0
+  },
+  {
+    "shard": "0188",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0188.gz",
+    "gz_count": 54451,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0188_corpus_ids.json",
+    "json_count": 54451,
+    "difference": 0
+  },
+  {
+    "shard": "0189",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0189.gz",
+    "gz_count": 54535,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0189_corpus_ids.json",
+    "json_count": 54535,
+    "difference": 0
+  },
+  {
+    "shard": "0190",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0190.gz",
+    "gz_count": 54810,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0190_corpus_ids.json",
+    "json_count": 54810,
+    "difference": 0
+  },
+  {
+    "shard": "0191",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0191.gz",
+    "gz_count": 54628,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0191_corpus_ids.json",
+    "json_count": 54628,
+    "difference": 0
+  },
+  {
+    "shard": "0192",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0192.gz",
+    "gz_count": 54453,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0192_corpus_ids.json",
+    "json_count": 54453,
+    "difference": 0
+  },
+  {
+    "shard": "0193",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0193.gz",
+    "gz_count": 54025,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0193_corpus_ids.json",
+    "json_count": 54025,
+    "difference": 0
+  },
+  {
+    "shard": "0194",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0194.gz",
+    "gz_count": 39564,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0194_corpus_ids.json",
+    "json_count": 39564,
+    "difference": 0
+  },
+  {
+    "shard": "0195",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0195.gz",
+    "gz_count": 54435,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0195_corpus_ids.json",
+    "json_count": 54435,
+    "difference": 0
+  },
+  {
+    "shard": "0196",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0196.gz",
+    "gz_count": 54223,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0196_corpus_ids.json",
+    "json_count": 54223,
+    "difference": 0
+  },
+  {
+    "shard": "0197",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0197.gz",
+    "gz_count": 54473,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0197_corpus_ids.json",
+    "json_count": 54473,
+    "difference": 0
+  },
+  {
+    "shard": "0198",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0198.gz",
+    "gz_count": 54675,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0198_corpus_ids.json",
+    "json_count": 54675,
+    "difference": 0
+  },
+  {
+    "shard": "0199",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0199.gz",
+    "gz_count": 54569,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0199_corpus_ids.json",
+    "json_count": 54569,
+    "difference": 0
+  },
+  {
+    "shard": "0200",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0200.gz",
+    "gz_count": 54505,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0200_corpus_ids.json",
+    "json_count": 54505,
+    "difference": 0
+  },
+  {
+    "shard": "0201",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0201.gz",
+    "gz_count": 29932,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0201_corpus_ids.json",
+    "json_count": 29932,
+    "difference": 0
+  },
+  {
+    "shard": "0202",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0202.gz",
+    "gz_count": 54296,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0202_corpus_ids.json",
+    "json_count": 54296,
+    "difference": 0
+  },
+  {
+    "shard": "0203",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0203.gz",
+    "gz_count": 54419,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0203_corpus_ids.json",
+    "json_count": 54419,
+    "difference": 0
+  },
+  {
+    "shard": "0204",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0204.gz",
+    "gz_count": 54125,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0204_corpus_ids.json",
+    "json_count": 54125,
+    "difference": 0
+  },
+  {
+    "shard": "0205",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0205.gz",
+    "gz_count": 54349,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0205_corpus_ids.json",
+    "json_count": 54349,
+    "difference": 0
+  },
+  {
+    "shard": "0206",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0206.gz",
+    "gz_count": 54564,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0206_corpus_ids.json",
+    "json_count": 54564,
+    "difference": 0
+  },
+  {
+    "shard": "0207",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0207.gz",
+    "gz_count": 54271,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0207_corpus_ids.json",
+    "json_count": 54271,
+    "difference": 0
+  },
+  {
+    "shard": "0208",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0208.gz",
+    "gz_count": 54625,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0208_corpus_ids.json",
+    "json_count": 54625,
+    "difference": 0
+  },
+  {
+    "shard": "0209",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0209.gz",
+    "gz_count": 54588,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0209_corpus_ids.json",
+    "json_count": 54588,
+    "difference": 0
+  },
+  {
+    "shard": "0210",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0210.gz",
+    "gz_count": 54327,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0210_corpus_ids.json",
+    "json_count": 54327,
+    "difference": 0
+  },
+  {
+    "shard": "0211",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0211.gz",
+    "gz_count": 54572,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0211_corpus_ids.json",
+    "json_count": 54572,
+    "difference": 0
+  },
+  {
+    "shard": "0212",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0212.gz",
+    "gz_count": 54533,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0212_corpus_ids.json",
+    "json_count": 54533,
+    "difference": 0
+  },
+  {
+    "shard": "0213",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0213.gz",
+    "gz_count": 54564,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0213_corpus_ids.json",
+    "json_count": 54564,
+    "difference": 0
+  },
+  {
+    "shard": "0214",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0214.gz",
+    "gz_count": 54570,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0214_corpus_ids.json",
+    "json_count": 54570,
+    "difference": 0
+  },
+  {
+    "shard": "0215",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0215.gz",
+    "gz_count": 54470,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0215_corpus_ids.json",
+    "json_count": 54470,
+    "difference": 0
+  },
+  {
+    "shard": "0216",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0216.gz",
+    "gz_count": 54208,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0216_corpus_ids.json",
+    "json_count": 54208,
+    "difference": 0
+  },
+  {
+    "shard": "0217",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0217.gz",
+    "gz_count": 54684,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0217_corpus_ids.json",
+    "json_count": 54684,
+    "difference": 0
+  },
+  {
+    "shard": "0218",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0218.gz",
+    "gz_count": 38164,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0218_corpus_ids.json",
+    "json_count": 38164,
+    "difference": 0
+  },
+  {
+    "shard": "0219",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0219.gz",
+    "gz_count": 54639,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0219_corpus_ids.json",
+    "json_count": 54639,
+    "difference": 0
+  },
+  {
+    "shard": "0220",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0220.gz",
+    "gz_count": 31799,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0220_corpus_ids.json",
+    "json_count": 31799,
+    "difference": 0
+  },
+  {
+    "shard": "0221",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0221.gz",
+    "gz_count": 54312,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0221_corpus_ids.json",
+    "json_count": 54312,
+    "difference": 0
+  },
+  {
+    "shard": "0222",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0222.gz",
+    "gz_count": 54249,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0222_corpus_ids.json",
+    "json_count": 54249,
+    "difference": 0
+  },
+  {
+    "shard": "0223",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0223.gz",
+    "gz_count": 54629,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0223_corpus_ids.json",
+    "json_count": 54629,
+    "difference": 0
+  },
+  {
+    "shard": "0224",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0224.gz",
+    "gz_count": 54488,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0224_corpus_ids.json",
+    "json_count": 54488,
+    "difference": 0
+  },
+  {
+    "shard": "0225",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0225.gz",
+    "gz_count": 54382,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0225_corpus_ids.json",
+    "json_count": 54382,
+    "difference": 0
+  },
+  {
+    "shard": "0226",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0226.gz",
+    "gz_count": 54259,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0226_corpus_ids.json",
+    "json_count": 54259,
+    "difference": 0
+  },
+  {
+    "shard": "0227",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0227.gz",
+    "gz_count": 54550,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0227_corpus_ids.json",
+    "json_count": 54550,
+    "difference": 0
+  },
+  {
+    "shard": "0228",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0228.gz",
+    "gz_count": 54606,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0228_corpus_ids.json",
+    "json_count": 54606,
+    "difference": 0
+  },
+  {
+    "shard": "0229",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0229.gz",
+    "gz_count": 54454,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0229_corpus_ids.json",
+    "json_count": 54454,
+    "difference": 0
+  },
+  {
+    "shard": "0230",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0230.gz",
+    "gz_count": 54699,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0230_corpus_ids.json",
+    "json_count": 54699,
+    "difference": 0
+  },
+  {
+    "shard": "0231",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0231.gz",
+    "gz_count": 54208,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0231_corpus_ids.json",
+    "json_count": 54208,
+    "difference": 0
+  },
+  {
+    "shard": "0232",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0232.gz",
+    "gz_count": 54320,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0232_corpus_ids.json",
+    "json_count": 54320,
+    "difference": 0
+  },
+  {
+    "shard": "0233",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0233.gz",
+    "gz_count": 54448,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0233_corpus_ids.json",
+    "json_count": 54448,
+    "difference": 0
+  },
+  {
+    "shard": "0234",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0234.gz",
+    "gz_count": 54225,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0234_corpus_ids.json",
+    "json_count": 54225,
+    "difference": 0
+  },
+  {
+    "shard": "0235",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0235.gz",
+    "gz_count": 54555,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0235_corpus_ids.json",
+    "json_count": 54555,
+    "difference": 0
+  },
+  {
+    "shard": "0236",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0236.gz",
+    "gz_count": 54419,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0236_corpus_ids.json",
+    "json_count": 54419,
+    "difference": 0
+  },
+  {
+    "shard": "0237",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0237.gz",
+    "gz_count": 54473,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0237_corpus_ids.json",
+    "json_count": 54473,
+    "difference": 0
+  },
+  {
+    "shard": "0238",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0238.gz",
+    "gz_count": 54442,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0238_corpus_ids.json",
+    "json_count": 54442,
+    "difference": 0
+  },
+  {
+    "shard": "0239",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0239.gz",
+    "gz_count": 54360,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0239_corpus_ids.json",
+    "json_count": 54360,
+    "difference": 0
+  },
+  {
+    "shard": "0240",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0240.gz",
+    "gz_count": 54311,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0240_corpus_ids.json",
+    "json_count": 54311,
+    "difference": 0
+  },
+  {
+    "shard": "0241",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0241.gz",
+    "gz_count": 54483,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0241_corpus_ids.json",
+    "json_count": 54483,
+    "difference": 0
+  },
+  {
+    "shard": "0242",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0242.gz",
+    "gz_count": 54287,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0242_corpus_ids.json",
+    "json_count": 54287,
+    "difference": 0
+  },
+  {
+    "shard": "0243",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0243.gz",
+    "gz_count": 54378,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0243_corpus_ids.json",
+    "json_count": 54378,
+    "difference": 0
+  },
+  {
+    "shard": "0244",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0244.gz",
+    "gz_count": 54503,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0244_corpus_ids.json",
+    "json_count": 54503,
+    "difference": 0
+  },
+  {
+    "shard": "0245",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0245.gz",
+    "gz_count": 54386,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0245_corpus_ids.json",
+    "json_count": 54386,
+    "difference": 0
+  },
+  {
+    "shard": "0246",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0246.gz",
+    "gz_count": 46684,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0246_corpus_ids.json",
+    "json_count": 46684,
+    "difference": 0
+  },
+  {
+    "shard": "0247",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0247.gz",
+    "gz_count": 54480,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0247_corpus_ids.json",
+    "json_count": 54480,
+    "difference": 0
+  },
+  {
+    "shard": "0248",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0248.gz",
+    "gz_count": 54797,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0248_corpus_ids.json",
+    "json_count": 54797,
+    "difference": 0
+  },
+  {
+    "shard": "0249",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0249.gz",
+    "gz_count": 54427,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0249_corpus_ids.json",
+    "json_count": 54427,
+    "difference": 0
+  },
+  {
+    "shard": "0250",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0250.gz",
+    "gz_count": 54452,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0250_corpus_ids.json",
+    "json_count": 54452,
+    "difference": 0
+  },
+  {
+    "shard": "0251",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0251.gz",
+    "gz_count": 54527,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0251_corpus_ids.json",
+    "json_count": 54527,
+    "difference": 0
+  },
+  {
+    "shard": "0252",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0252.gz",
+    "gz_count": 54241,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0252_corpus_ids.json",
+    "json_count": 54241,
+    "difference": 0
+  },
+  {
+    "shard": "0253",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0253.gz",
+    "gz_count": 54207,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0253_corpus_ids.json",
+    "json_count": 54207,
+    "difference": 0
+  },
+  {
+    "shard": "0254",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0254.gz",
+    "gz_count": 54367,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0254_corpus_ids.json",
+    "json_count": 54367,
+    "difference": 0
+  },
+  {
+    "shard": "0255",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0255.gz",
+    "gz_count": 54195,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0255_corpus_ids.json",
+    "json_count": 54195,
+    "difference": 0
+  },
+  {
+    "shard": "0256",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0256.gz",
+    "gz_count": 54105,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0256_corpus_ids.json",
+    "json_count": 54105,
+    "difference": 0
+  },
+  {
+    "shard": "0257",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0257.gz",
+    "gz_count": 54211,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0257_corpus_ids.json",
+    "json_count": 54211,
+    "difference": 0
+  },
+  {
+    "shard": "0258",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0258.gz",
+    "gz_count": 54572,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0258_corpus_ids.json",
+    "json_count": 54572,
+    "difference": 0
+  },
+  {
+    "shard": "0259",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0259.gz",
+    "gz_count": 54316,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0259_corpus_ids.json",
+    "json_count": 54316,
+    "difference": 0
+  },
+  {
+    "shard": "0260",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0260.gz",
+    "gz_count": 54476,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0260_corpus_ids.json",
+    "json_count": 54476,
+    "difference": 0
+  },
+  {
+    "shard": "0261",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0261.gz",
+    "gz_count": 54640,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0261_corpus_ids.json",
+    "json_count": 54640,
+    "difference": 0
+  },
+  {
+    "shard": "0262",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0262.gz",
+    "gz_count": 54673,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0262_corpus_ids.json",
+    "json_count": 54673,
+    "difference": 0
+  },
+  {
+    "shard": "0263",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0263.gz",
+    "gz_count": 54379,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0263_corpus_ids.json",
+    "json_count": 54379,
+    "difference": 0
+  },
+  {
+    "shard": "0264",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0264.gz",
+    "gz_count": 54300,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0264_corpus_ids.json",
+    "json_count": 54300,
+    "difference": 0
+  },
+  {
+    "shard": "0265",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0265.gz",
+    "gz_count": 54348,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0265_corpus_ids.json",
+    "json_count": 54348,
+    "difference": 0
+  },
+  {
+    "shard": "0266",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0266.gz",
+    "gz_count": 54499,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0266_corpus_ids.json",
+    "json_count": 54499,
+    "difference": 0
+  },
+  {
+    "shard": "0267",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0267.gz",
+    "gz_count": 54279,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0267_corpus_ids.json",
+    "json_count": 54279,
+    "difference": 0
+  },
+  {
+    "shard": "0268",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0268.gz",
+    "gz_count": 33184,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0268_corpus_ids.json",
+    "json_count": 33184,
+    "difference": 0
+  },
+  {
+    "shard": "0269",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0269.gz",
+    "gz_count": 54450,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0269_corpus_ids.json",
+    "json_count": 54450,
+    "difference": 0
+  },
+  {
+    "shard": "0270",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0270.gz",
+    "gz_count": 54611,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0270_corpus_ids.json",
+    "json_count": 54611,
+    "difference": 0
+  },
+  {
+    "shard": "0271",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0271.gz",
+    "gz_count": 54404,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0271_corpus_ids.json",
+    "json_count": 54404,
+    "difference": 0
+  },
+  {
+    "shard": "0272",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0272.gz",
+    "gz_count": 54646,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0272_corpus_ids.json",
+    "json_count": 54646,
+    "difference": 0
+  },
+  {
+    "shard": "0273",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0273.gz",
+    "gz_count": 54515,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0273_corpus_ids.json",
+    "json_count": 54515,
+    "difference": 0
+  },
+  {
+    "shard": "0274",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0274.gz",
+    "gz_count": 54548,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0274_corpus_ids.json",
+    "json_count": 54548,
+    "difference": 0
+  },
+  {
+    "shard": "0275",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0275.gz",
+    "gz_count": 54402,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0275_corpus_ids.json",
+    "json_count": 54402,
+    "difference": 0
+  },
+  {
+    "shard": "0276",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0276.gz",
+    "gz_count": 54284,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0276_corpus_ids.json",
+    "json_count": 54284,
+    "difference": 0
+  },
+  {
+    "shard": "0277",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0277.gz",
+    "gz_count": 54462,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0277_corpus_ids.json",
+    "json_count": 54462,
+    "difference": 0
+  },
+  {
+    "shard": "0278",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0278.gz",
+    "gz_count": 54298,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0278_corpus_ids.json",
+    "json_count": 54298,
+    "difference": 0
+  },
+  {
+    "shard": "0279",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0279.gz",
+    "gz_count": 54574,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0279_corpus_ids.json",
+    "json_count": 54574,
+    "difference": 0
+  },
+  {
+    "shard": "0280",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0280.gz",
+    "gz_count": 41888,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0280_corpus_ids.json",
+    "json_count": 41888,
+    "difference": 0
+  },
+  {
+    "shard": "0281",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0281.gz",
+    "gz_count": 54252,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0281_corpus_ids.json",
+    "json_count": 54252,
+    "difference": 0
+  },
+  {
+    "shard": "0282",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0282.gz",
+    "gz_count": 54289,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0282_corpus_ids.json",
+    "json_count": 54289,
+    "difference": 0
+  },
+  {
+    "shard": "0283",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0283.gz",
+    "gz_count": 54373,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0283_corpus_ids.json",
+    "json_count": 54373,
+    "difference": 0
+  },
+  {
+    "shard": "0284",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0284.gz",
+    "gz_count": 40841,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0284_corpus_ids.json",
+    "json_count": 40841,
+    "difference": 0
+  },
+  {
+    "shard": "0285",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0285.gz",
+    "gz_count": 25637,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0285_corpus_ids.json",
+    "json_count": 25637,
+    "difference": 0
+  },
+  {
+    "shard": "0286",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0286.gz",
+    "gz_count": 54536,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0286_corpus_ids.json",
+    "json_count": 54536,
+    "difference": 0
+  },
+  {
+    "shard": "0287",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0287.gz",
+    "gz_count": 54537,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0287_corpus_ids.json",
+    "json_count": 54537,
+    "difference": 0
+  },
+  {
+    "shard": "0288",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0288.gz",
+    "gz_count": 54486,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0288_corpus_ids.json",
+    "json_count": 54486,
+    "difference": 0
+  },
+  {
+    "shard": "0289",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0289.gz",
+    "gz_count": 54579,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0289_corpus_ids.json",
+    "json_count": 54579,
+    "difference": 0
+  },
+  {
+    "shard": "0290",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0290.gz",
+    "gz_count": 54536,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0290_corpus_ids.json",
+    "json_count": 54536,
+    "difference": 0
+  },
+  {
+    "shard": "0291",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0291.gz",
+    "gz_count": 54532,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0291_corpus_ids.json",
+    "json_count": 54532,
+    "difference": 0
+  },
+  {
+    "shard": "0292",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0292.gz",
+    "gz_count": 54337,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0292_corpus_ids.json",
+    "json_count": 54337,
+    "difference": 0
+  },
+  {
+    "shard": "0293",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0293.gz",
+    "gz_count": 54151,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0293_corpus_ids.json",
+    "json_count": 54151,
+    "difference": 0
+  },
+  {
+    "shard": "0294",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0294.gz",
+    "gz_count": 54726,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0294_corpus_ids.json",
+    "json_count": 54726,
+    "difference": 0
+  },
+  {
+    "shard": "0295",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0295.gz",
+    "gz_count": 54709,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0295_corpus_ids.json",
+    "json_count": 54709,
+    "difference": 0
+  },
+  {
+    "shard": "0296",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0296.gz",
+    "gz_count": 54368,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0296_corpus_ids.json",
+    "json_count": 54368,
+    "difference": 0
+  },
+  {
+    "shard": "0297",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0297.gz",
+    "gz_count": 54747,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0297_corpus_ids.json",
+    "json_count": 54747,
+    "difference": 0
+  },
+  {
+    "shard": "0298",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0298.gz",
+    "gz_count": 54305,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0298_corpus_ids.json",
+    "json_count": 54305,
+    "difference": 0
+  },
+  {
+    "shard": "0299",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0299.gz",
+    "gz_count": 60961,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0299_corpus_ids.json",
+    "json_count": 60961,
+    "difference": 0
+  },
+  {
+    "shard": "0300",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0300.gz",
+    "gz_count": 60514,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0300_corpus_ids.json",
+    "json_count": 60514,
+    "difference": 0
+  },
+  {
+    "shard": "0301",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0301.gz",
+    "gz_count": 60843,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0301_corpus_ids.json",
+    "json_count": 60843,
+    "difference": 0
+  },
+  {
+    "shard": "0302",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0302.gz",
+    "gz_count": 60499,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0302_corpus_ids.json",
+    "json_count": 60499,
+    "difference": 0
+  },
+  {
+    "shard": "0303",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0303.gz",
+    "gz_count": 60541,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0303_corpus_ids.json",
+    "json_count": 60541,
+    "difference": 0
+  },
+  {
+    "shard": "0304",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0304.gz",
+    "gz_count": 60883,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0304_corpus_ids.json",
+    "json_count": 60883,
+    "difference": 0
+  },
+  {
+    "shard": "0305",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0305.gz",
+    "gz_count": 60639,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0305_corpus_ids.json",
+    "json_count": 60639,
+    "difference": 0
+  },
+  {
+    "shard": "0306",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0306.gz",
+    "gz_count": 60776,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0306_corpus_ids.json",
+    "json_count": 60776,
+    "difference": 0
+  },
+  {
+    "shard": "0307",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0307.gz",
+    "gz_count": 60858,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0307_corpus_ids.json",
+    "json_count": 60858,
+    "difference": 0
+  },
+  {
+    "shard": "0308",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0308.gz",
+    "gz_count": 33994,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0308_corpus_ids.json",
+    "json_count": 33994,
+    "difference": 0
+  },
+  {
+    "shard": "0309",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0309.gz",
+    "gz_count": 60608,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0309_corpus_ids.json",
+    "json_count": 60608,
+    "difference": 0
+  },
+  {
+    "shard": "0310",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0310.gz",
+    "gz_count": 60720,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0310_corpus_ids.json",
+    "json_count": 60720,
+    "difference": 0
+  },
+  {
+    "shard": "0311",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0311.gz",
+    "gz_count": 21862,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0311_corpus_ids.json",
+    "json_count": 21862,
+    "difference": 0
+  },
+  {
+    "shard": "0312",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0312.gz",
+    "gz_count": 60798,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0312_corpus_ids.json",
+    "json_count": 60798,
+    "difference": 0
+  },
+  {
+    "shard": "0313",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0313.gz",
+    "gz_count": 60857,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0313_corpus_ids.json",
+    "json_count": 60857,
+    "difference": 0
+  },
+  {
+    "shard": "0314",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0314.gz",
+    "gz_count": 30326,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0314_corpus_ids.json",
+    "json_count": 30326,
+    "difference": 0
+  },
+  {
+    "shard": "0315",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0315.gz",
+    "gz_count": 60778,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0315_corpus_ids.json",
+    "json_count": 60778,
+    "difference": 0
+  },
+  {
+    "shard": "0316",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0316.gz",
+    "gz_count": 60797,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0316_corpus_ids.json",
+    "json_count": 60797,
+    "difference": 0
+  },
+  {
+    "shard": "0317",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0317.gz",
+    "gz_count": 60803,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0317_corpus_ids.json",
+    "json_count": 60803,
+    "difference": 0
+  },
+  {
+    "shard": "0318",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0318.gz",
+    "gz_count": 60373,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0318_corpus_ids.json",
+    "json_count": 60373,
+    "difference": 0
+  },
+  {
+    "shard": "0319",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0319.gz",
+    "gz_count": 60762,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0319_corpus_ids.json",
+    "json_count": 60762,
+    "difference": 0
+  },
+  {
+    "shard": "0320",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0320.gz",
+    "gz_count": 60830,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0320_corpus_ids.json",
+    "json_count": 60830,
+    "difference": 0
+  },
+  {
+    "shard": "0321",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0321.gz",
+    "gz_count": 60654,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0321_corpus_ids.json",
+    "json_count": 60654,
+    "difference": 0
+  },
+  {
+    "shard": "0322",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0322.gz",
+    "gz_count": 60690,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0322_corpus_ids.json",
+    "json_count": 60690,
+    "difference": 0
+  },
+  {
+    "shard": "0323",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0323.gz",
+    "gz_count": 60887,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0323_corpus_ids.json",
+    "json_count": 60887,
+    "difference": 0
+  },
+  {
+    "shard": "0324",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0324.gz",
+    "gz_count": 30983,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0324_corpus_ids.json",
+    "json_count": 30983,
+    "difference": 0
+  },
+  {
+    "shard": "0325",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0325.gz",
+    "gz_count": 60775,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0325_corpus_ids.json",
+    "json_count": 60775,
+    "difference": 0
+  },
+  {
+    "shard": "0326",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0326.gz",
+    "gz_count": 60924,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0326_corpus_ids.json",
+    "json_count": 60924,
+    "difference": 0
+  },
+  {
+    "shard": "0327",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0327.gz",
+    "gz_count": 60793,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0327_corpus_ids.json",
+    "json_count": 60793,
+    "difference": 0
+  },
+  {
+    "shard": "0328",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0328.gz",
+    "gz_count": 60992,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0328_corpus_ids.json",
+    "json_count": 60992,
+    "difference": 0
+  },
+  {
+    "shard": "0329",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0329.gz",
+    "gz_count": 61153,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0329_corpus_ids.json",
+    "json_count": 61153,
+    "difference": 0
+  },
+  {
+    "shard": "0330",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0330.gz",
+    "gz_count": 60601,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0330_corpus_ids.json",
+    "json_count": 60601,
+    "difference": 0
+  },
+  {
+    "shard": "0331",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0331.gz",
+    "gz_count": 33414,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0331_corpus_ids.json",
+    "json_count": 33414,
+    "difference": 0
+  },
+  {
+    "shard": "0332",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0332.gz",
+    "gz_count": 60720,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0332_corpus_ids.json",
+    "json_count": 60720,
+    "difference": 0
+  },
+  {
+    "shard": "0333",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0333.gz",
+    "gz_count": 60985,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0333_corpus_ids.json",
+    "json_count": 60985,
+    "difference": 0
+  },
+  {
+    "shard": "0334",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0334.gz",
+    "gz_count": 60602,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0334_corpus_ids.json",
+    "json_count": 60602,
+    "difference": 0
+  },
+  {
+    "shard": "0335",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0335.gz",
+    "gz_count": 60846,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0335_corpus_ids.json",
+    "json_count": 60846,
+    "difference": 0
+  },
+  {
+    "shard": "0336",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0336.gz",
+    "gz_count": 60884,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0336_corpus_ids.json",
+    "json_count": 60884,
+    "difference": 0
+  },
+  {
+    "shard": "0337",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0337.gz",
+    "gz_count": 61153,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0337_corpus_ids.json",
+    "json_count": 61153,
+    "difference": 0
+  },
+  {
+    "shard": "0338",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0338.gz",
+    "gz_count": 60595,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0338_corpus_ids.json",
+    "json_count": 60595,
+    "difference": 0
+  },
+  {
+    "shard": "0339",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0339.gz",
+    "gz_count": 6708,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0339_corpus_ids.json",
+    "json_count": 6708,
+    "difference": 0
+  },
+  {
+    "shard": "0340",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0340.gz",
+    "gz_count": 34493,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0340_corpus_ids.json",
+    "json_count": 34493,
+    "difference": 0
+  },
+  {
+    "shard": "0341",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0341.gz",
+    "gz_count": 60792,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0341_corpus_ids.json",
+    "json_count": 60792,
+    "difference": 0
+  },
+  {
+    "shard": "0342",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0342.gz",
+    "gz_count": 60806,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0342_corpus_ids.json",
+    "json_count": 60806,
+    "difference": 0
+  },
+  {
+    "shard": "0343",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0343.gz",
+    "gz_count": 60661,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0343_corpus_ids.json",
+    "json_count": 60661,
+    "difference": 0
+  },
+  {
+    "shard": "0344",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0344.gz",
+    "gz_count": 60532,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0344_corpus_ids.json",
+    "json_count": 60532,
+    "difference": 0
+  },
+  {
+    "shard": "0345",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0345.gz",
+    "gz_count": 61232,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0345_corpus_ids.json",
+    "json_count": 61232,
+    "difference": 0
+  },
+  {
+    "shard": "0346",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0346.gz",
+    "gz_count": 60805,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0346_corpus_ids.json",
+    "json_count": 60805,
+    "difference": 0
+  },
+  {
+    "shard": "0347",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0347.gz",
+    "gz_count": 60903,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0347_corpus_ids.json",
+    "json_count": 60903,
+    "difference": 0
+  },
+  {
+    "shard": "0348",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0348.gz",
+    "gz_count": 60928,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0348_corpus_ids.json",
+    "json_count": 60928,
+    "difference": 0
+  },
+  {
+    "shard": "0349",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0349.gz",
+    "gz_count": 61049,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0349_corpus_ids.json",
+    "json_count": 61049,
+    "difference": 0
+  },
+  {
+    "shard": "0350",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0350.gz",
+    "gz_count": 60983,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0350_corpus_ids.json",
+    "json_count": 60983,
+    "difference": 0
+  },
+  {
+    "shard": "0351",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0351.gz",
+    "gz_count": 60979,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0351_corpus_ids.json",
+    "json_count": 60979,
+    "difference": 0
+  },
+  {
+    "shard": "0352",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0352.gz",
+    "gz_count": 61027,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0352_corpus_ids.json",
+    "json_count": 61027,
+    "difference": 0
+  },
+  {
+    "shard": "0353",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0353.gz",
+    "gz_count": 60658,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0353_corpus_ids.json",
+    "json_count": 60658,
+    "difference": 0
+  },
+  {
+    "shard": "0354",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0354.gz",
+    "gz_count": 60975,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0354_corpus_ids.json",
+    "json_count": 60975,
+    "difference": 0
+  },
+  {
+    "shard": "0355",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0355.gz",
+    "gz_count": 25059,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0355_corpus_ids.json",
+    "json_count": 25059,
+    "difference": 0
+  },
+  {
+    "shard": "0356",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0356.gz",
+    "gz_count": 60884,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0356_corpus_ids.json",
+    "json_count": 60884,
+    "difference": 0
+  },
+  {
+    "shard": "0357",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0357.gz",
+    "gz_count": 60834,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0357_corpus_ids.json",
+    "json_count": 60834,
+    "difference": 0
+  },
+  {
+    "shard": "0358",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0358.gz",
+    "gz_count": 60884,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0358_corpus_ids.json",
+    "json_count": 60884,
+    "difference": 0
+  },
+  {
+    "shard": "0359",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0359.gz",
+    "gz_count": 60919,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0359_corpus_ids.json",
+    "json_count": 60919,
+    "difference": 0
+  },
+  {
+    "shard": "0360",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0360.gz",
+    "gz_count": 60624,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0360_corpus_ids.json",
+    "json_count": 60624,
+    "difference": 0
+  },
+  {
+    "shard": "0361",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0361.gz",
+    "gz_count": 60716,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0361_corpus_ids.json",
+    "json_count": 60716,
+    "difference": 0
+  },
+  {
+    "shard": "0362",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0362.gz",
+    "gz_count": 60838,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0362_corpus_ids.json",
+    "json_count": 60838,
+    "difference": 0
+  },
+  {
+    "shard": "0363",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0363.gz",
+    "gz_count": 60899,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0363_corpus_ids.json",
+    "json_count": 60899,
+    "difference": 0
+  },
+  {
+    "shard": "0364",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0364.gz",
+    "gz_count": 60958,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0364_corpus_ids.json",
+    "json_count": 60958,
+    "difference": 0
+  },
+  {
+    "shard": "0365",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0365.gz",
+    "gz_count": 60417,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0365_corpus_ids.json",
+    "json_count": 60417,
+    "difference": 0
+  },
+  {
+    "shard": "0366",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0366.gz",
+    "gz_count": 60673,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0366_corpus_ids.json",
+    "json_count": 60673,
+    "difference": 0
+  },
+  {
+    "shard": "0367",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0367.gz",
+    "gz_count": 60822,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0367_corpus_ids.json",
+    "json_count": 60822,
+    "difference": 0
+  },
+  {
+    "shard": "0368",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0368.gz",
+    "gz_count": 60868,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0368_corpus_ids.json",
+    "json_count": 60868,
+    "difference": 0
+  },
+  {
+    "shard": "0369",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0369.gz",
+    "gz_count": 60869,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0369_corpus_ids.json",
+    "json_count": 60869,
+    "difference": 0
+  },
+  {
+    "shard": "0370",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0370.gz",
+    "gz_count": 60291,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0370_corpus_ids.json",
+    "json_count": 60291,
+    "difference": 0
+  },
+  {
+    "shard": "0371",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0371.gz",
+    "gz_count": 61021,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0371_corpus_ids.json",
+    "json_count": 61021,
+    "difference": 0
+  },
+  {
+    "shard": "0372",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0372.gz",
+    "gz_count": 60770,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0372_corpus_ids.json",
+    "json_count": 60770,
+    "difference": 0
+  },
+  {
+    "shard": "0373",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0373.gz",
+    "gz_count": 20133,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0373_corpus_ids.json",
+    "json_count": 20133,
+    "difference": 0
+  },
+  {
+    "shard": "0374",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0374.gz",
+    "gz_count": 61004,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0374_corpus_ids.json",
+    "json_count": 61004,
+    "difference": 0
+  },
+  {
+    "shard": "0375",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0375.gz",
+    "gz_count": 34361,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0375_corpus_ids.json",
+    "json_count": 34361,
+    "difference": 0
+  },
+  {
+    "shard": "0376",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0376.gz",
+    "gz_count": 60520,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0376_corpus_ids.json",
+    "json_count": 60520,
+    "difference": 0
+  },
+  {
+    "shard": "0377",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0377.gz",
+    "gz_count": 60985,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0377_corpus_ids.json",
+    "json_count": 60985,
+    "difference": 0
+  },
+  {
+    "shard": "0378",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0378.gz",
+    "gz_count": 60873,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0378_corpus_ids.json",
+    "json_count": 60873,
+    "difference": 0
+  },
+  {
+    "shard": "0379",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0379.gz",
+    "gz_count": 60525,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0379_corpus_ids.json",
+    "json_count": 60525,
+    "difference": 0
+  },
+  {
+    "shard": "0380",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0380.gz",
+    "gz_count": 60502,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0380_corpus_ids.json",
+    "json_count": 60502,
+    "difference": 0
+  },
+  {
+    "shard": "0381",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0381.gz",
+    "gz_count": 60751,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0381_corpus_ids.json",
+    "json_count": 60751,
+    "difference": 0
+  },
+  {
+    "shard": "0382",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0382.gz",
+    "gz_count": 31767,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0382_corpus_ids.json",
+    "json_count": 31767,
+    "difference": 0
+  },
+  {
+    "shard": "0383",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0383.gz",
+    "gz_count": 60955,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0383_corpus_ids.json",
+    "json_count": 60955,
+    "difference": 0
+  },
+  {
+    "shard": "0384",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0384.gz",
+    "gz_count": 40274,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0384_corpus_ids.json",
+    "json_count": 40274,
+    "difference": 0
+  },
+  {
+    "shard": "0385",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0385.gz",
+    "gz_count": 60671,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0385_corpus_ids.json",
+    "json_count": 60671,
+    "difference": 0
+  },
+  {
+    "shard": "0386",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0386.gz",
+    "gz_count": 60621,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0386_corpus_ids.json",
+    "json_count": 60621,
+    "difference": 0
+  },
+  {
+    "shard": "0387",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0387.gz",
+    "gz_count": 60953,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0387_corpus_ids.json",
+    "json_count": 60953,
+    "difference": 0
+  },
+  {
+    "shard": "0388",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0388.gz",
+    "gz_count": 60909,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0388_corpus_ids.json",
+    "json_count": 60909,
+    "difference": 0
+  },
+  {
+    "shard": "0389",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0389.gz",
+    "gz_count": 60490,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0389_corpus_ids.json",
+    "json_count": 60490,
+    "difference": 0
+  },
+  {
+    "shard": "0390",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0390.gz",
+    "gz_count": 60879,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0390_corpus_ids.json",
+    "json_count": 60879,
+    "difference": 0
+  },
+  {
+    "shard": "0391",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0391.gz",
+    "gz_count": 60392,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0391_corpus_ids.json",
+    "json_count": 60392,
+    "difference": 0
+  },
+  {
+    "shard": "0392",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0392.gz",
+    "gz_count": 60219,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0392_corpus_ids.json",
+    "json_count": 60219,
+    "difference": 0
+  },
+  {
+    "shard": "0393",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0393.gz",
+    "gz_count": 60984,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0393_corpus_ids.json",
+    "json_count": 60984,
+    "difference": 0
+  },
+  {
+    "shard": "0394",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0394.gz",
+    "gz_count": 60789,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0394_corpus_ids.json",
+    "json_count": 60789,
+    "difference": 0
+  },
+  {
+    "shard": "0395",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0395.gz",
+    "gz_count": 61013,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0395_corpus_ids.json",
+    "json_count": 61013,
+    "difference": 0
+  },
+  {
+    "shard": "0396",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0396.gz",
+    "gz_count": 60545,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0396_corpus_ids.json",
+    "json_count": 60545,
+    "difference": 0
+  },
+  {
+    "shard": "0397",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0397.gz",
+    "gz_count": 27680,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0397_corpus_ids.json",
+    "json_count": 27680,
+    "difference": 0
+  },
+  {
+    "shard": "0398",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0398.gz",
+    "gz_count": 60247,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0398_corpus_ids.json",
+    "json_count": 60247,
+    "difference": 0
+  },
+  {
+    "shard": "0399",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0399.gz",
+    "gz_count": 60716,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0399_corpus_ids.json",
+    "json_count": 60716,
+    "difference": 0
+  },
+  {
+    "shard": "0400",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0400.gz",
+    "gz_count": 60749,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0400_corpus_ids.json",
+    "json_count": 60749,
+    "difference": 0
+  },
+  {
+    "shard": "0401",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0401.gz",
+    "gz_count": 16195,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0401_corpus_ids.json",
+    "json_count": 16195,
+    "difference": 0
+  },
+  {
+    "shard": "0402",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0402.gz",
+    "gz_count": 60881,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0402_corpus_ids.json",
+    "json_count": 60881,
+    "difference": 0
+  },
+  {
+    "shard": "0403",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0403.gz",
+    "gz_count": 60690,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0403_corpus_ids.json",
+    "json_count": 60690,
+    "difference": 0
+  },
+  {
+    "shard": "0404",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0404.gz",
+    "gz_count": 60857,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0404_corpus_ids.json",
+    "json_count": 60857,
+    "difference": 0
+  },
+  {
+    "shard": "0405",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0405.gz",
+    "gz_count": 60756,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0405_corpus_ids.json",
+    "json_count": 60756,
+    "difference": 0
+  },
+  {
+    "shard": "0406",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0406.gz",
+    "gz_count": 60432,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0406_corpus_ids.json",
+    "json_count": 60432,
+    "difference": 0
+  },
+  {
+    "shard": "0407",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0407.gz",
+    "gz_count": 60901,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0407_corpus_ids.json",
+    "json_count": 60901,
+    "difference": 0
+  },
+  {
+    "shard": "0408",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0408.gz",
+    "gz_count": 61024,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0408_corpus_ids.json",
+    "json_count": 61024,
+    "difference": 0
+  },
+  {
+    "shard": "0409",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0409.gz",
+    "gz_count": 60767,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0409_corpus_ids.json",
+    "json_count": 60767,
+    "difference": 0
+  },
+  {
+    "shard": "0410",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0410.gz",
+    "gz_count": 61037,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0410_corpus_ids.json",
+    "json_count": 61037,
+    "difference": 0
+  },
+  {
+    "shard": "0411",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0411.gz",
+    "gz_count": 60768,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0411_corpus_ids.json",
+    "json_count": 60768,
+    "difference": 0
+  },
+  {
+    "shard": "0412",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0412.gz",
+    "gz_count": 60809,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0412_corpus_ids.json",
+    "json_count": 60809,
+    "difference": 0
+  },
+  {
+    "shard": "0413",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0413.gz",
+    "gz_count": 60352,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0413_corpus_ids.json",
+    "json_count": 60352,
+    "difference": 0
+  },
+  {
+    "shard": "0414",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0414.gz",
+    "gz_count": 60831,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0414_corpus_ids.json",
+    "json_count": 60831,
+    "difference": 0
+  },
+  {
+    "shard": "0415",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0415.gz",
+    "gz_count": 28731,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0415_corpus_ids.json",
+    "json_count": 28731,
+    "difference": 0
+  },
+  {
+    "shard": "0416",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0416.gz",
+    "gz_count": 61011,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0416_corpus_ids.json",
+    "json_count": 61011,
+    "difference": 0
+  },
+  {
+    "shard": "0417",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0417.gz",
+    "gz_count": 32108,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0417_corpus_ids.json",
+    "json_count": 32108,
+    "difference": 0
+  },
+  {
+    "shard": "0418",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0418.gz",
+    "gz_count": 32211,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0418_corpus_ids.json",
+    "json_count": 32211,
+    "difference": 0
+  },
+  {
+    "shard": "0419",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0419.gz",
+    "gz_count": 60684,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0419_corpus_ids.json",
+    "json_count": 60684,
+    "difference": 0
+  },
+  {
+    "shard": "0420",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0420.gz",
+    "gz_count": 61094,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0420_corpus_ids.json",
+    "json_count": 61094,
+    "difference": 0
+  },
+  {
+    "shard": "0421",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0421.gz",
+    "gz_count": 61105,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0421_corpus_ids.json",
+    "json_count": 61105,
+    "difference": 0
+  },
+  {
+    "shard": "0422",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0422.gz",
+    "gz_count": 60930,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0422_corpus_ids.json",
+    "json_count": 60930,
+    "difference": 0
+  },
+  {
+    "shard": "0423",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0423.gz",
+    "gz_count": 60654,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0423_corpus_ids.json",
+    "json_count": 60654,
+    "difference": 0
+  },
+  {
+    "shard": "0424",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0424.gz",
+    "gz_count": 23728,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0424_corpus_ids.json",
+    "json_count": 23728,
+    "difference": 0
+  },
+  {
+    "shard": "0425",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0425.gz",
+    "gz_count": 60901,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0425_corpus_ids.json",
+    "json_count": 60901,
+    "difference": 0
+  },
+  {
+    "shard": "0426",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0426.gz",
+    "gz_count": 60588,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0426_corpus_ids.json",
+    "json_count": 60588,
+    "difference": 0
+  },
+  {
+    "shard": "0427",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0427.gz",
+    "gz_count": 60904,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0427_corpus_ids.json",
+    "json_count": 60904,
+    "difference": 0
+  },
+  {
+    "shard": "0428",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0428.gz",
+    "gz_count": 60638,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0428_corpus_ids.json",
+    "json_count": 60638,
+    "difference": 0
+  },
+  {
+    "shard": "0429",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0429.gz",
+    "gz_count": 61008,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0429_corpus_ids.json",
+    "json_count": 61008,
+    "difference": 0
+  },
+  {
+    "shard": "0430",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0430.gz",
+    "gz_count": 61078,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0430_corpus_ids.json",
+    "json_count": 61078,
+    "difference": 0
+  },
+  {
+    "shard": "0431",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0431.gz",
+    "gz_count": 60305,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0431_corpus_ids.json",
+    "json_count": 60305,
+    "difference": 0
+  },
+  {
+    "shard": "0432",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0432.gz",
+    "gz_count": 61013,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0432_corpus_ids.json",
+    "json_count": 61013,
+    "difference": 0
+  },
+  {
+    "shard": "0433",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0433.gz",
+    "gz_count": 60738,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0433_corpus_ids.json",
+    "json_count": 60738,
+    "difference": 0
+  },
+  {
+    "shard": "0434",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0434.gz",
+    "gz_count": 60911,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0434_corpus_ids.json",
+    "json_count": 60911,
+    "difference": 0
+  },
+  {
+    "shard": "0435",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0435.gz",
+    "gz_count": 60892,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0435_corpus_ids.json",
+    "json_count": 60892,
+    "difference": 0
+  },
+  {
+    "shard": "0436",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0436.gz",
+    "gz_count": 61187,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0436_corpus_ids.json",
+    "json_count": 61187,
+    "difference": 0
+  },
+  {
+    "shard": "0437",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0437.gz",
+    "gz_count": 61063,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0437_corpus_ids.json",
+    "json_count": 61063,
+    "difference": 0
+  },
+  {
+    "shard": "0438",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0438.gz",
+    "gz_count": 60890,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0438_corpus_ids.json",
+    "json_count": 60890,
+    "difference": 0
+  },
+  {
+    "shard": "0439",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0439.gz",
+    "gz_count": 60235,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0439_corpus_ids.json",
+    "json_count": 60235,
+    "difference": 0
+  },
+  {
+    "shard": "0440",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0440.gz",
+    "gz_count": 23773,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0440_corpus_ids.json",
+    "json_count": 23773,
+    "difference": 0
+  },
+  {
+    "shard": "0441",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0441.gz",
+    "gz_count": 24986,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0441_corpus_ids.json",
+    "json_count": 24986,
+    "difference": 0
+  },
+  {
+    "shard": "0442",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0442.gz",
+    "gz_count": 45910,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0442_corpus_ids.json",
+    "json_count": 45910,
+    "difference": 0
+  },
+  {
+    "shard": "0443",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0443.gz",
+    "gz_count": 60328,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0443_corpus_ids.json",
+    "json_count": 60328,
+    "difference": 0
+  },
+  {
+    "shard": "0444",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0444.gz",
+    "gz_count": 60343,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0444_corpus_ids.json",
+    "json_count": 60343,
+    "difference": 0
+  },
+  {
+    "shard": "0445",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0445.gz",
+    "gz_count": 60869,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0445_corpus_ids.json",
+    "json_count": 60869,
+    "difference": 0
+  },
+  {
+    "shard": "0446",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0446.gz",
+    "gz_count": 60853,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0446_corpus_ids.json",
+    "json_count": 60853,
+    "difference": 0
+  },
+  {
+    "shard": "0447",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0447.gz",
+    "gz_count": 60553,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0447_corpus_ids.json",
+    "json_count": 60553,
+    "difference": 0
+  },
+  {
+    "shard": "0448",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0448.gz",
+    "gz_count": 60754,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0448_corpus_ids.json",
+    "json_count": 60754,
+    "difference": 0
+  },
+  {
+    "shard": "0449",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0449.gz",
+    "gz_count": 60868,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0449_corpus_ids.json",
+    "json_count": 60868,
+    "difference": 0
+  },
+  {
+    "shard": "0450",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0450.gz",
+    "gz_count": 60333,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0450_corpus_ids.json",
+    "json_count": 60333,
+    "difference": 0
+  },
+  {
+    "shard": "0451",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0451.gz",
+    "gz_count": 60830,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0451_corpus_ids.json",
+    "json_count": 60830,
+    "difference": 0
+  },
+  {
+    "shard": "0452",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0452.gz",
+    "gz_count": 60692,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0452_corpus_ids.json",
+    "json_count": 60692,
+    "difference": 0
+  },
+  {
+    "shard": "0453",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0453.gz",
+    "gz_count": 61107,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0453_corpus_ids.json",
+    "json_count": 61107,
+    "difference": 0
+  },
+  {
+    "shard": "0454",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0454.gz",
+    "gz_count": 60758,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0454_corpus_ids.json",
+    "json_count": 60758,
+    "difference": 0
+  },
+  {
+    "shard": "0455",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0455.gz",
+    "gz_count": 60700,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0455_corpus_ids.json",
+    "json_count": 60700,
+    "difference": 0
+  },
+  {
+    "shard": "0456",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0456.gz",
+    "gz_count": 60714,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0456_corpus_ids.json",
+    "json_count": 60714,
+    "difference": 0
+  },
+  {
+    "shard": "0457",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0457.gz",
+    "gz_count": 60842,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0457_corpus_ids.json",
+    "json_count": 60842,
+    "difference": 0
+  },
+  {
+    "shard": "0458",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0458.gz",
+    "gz_count": 61001,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0458_corpus_ids.json",
+    "json_count": 61001,
+    "difference": 0
+  },
+  {
+    "shard": "0459",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0459.gz",
+    "gz_count": 60857,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0459_corpus_ids.json",
+    "json_count": 60857,
+    "difference": 0
+  },
+  {
+    "shard": "0460",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0460.gz",
+    "gz_count": 60716,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0460_corpus_ids.json",
+    "json_count": 60716,
+    "difference": 0
+  },
+  {
+    "shard": "0461",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0461.gz",
+    "gz_count": 61188,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0461_corpus_ids.json",
+    "json_count": 61188,
+    "difference": 0
+  },
+  {
+    "shard": "0462",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0462.gz",
+    "gz_count": 60971,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0462_corpus_ids.json",
+    "json_count": 60971,
+    "difference": 0
+  },
+  {
+    "shard": "0463",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0463.gz",
+    "gz_count": 24996,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0463_corpus_ids.json",
+    "json_count": 24996,
+    "difference": 0
+  },
+  {
+    "shard": "0464",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0464.gz",
+    "gz_count": 60614,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0464_corpus_ids.json",
+    "json_count": 60614,
+    "difference": 0
+  },
+  {
+    "shard": "0465",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0465.gz",
+    "gz_count": 60702,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0465_corpus_ids.json",
+    "json_count": 60702,
+    "difference": 0
+  },
+  {
+    "shard": "0466",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0466.gz",
+    "gz_count": 60637,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0466_corpus_ids.json",
+    "json_count": 60637,
+    "difference": 0
+  },
+  {
+    "shard": "0467",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0467.gz",
+    "gz_count": 60784,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0467_corpus_ids.json",
+    "json_count": 60784,
+    "difference": 0
+  },
+  {
+    "shard": "0468",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0468.gz",
+    "gz_count": 60755,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0468_corpus_ids.json",
+    "json_count": 60755,
+    "difference": 0
+  },
+  {
+    "shard": "0469",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0469.gz",
+    "gz_count": 60847,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0469_corpus_ids.json",
+    "json_count": 60847,
+    "difference": 0
+  },
+  {
+    "shard": "0470",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0470.gz",
+    "gz_count": 60326,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0470_corpus_ids.json",
+    "json_count": 60326,
+    "difference": 0
+  },
+  {
+    "shard": "0471",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0471.gz",
+    "gz_count": 60338,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0471_corpus_ids.json",
+    "json_count": 60338,
+    "difference": 0
+  },
+  {
+    "shard": "0472",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0472.gz",
+    "gz_count": 60810,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0472_corpus_ids.json",
+    "json_count": 60810,
+    "difference": 0
+  },
+  {
+    "shard": "0473",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0473.gz",
+    "gz_count": 60984,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0473_corpus_ids.json",
+    "json_count": 60984,
+    "difference": 0
+  },
+  {
+    "shard": "0474",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0474.gz",
+    "gz_count": 60748,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0474_corpus_ids.json",
+    "json_count": 60748,
+    "difference": 0
+  },
+  {
+    "shard": "0475",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0475.gz",
+    "gz_count": 626,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0475_corpus_ids.json",
+    "json_count": 626,
+    "difference": 0
+  },
+  {
+    "shard": "0476",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0476.gz",
+    "gz_count": 37971,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0476_corpus_ids.json",
+    "json_count": 37971,
+    "difference": 0
+  },
+  {
+    "shard": "0477",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0477.gz",
+    "gz_count": 36157,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0477_corpus_ids.json",
+    "json_count": 36157,
+    "difference": 0
+  },
+  {
+    "shard": "0478",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0478.gz",
+    "gz_count": 17254,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0478_corpus_ids.json",
+    "json_count": 17254,
+    "difference": 0
+  },
+  {
+    "shard": "0479",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0479.gz",
+    "gz_count": 60824,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0479_corpus_ids.json",
+    "json_count": 60824,
+    "difference": 0
+  },
+  {
+    "shard": "0480",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0480.gz",
+    "gz_count": 60314,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0480_corpus_ids.json",
+    "json_count": 60314,
+    "difference": 0
+  },
+  {
+    "shard": "0481",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0481.gz",
+    "gz_count": 60795,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0481_corpus_ids.json",
+    "json_count": 60795,
+    "difference": 0
+  },
+  {
+    "shard": "0482",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0482.gz",
+    "gz_count": 60847,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0482_corpus_ids.json",
+    "json_count": 60847,
+    "difference": 0
+  },
+  {
+    "shard": "0483",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0483.gz",
+    "gz_count": 60822,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0483_corpus_ids.json",
+    "json_count": 60822,
+    "difference": 0
+  },
+  {
+    "shard": "0484",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0484.gz",
+    "gz_count": 60948,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0484_corpus_ids.json",
+    "json_count": 60948,
+    "difference": 0
+  },
+  {
+    "shard": "0485",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0485.gz",
+    "gz_count": 60906,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0485_corpus_ids.json",
+    "json_count": 60906,
+    "difference": 0
+  },
+  {
+    "shard": "0486",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0486.gz",
+    "gz_count": 60953,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0486_corpus_ids.json",
+    "json_count": 60953,
+    "difference": 0
+  },
+  {
+    "shard": "0487",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0487.gz",
+    "gz_count": 60839,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0487_corpus_ids.json",
+    "json_count": 60839,
+    "difference": 0
+  },
+  {
+    "shard": "0488",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0488.gz",
+    "gz_count": 60780,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0488_corpus_ids.json",
+    "json_count": 60780,
+    "difference": 0
+  },
+  {
+    "shard": "0489",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0489.gz",
+    "gz_count": 61003,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0489_corpus_ids.json",
+    "json_count": 61003,
+    "difference": 0
+  },
+  {
+    "shard": "0490",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0490.gz",
+    "gz_count": 23442,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0490_corpus_ids.json",
+    "json_count": 23442,
+    "difference": 0
+  },
+  {
+    "shard": "0491",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0491.gz",
+    "gz_count": 19890,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0491_corpus_ids.json",
+    "json_count": 19890,
+    "difference": 0
+  },
+  {
+    "shard": "0492",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0492.gz",
+    "gz_count": 60844,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0492_corpus_ids.json",
+    "json_count": 60844,
+    "difference": 0
+  },
+  {
+    "shard": "0493",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0493.gz",
+    "gz_count": 60725,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0493_corpus_ids.json",
+    "json_count": 60725,
+    "difference": 0
+  },
+  {
+    "shard": "0494",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0494.gz",
+    "gz_count": 60666,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0494_corpus_ids.json",
+    "json_count": 60666,
+    "difference": 0
+  },
+  {
+    "shard": "0495",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0495.gz",
+    "gz_count": 60565,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0495_corpus_ids.json",
+    "json_count": 60565,
+    "difference": 0
+  },
+  {
+    "shard": "0496",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0496.gz",
+    "gz_count": 60824,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0496_corpus_ids.json",
+    "json_count": 60824,
+    "difference": 0
+  },
+  {
+    "shard": "0497",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0497.gz",
+    "gz_count": 60914,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0497_corpus_ids.json",
+    "json_count": 60914,
+    "difference": 0
+  },
+  {
+    "shard": "0498",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0498.gz",
+    "gz_count": 60923,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0498_corpus_ids.json",
+    "json_count": 60923,
+    "difference": 0
+  },
+  {
+    "shard": "0499",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0499.gz",
+    "gz_count": 60307,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0499_corpus_ids.json",
+    "json_count": 60307,
+    "difference": 0
+  },
+  {
+    "shard": "0500",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0500.gz",
+    "gz_count": 60822,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0500_corpus_ids.json",
+    "json_count": 60822,
+    "difference": 0
+  },
+  {
+    "shard": "0501",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0501.gz",
+    "gz_count": 30425,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0501_corpus_ids.json",
+    "json_count": 30425,
+    "difference": 0
+  },
+  {
+    "shard": "0502",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0502.gz",
+    "gz_count": 60626,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0502_corpus_ids.json",
+    "json_count": 60626,
+    "difference": 0
+  },
+  {
+    "shard": "0503",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0503.gz",
+    "gz_count": 60761,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0503_corpus_ids.json",
+    "json_count": 60761,
+    "difference": 0
+  },
+  {
+    "shard": "0504",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0504.gz",
+    "gz_count": 60702,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0504_corpus_ids.json",
+    "json_count": 60702,
+    "difference": 0
+  },
+  {
+    "shard": "0505",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0505.gz",
+    "gz_count": 60847,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0505_corpus_ids.json",
+    "json_count": 60847,
+    "difference": 0
+  },
+  {
+    "shard": "0506",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0506.gz",
+    "gz_count": 60842,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0506_corpus_ids.json",
+    "json_count": 60842,
+    "difference": 0
+  },
+  {
+    "shard": "0507",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0507.gz",
+    "gz_count": 60784,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0507_corpus_ids.json",
+    "json_count": 60784,
+    "difference": 0
+  },
+  {
+    "shard": "0508",
+    "gz_path": "/home/dtth/proj_paper/S2ORC_real/0508.gz",
+    "gz_count": 22391,
+    "json_path": "/home/dtth/proj_paper/duy/heuristic/corpus_ids/0508_corpus_ids.json",
+    "json_count": 22391,
+    "difference": 0
+  }
+]

@@ -1,0 +1,5 @@
+2025-11-22 08:48:46,129 WARNING Failed to download https://doi.org/10.1155/2016/4681918: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2016/4681918/
+2025-11-22 08:48:51,206 WARNING Failed to download https://doi.org/10.1142/s0219530525500289: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0219530525500289
+2025-11-22 08:49:03,905 WARNING Failed to download https://doi.org/10.1002/psp4.12937: 403 Client Error: Forbidden for url: https://ascpt.onlinelibrary.wiley.com/doi/10.1002/psp4.12937
+2025-11-22 08:49:07,325 WARNING Failed to download https://doi.org/10.1155/2021/5801913: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jnm/2021/5801913/
+2025-11-22 08:49:27,537 WARNING Failed to download https://doi.org/10.3233/asy-241945: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.3233/ASY-241945

@@ -1,0 +1,18 @@
+2025-11-21 23:52:10,093 WARNING Failed to download https://doi.org/10.1080/00927872.2019.1579339: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/00927872.2019.1579339
+2025-11-21 23:52:17,356 ERROR Failed to process 219590854: LLM request failed: Expecting value: line 25 column 1 (char 132)
+2025-11-21 23:52:26,076 WARNING Failed to download https://doi.org/10.1063/5.0219329: 403 Client Error: Forbidden for url: https://pubs.aip.org/jcp/article/161/14/144117/3316387/Two-photon-absorption-in-silicon-using-the-real
+2025-11-21 23:52:54,666 WARNING Failed to download https://doi.org/10.17265/2328-7144/2019.03.003: HTTPConnectionPool(host='www.davidpublisher.org', port=80): Max retries exceeded with url: /index.php/Home/Article/index?id=43001.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f817fb2ea50>, 'Connection to www.davidpublisher.org timed out. (connect timeout=45)'))
+2025-11-21 23:53:02,932 WARNING Failed to download https://doi.org/10.2478/mape-2021-0037: 404 Client Error: Not Found for url: https://reference-global.com:443/article/10.2478/mape-2021-0037
+2025-11-21 23:53:03,128 WARNING Failed to download https://doi.org/10.1063/1.4959682: 403 Client Error: Forbidden for url: https://pubs.aip.org/aip/acp/article/749083
+2025-11-21 23:53:12,581 WARNING Failed to download https://doi.org/10.1093/imrn/rnv143: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article-lookup/doi/10.1093/imrn/rnv143
+2025-11-21 23:53:21,888 WARNING Failed to download https://doi.org/10.1080/00927872.2021.1934690: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/00927872.2021.1934690
+2025-11-21 23:53:45,188 WARNING Failed to download https://doi.org/10.1093/ptep/ptad114: 403 Client Error: Forbidden for url: https://academic.oup.com/ptep/article/doi/10.1093/ptep/ptad114/7262923
+2025-11-21 23:53:45,551 WARNING Failed to download https://doi.org/10.1080/19440049.2019.1619938: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/19440049.2019.1619938
+2025-11-21 23:54:07,649 WARNING Failed to download https://doi.org/10.1137/s0040585x97t987892: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/S0040585X97T987892
+2025-11-21 23:54:08,924 ERROR Failed to process 277596125: LLM request failed: Response ended prematurely
+2025-11-21 23:54:12,540 WARNING Failed to download https://doi.org/10.1112/mtk.12053: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1112/mtk.12053
+2025-11-21 23:54:41,460 WARNING Failed to download https://doi.org/10.1090/conm/663/13353: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:54:44,882 ERROR Failed to process 228976431: LLM request failed: Response ended prematurely
+2025-11-21 23:55:05,671 WARNING Failed to download https://doi.org/10.1112/blms.13220: 403 Client Error: Forbidden for url: https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.13220
+2025-11-21 23:55:29,670 WARNING Failed to download https://doi.org/10.21303/2461-4262.2020.001414: 429 Client Error: Too Many Requests for url: http://journal.eu-jr.eu/engineering/article/view/1699
+2025-11-21 23:56:17,186 INFO Wrote 86 papers to /home/dtth/proj_paper/duy/test_public/0050-0054/author_affiliations0055.json

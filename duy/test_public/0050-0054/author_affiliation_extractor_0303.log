@@ -1,0 +1,22 @@
+2025-11-22 08:50:13,449 WARNING Failed to download https://doi.org/10.1155/2018/8430578: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2018/8430578/
+2025-11-22 08:50:14,295 WARNING Failed to download https://doi.org/10.1137/s0040585x97t990666: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/S0040585X97T990666
+2025-11-22 08:50:14,612 WARNING Failed to download https://doi.org/10.1103/PhysRevD.82.044052: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.82.044052
+2025-11-22 08:50:23,842 WARNING Failed to download https://doi.org/10.1080/23311983.2021.2003979: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311983.2021.2003979
+2025-11-22 08:50:27,674 WARNING Failed to download https://doi.org/10.4103/jips.jips_166_24: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/jips.jips_166_24
+2025-11-22 08:50:54,241 WARNING Failed to download https://doi.org/10.1155/2020/4057630: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2020/4057630/
+2025-11-22 08:50:59,310 WARNING Failed to download https://doi.org/10.1093/imrn/rnad172: 403 Client Error: Forbidden for url: https://academic.oup.com/imrn/article/2023/23/20533/7231072
+2025-11-22 08:51:13,749 ERROR Failed to process 125728852: LLM request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60)
+2025-11-22 08:51:37,307 WARNING Failed to download https://doi.org/10.1021/acsomega.4c06760: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.4c06760
+2025-11-22 08:51:39,458 WARNING Failed to download https://doi.org/10.1155/2023/6785737: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/wcmc/2023/6785737/
+2025-11-22 08:51:39,624 ERROR Failed to process 155389832: LLM request failed: Response ended prematurely
+2025-11-22 08:51:55,603 WARNING Failed to download https://doi.org/10.1177/03000605211067321: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/03000605211067321
+2025-11-22 08:52:01,375 WARNING Failed to download https://doi.org/10.1049/JOE.2018.8783: 403 Client Error: Forbidden for url: https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/joe.2018.8783
+2025-11-22 08:52:05,610 WARNING Failed to download https://doi.org/10.1103/PhysRevC.98.054602: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevC.98.054602
+2025-11-22 08:52:18,119 WARNING Failed to download https://doi.org/10.18860/jeasp.v7i1.26526: HTTPSConnectionPool(host='ejournal.uin-malang.ac.id', port=443): Max retries exceeded with url: /index.php/jeasp/article/view/26526 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-22 08:52:19,304 WARNING Failed to download https://doi.org/10.1177/1461348419836530: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1461348419836530
+2025-11-22 08:52:31,472 WARNING Failed to download https://doi.org/10.3115/1705415.1705425: 403 Client Error: Forbidden for url: https://dl.acm.org/citation.cfm?doid=1705415.1705425
+2025-11-22 08:52:31,603 WARNING Failed to download https://doi.org/10.4103/jispcd.JISPCD_187_19: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/jispcd.JISPCD_187_19
+2025-11-22 08:52:33,703 WARNING Failed to download https://doi.org/10.1090/S0002-9947-2011-05252-9: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-22 08:52:35,053 ERROR Failed to process 213000550: LLM request failed: 500 Server Error: Internal Server Error for url: https://openrouter.ai/api/v1/chat/completions
+2025-11-22 08:52:50,355 WARNING Failed to download https://doi.org/10.1080/23311975.2023.2298191: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311975.2023.2298191
+2025-11-22 08:53:04,720 ERROR Failed to process 236707712: LLM request failed: 502 Server Error: Bad Gateway for url: https://openrouter.ai/api/v1/chat/completions

@@ -1,0 +1,86 @@
+2025-11-21 23:23:19,865 WARNING Failed to download https://doi.org/10.1145/3746027.3762093: 403 Client Error: Forbidden for url: https://dl.acm.org/doi/10.1145/3746027.3762093
+2025-11-21 23:23:21,936 WARNING Failed to download https://doi.org/10.4103/ijnmr.ijnmr_393_23: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/ijnmr.ijnmr_393_23
+2025-11-21 23:23:29,235 WARNING Failed to download https://doi.org/10.1080/1331677x.2022.2046480: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/1331677X.2022.2046480
+2025-11-21 23:23:34,646 WARNING Failed to download https://doi.org/10.1080/00927872.2023.2239351: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/00927872.2023.2239351
+2025-11-21 23:23:46,866 WARNING Failed to download https://doi.org/10.18311/ajprhc/2018/21671: 404 Client Error: Not Found for url: http://www.informaticsjournals.com/index.php/ajprhc/article/view/21671.pdf
+2025-11-21 23:23:52,765 WARNING Failed to download https://doi.org/10.1002/malq.200810014: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/malq.200810014
+2025-11-21 23:24:22,146 WARNING Failed to download https://doi.org/10.9734/jpri/2021/v33i43a32509: 403 Client Error: Forbidden for url: https://journaljpri.com/index.php/JPRI/article/view/3324
+2025-11-21 23:24:30,222 ERROR Failed to process 58548427: LLM request failed: Expecting value: line 33 column 1 (char 176)
+2025-11-21 23:24:30,772 WARNING Failed to download https://doi.org/10.1002/ccr3.70941: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/ccr3.70941
+2025-11-21 23:24:32,199 WARNING Failed to download https://doi.org/10.32680/2409-9260-2021-5-6-282-283-77-82: HTTPConnectionPool(host='n-visnik.oneu.edu.ua', port=80): Max retries exceeded with url: /collections/2021/282-283/pdf/77-82.pdf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x7f97a0ecc640>, 'Connection to n-visnik.oneu.edu.ua timed out. (connect timeout=45)'))
+2025-11-21 23:24:42,187 WARNING Failed to download https://doi.org/10.1098/rsos.230728: 403 Client Error: Forbidden for url: https://royalsocietypublishing.org/doi/10.1098/rsos.230728
+2025-11-21 23:24:46,059 WARNING Failed to download https://doi.org/10.1016/j.amsu.2022.103693: 403 Client Error: Forbidden for url: https://journals.lww.com/10.1016/j.amsu.2022.103693
+2025-11-21 23:24:50,468 WARNING Failed to download https://doi.org/10.1002/cpa.21380: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/cpa.21380
+2025-11-21 23:25:01,488 WARNING Failed to download https://doi.org/10.1142/s0129167x20500664: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0129167X20500664
+2025-11-21 23:25:22,474 WARNING Failed to download https://doi.org/10.1080/14017431.2024.2395875: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14017431.2024.2395875
+2025-11-21 23:25:23,065 WARNING Failed to download https://doi.org/10.1142/s0217732322500420: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S0217732322500420
+2025-11-21 23:25:43,460 WARNING Failed to download https://doi.org/10.51453/2354-1431/2018/208: HTTPSConnectionPool(host='tckh.daihoctantrao.edu.vn', port=443): Max retries exceeded with url: /index.php/sjttu/article/view/208 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f97a2742710>, 'Connection to tckh.daihoctantrao.edu.vn timed out. (connect timeout=45)'))
+2025-11-21 23:25:46,479 WARNING Failed to download https://doi.org/10.1177/16878132241260525: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/16878132241260525
+2025-11-21 23:25:59,315 WARNING Failed to download https://doi.org/10.1103/physrevlett.123.111801: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.123.111801
+2025-11-21 23:26:12,288 WARNING Failed to download https://doi.org/10.4103/jehp.jehp_994_20: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/jehp.jehp_994_20
+2025-11-21 23:26:12,912 WARNING Failed to download https://doi.org/10.1177/1934578x221080339: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/1934578X221080339
+2025-11-21 23:26:25,976 WARNING Failed to download https://doi.org/10.4103/ijmr.ijmr_948_23: 403 Client Error: Forbidden for url: https://journals.lww.com/10.4103/ijmr.ijmr_948_23
+2025-11-21 23:26:31,014 WARNING Failed to download https://doi.org/10.1090/s0002-9939-06-08534-0: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:26:34,012 WARNING Failed to download https://doi.org/10.1080/03081087.2020.1725411: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2020.1725411
+2025-11-21 23:26:39,722 WARNING Failed to download https://doi.org/10.1029/2021jc018366: 403 Client Error: Forbidden for url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JC018366
+2025-11-21 23:26:41,299 WARNING Failed to download https://doi.org/10.1080/00207179.2019.1634838: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/00207179.2019.1634838
+2025-11-21 23:26:55,355 WARNING Failed to download https://doi.org/10.18653/v1/w19-1806: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-11-21 23:27:12,096 WARNING Failed to download https://doi.org/10.1002/num.21774: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/num.21774
+2025-11-21 23:27:29,207 WARNING Failed to download https://doi.org/10.1090/conm/282/04685: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:27:45,877 WARNING Failed to download https://doi.org/10.5897/ajpp11.836: 403 Client Error: Forbidden for url: https://academicjournals.org/journal/AJPP/article-abstract/9AFB51C29649
+2025-11-21 23:27:58,152 WARNING Failed to download https://doi.org/10.1177/18479790241238129: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/18479790241238129
+2025-11-21 23:28:12,690 WARNING Failed to download https://doi.org/10.1103/physrevd.111.105003: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.111.105003
+2025-11-21 23:28:20,984 WARNING Failed to download https://doi.org/10.1021/acsomega.5c04071: 403 Client Error: Forbidden for url: https://pubs.acs.org/doi/10.1021/acsomega.5c04071
+2025-11-21 23:28:45,760 WARNING Failed to download https://doi.org/10.1080/25723618.2018.1556841: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/25723618.2018.1556841
+2025-11-21 23:29:07,694 WARNING Failed to download https://doi.org/10.1080/23322039.2018.1510719: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23322039.2018.1510719
+2025-11-21 23:29:19,317 ERROR Failed to process 53208845: LLM output invalid JSON: Expecting ',' delimiter: line 6 column 6 (char 129)
+Output:
+{
+  "author_affiliations": [
+    {
+      "author": "Ha Thu Nguyen",
+      "affiliations": ["TRƯỜNG ĐẠI HỌC Y TẾ CÔNG CỘNG"]
+    }
+2025-11-21 23:29:21,872 WARNING Failed to download https://doi.org/10.4314/tjpr.v8i4.45227: 403 Client Error: Forbidden for url: http://www.ajol.info/index.php/tjpr/article/view/45227
+2025-11-21 23:29:45,637 WARNING Failed to download https://doi.org/10.15406/ijcam.2017.10.00324: 500 Server Error: Internal Server Error for url: https://medcraveonline.com/IJCAM/antioxidant-and-antiulcer-potential-of-hydrolea-zeylanica-l-vahl-against-gastric-ulcers-in-rats.html
+2025-11-21 23:29:57,457 WARNING Failed to download https://doi.org/10.24006/jilt.2021.19.3.163: 403 Client Error: Forbidden for url: https://www.emerald.com/jilt/article/19/3/163-179/209960
+2025-11-21 23:29:58,724 WARNING Failed to download https://doi.org/10.1177/21582440231190838: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/21582440231190838
+2025-11-21 23:30:08,282 WARNING Failed to download https://doi.org/10.1063/1.4907922: 403 Client Error: Forbidden for url: https://pubs.aip.org/jmp/article/56/2/023102/97338/Steady-Euler-flows-and-the-Faddeev-Skyrme-model
+2025-11-21 23:30:18,014 WARNING Failed to download https://doi.org/10.1080/23311886.2023.2170487: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23311886.2023.2170487
+2025-11-21 23:30:47,670 WARNING Failed to download https://doi.org/10.1101/349530: 403 Client Error: Forbidden for url: https://www.biorxiv.org/lookup/doi/10.1101/349530
+2025-11-21 23:30:50,739 WARNING Failed to download https://doi.org/10.1103/physrevd.111.012015: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.111.012015
+2025-11-21 23:30:52,453 WARNING Failed to download https://doi.org/10.1090/s0002-9947-98-02008-x: HTTPConnectionPool(host='www.ams.org', port=80): Read timed out. (read timeout=45)
+2025-11-21 23:30:52,466 WARNING Failed to download https://doi.org/10.1155/2012/716719: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2012/716719
+2025-11-21 23:30:55,327 WARNING Failed to download https://doi.org/10.1103/physrevb.93.245302: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevB.93.245302
+2025-11-21 23:31:36,269 WARNING Failed to download https://doi.org/10.1142/s1664360719500115: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S1664360719500115
+2025-11-21 23:31:37,382 WARNING Failed to download https://doi.org/10.37569/dalatuniversity.10.3.667(2020): HTTPSConnectionPool(host='tckh.dlu.edu.vn', port=443): Max retries exceeded with url: /index.php/tckhdhdl/article/view/667 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-21 23:31:40,004 WARNING Failed to download https://doi.org/10.1080/21681376.2023.2183141: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/21681376.2023.2183141
+2025-11-21 23:31:51,351 WARNING Failed to download https://doi.org/10.1364/oe.24.006749: HTTPSConnectionPool(host='opg.optica.org', port=443): Max retries exceeded with url: /abstract.cfm?URI=oe-24-6-6749 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+2025-11-21 23:31:54,146 ERROR Failed to process 125145871: LLM request failed: Response ended prematurely
+2025-11-21 23:31:54,462 WARNING Failed to download https://doi.org/10.1137/15m1048963: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/15M1048963
+2025-11-21 23:31:56,956 WARNING Failed to download https://doi.org/10.1080/01630563.2014.895762: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/abs/10.1080/01630563.2014.895762
+2025-11-21 23:32:22,412 ERROR Failed to process 270620476: LLM request failed: Response ended prematurely
+2025-11-21 23:32:25,222 WARNING Failed to download https://doi.org/10.1080/02331934.2025.2559890: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/02331934.2025.2559890
+2025-11-21 23:32:34,745 WARNING Failed to download https://doi.org/10.9734/jpri/2020/v32i630504: 403 Client Error: Forbidden for url: https://journaljpri.com/index.php/JPRI/article/view/1340
+2025-11-21 23:33:06,634 WARNING Failed to download https://doi.org/10.4108/eetinis.v10i1.2630: HTTPSConnectionPool(host='publications.eai.eu', port=443): Read timed out.
+2025-11-21 23:33:16,092 WARNING Failed to download https://doi.org/10.1080/03081087.2024.2368734: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2024.2368734
+2025-11-21 23:33:19,263 WARNING Failed to download https://doi.org/10.21468/scipostphysproc.8: 404 Client Error: Not Found for url: https://doi.org/10.21468/scipostphysproc.8
+2025-11-21 23:33:33,829 WARNING Failed to download https://doi.org/10.1137/1.9781611977073.5: 403 Client Error: Forbidden for url: https://epubs.siam.org/doi/10.1137/1.9781611977073.5
+2025-11-21 23:33:41,242 WARNING Failed to download https://doi.org/10.21608/enj.2024.249021.1022: HTTPSConnectionPool(host='ejn.journals.ekb.eg', port=443): Max retries exceeded with url: /article_333938.html (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f97a1bd42d0>: Failed to resolve 'ejn.journals.ekb.eg' ([Errno -2] Name or service not known)"))
+2025-11-21 23:33:50,335 WARNING Failed to download https://doi.org/10.3342/kjorl-hns.2020.01046: 403 Client Error: Forbidden for url: https://www.kjorl.org/journal/view.php?doi=10.3342/kjorl-hns.2020.01046
+2025-11-21 23:33:58,234 WARNING Failed to download https://doi.org/10.1142/s021949882250075x: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S021949882250075X
+2025-11-21 23:34:07,012 WARNING Failed to download https://doi.org/10.1051/itmconf/20224703043: 404 Client Error:  for url: https://www.itm-conferences.org/articles/itmconf/abs/2022/07/itmconf_cccar2022_03043/itmconf_cccar2022_03043.html
+2025-11-21 23:34:16,041 WARNING Failed to download https://doi.org/10.1111/twec.13276: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1111/twec.13276
+2025-11-21 23:34:30,616 WARNING Failed to download https://doi.org/10.1155/2021/6661955: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/jamc/2021/6661955/
+2025-11-21 23:34:46,105 WARNING Failed to download https://doi.org/10.1080/23322039.2021.2024358: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/23322039.2021.2024358
+2025-11-21 23:34:52,307 WARNING Failed to download https://doi.org/10.1051/e3sconf/202131504006: 500 Server Error: Internal Server Error for url: https://www.e3s-conferences.org/10.1051/e3sconf/202131504006
+2025-11-21 23:35:05,779 WARNING Failed to download https://doi.org/10.17987/icfj.v8i0.339: 403 Client Error: Forbidden for url: http://icfjournal.org/index.php/icfj/article/view/339
+2025-11-21 23:35:10,972 ERROR Failed to process 119320706: LLM request failed: Response ended prematurely
+2025-11-21 23:35:17,306 WARNING Failed to download https://doi.org/10.1103/physrevd.73.103004: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.73.103004
+2025-11-21 23:35:20,353 ERROR Failed to process 219015926: LLM request failed: Response ended prematurely
+2025-11-21 23:35:46,781 WARNING Failed to download https://doi.org/10.1155/2016/6287458: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2016/6287458/
+2025-11-21 23:35:47,198 WARNING Failed to download https://doi.org/10.1177/03000605241277401: 403 Client Error: Forbidden for url: https://journals.sagepub.com/doi/10.1177/03000605241277401
+2025-11-21 23:36:02,653 WARNING Failed to download https://doi.org/10.1108/hff-03-2024-941: 403 Client Error: Forbidden for url: https://www.emerald.com/hff/article/34/3/1149-1150/1231819
+2025-11-21 23:36:09,235 WARNING Failed to download https://doi.org/10.1007/s13373-018-0129-x: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S1664360719500139
+2025-11-21 23:36:39,160 ERROR Failed to process 125372199: LLM request failed: Response ended prematurely
+2025-11-21 23:36:39,221 INFO Wrote 390 papers to /home/dtth/proj_paper/duy/test_public/0050-0054/author_affiliations0053.json

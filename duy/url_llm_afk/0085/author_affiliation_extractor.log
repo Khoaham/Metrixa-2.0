@@ -1,0 +1,5 @@
+2025-11-22 10:14:49,944 WARNING Failed to download https://dblp.org/rec/journals/access/LiangTHCC23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/access/LiangTHCC23
+2025-11-22 10:14:50,581 WARNING Failed to download https://doi.org/10.1103/physrevd.78.093009: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevD.78.093009
+2025-11-22 10:14:50,801 WARNING Failed to download https://doi.org/10.21303/2504-5571.2017.00488: 429 Client Error: Too Many Requests for url: http://journal.eu-jr.eu/social/article/view/488
+2025-11-22 10:14:51,897 WARNING Failed to download https://doi.org/10.1002/fsn3.2597: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1002/fsn3.2597
+2025-11-22 10:14:52,003 WARNING Failed to download https://doi.org/10.1159/000537867: 403 Client Error: Forbidden for url: https://karger.com/article/doi/10.1159/000537867

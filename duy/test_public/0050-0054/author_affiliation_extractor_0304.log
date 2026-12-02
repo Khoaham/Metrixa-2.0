@@ -1,0 +1,28 @@
+2025-11-22 08:50:12,903 WARNING Failed to download https://doi.org/10.1093/heapol/czw067: 403 Client Error: Forbidden for url: https://academic.oup.com/heapol/article-lookup/doi/10.1093/heapol/czw067
+2025-11-22 08:50:26,610 WARNING Failed to download https://doi.org/10.15421/4220022: 403 Client Error: Forbidden for url: https://pommk.dp.ua/index.php/journal/article/view/522
+2025-11-22 08:50:32,879 WARNING Failed to download https://doi.org/10.1016/j.jqsrt.2024.108977 10.5281/zenodo.10853655: 404 Client Error: Not Found for url: https://doi.org/10.1016/j.jqsrt.2024.108977%2010.5281/zenodo.10853655
+2025-11-22 08:50:36,710 ERROR Failed to process 261403812: LLM request failed: Response ended prematurely
+2025-11-22 08:50:37,409 WARNING Failed to download https://doi.org/10.1155/2021/9064254: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/mpe/2021/9064254/
+2025-11-22 08:50:39,893 WARNING Failed to download https://doi.org/10.1112/jtopol/jtq019: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/resolve/doi?DOI=10.1112/jtopol/jtq019
+2025-11-22 08:50:44,709 WARNING Failed to download https://doi.org/10.1142/S0217751X22430151: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/10.1142/S0217751X22430151
+2025-11-22 08:50:53,211 WARNING Failed to download https://doi.org/10.1111/rssb.12187: 403 Client Error: Forbidden for url: https://academic.oup.com/jrsssb/article/79/2/323/7041940
+2025-11-22 08:51:04,018 WARNING Failed to download https://doi.org/10.1155/2020/4190682: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2020/4190682
+2025-11-22 08:51:18,405 WARNING Failed to download https://doi.org/10.1155/2019/1798391: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/scn/2019/1798391/
+2025-11-22 08:51:18,417 WARNING Failed to download https://doi.org/10.1063/5.0064394: 403 Client Error: Forbidden for url: https://pubs.aip.org/pof/article/33/9/095110/1064702/Learning-the-structure-of-wind-A-data-driven
+2025-11-22 08:51:38,130 WARNING Failed to download https://doi.org/10.1103/PhysRevLett.111.112003: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.111.112003
+2025-11-22 08:51:40,239 WARNING Failed to download https://doi.org/10.1155/S0161171200002477: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/S0161171200002477
+2025-11-22 08:52:03,798 WARNING Failed to download https://doi.org/10.3233/FI-2014-1089: 403 Client Error: Forbidden for url: https://content.iospress.com/doi/10.3233/FI-2014-1089
+2025-11-22 08:52:07,355 WARNING Failed to download https://doi.org/10.1080/03081087.2019.1626336: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/03081087.2019.1626336
+2025-11-22 08:52:09,051 ERROR Failed to process 248384203: LLM output invalid JSON: Expecting ',' delimiter: line 3 column 51 (char 79)
+Output:
+{
+  "author_affiliations": [
+    {"author": "E.V. Korolev", "affiliations": []}
+2025-11-22 08:52:21,886 WARNING Failed to download https://doi.org/10.1080/15487733.2007.11908001: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/15487733.2007.11908001
+2025-11-22 08:52:22,833 WARNING Failed to download https://doi.org/10.1155/2012/762516: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/10.1155/2012/762516
+2025-11-22 08:52:37,071 WARNING Failed to download https://doi.org/10.12785/ijcds/110136: 404 Client Error: Not found for url: https://journal.uob.edu.bh:443/handle/123456789/4419
+2025-11-22 08:52:42,634 WARNING Failed to download https://doi.org/10.1103/PhysRevLett.132.191902: 403 Client Error: Forbidden for url: https://link.aps.org/doi/10.1103/PhysRevLett.132.191902
+2025-11-22 08:52:44,747 WARNING Failed to download https://doi.org/10.15625/2525-2518/54/2c/11869: 404 Client Error: Not Found for url: https://vjs.ac.vn/index.php/jst/article/view/11869
+2025-11-22 08:52:46,153 WARNING Failed to download https://doi.org/10.7314/APJCP.2014.15.2.951: HTTPSConnectionPool(host='koreascience.or.kr', port=443): Max retries exceeded with url: /journal/view.jsp?kj=POCPA9&py=2014&vnc=v15n2&sp=951 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x7f62ad984a50>, 'Connection to koreascience.or.kr timed out. (connect timeout=45)'))
+2025-11-22 08:52:54,349 WARNING Failed to download https://doi.org/10.1142/s1664360721500077: 403 Client Error: Forbidden for url: https://www.worldscientific.com/doi/abs/10.1142/S1664360721500077
+2025-11-22 08:52:54,444 WARNING Failed to download https://doi.org/10.1080/14786419.2018.1548451: 403 Client Error: Forbidden for url: https://www.tandfonline.com/doi/full/10.1080/14786419.2018.1548451

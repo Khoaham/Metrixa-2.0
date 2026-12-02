@@ -1,0 +1,26 @@
+2025-11-22 10:15:02,168 WARNING Failed to download https://doi.org/10.1155/2014/769432: 403 Client Error: Forbidden for url: https://www.hindawi.com/journals/stni/2014/769432/
+2025-11-22 10:15:02,518 WARNING Failed to download https://dblp.org/rec/journals/ijgi/AdaktylouSL20: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/ijgi/AdaktylouSL20
+2025-11-22 10:15:14,196 WARNING Failed to download https://doi.org/10.32680/2409-9260-2023-11-12-312-313-108-113: HTTPConnectionPool(host='n-visnik.oneu.edu.ua', port=80): Max retries exceeded with url: /collections/2023/312-313/pdf/108-113.pdf (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x7f654a243390>: Failed to resolve 'n-visnik.oneu.edu.ua' ([Errno -2] Name or service not known)"))
+2025-11-22 10:15:21,055 WARNING Failed to download https://dblp.org/rec/journals/corr/abs-2202-09700: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/corr/abs-2202-09700
+2025-11-22 10:15:22,229 WARNING Failed to download https://dblp.org/rec/journals/network/NguyenHLVN23: 429 Client Error: Too Many Requests for url: https://dblp.org/rec/journals/network/NguyenHLVN23
+2025-11-22 10:15:24,487 ERROR Failed to process 267364843: LLM output invalid JSON: Extra data: line 4 column 1 (char 32)
+Output:
+{
+  "author_affiliations": []
+}
+```
+
+## Explanation
+
+The reasoning process follows the provided rules systematically:
+
+1. **Evaluate data sources per priority order**: The document snippet ("Redirecting") contains no author or affiliation information, making it unusable. Next, attempt DOI landing page (10.1016/j.physd.2024.134245), but no content is provided or accessible in the input. Proceed to arXiv HTML page (2402.00526), which is also not provided. All sources are effectively unreachable or empty.
+
+2. **Check Vietnamese institutions**: The reference list explicitly states "No Vietnamese institutions provided," meaning no institutions qualify for matching regardless of any affiliations found.
+
+3. **Determine authors and affiliations**: Without extractable author names from available sources and no matching Vietnamese institutions, no valid entries can be populated. Authors with no Vietnamese match would have empty lists, but no authors are identifiable here.
+
+4. **Output per schema**: An empty array for "author_affiliations" complies with the JSON schema, as no authors can be listed with verifiable Vietnamese affiliations (or any affiliations from the reference list).
+2025-11-22 10:15:25,363 WARNING Failed to download https://doi.org/10.1215/21562261-2021-0019: 403 Client Error: Forbidden for url: https://projecteuclid.org/journals/kyoto-journal-of-mathematics/volume-62/issue-1/Projective-representations-and-spin-characters-of-complex-reflection-groups-Gmpn/10.1215/21562261-2021-0019.full
+2025-11-22 10:15:58,446 ERROR Failed to process 245775393: LLM request failed: Expecting value: line 7 column 1 (char 33)
+2025-11-22 10:16:00,247 WARNING Failed to download https://doi.org/10.1112/plms/pdt031: 403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/resolve/doi?DOI=10.1112/plms/pdt031
